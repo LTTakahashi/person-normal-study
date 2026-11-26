@@ -515,7 +515,7 @@ def run_module_b(pw: pd.DataFrame, answers: pd.DataFrame, n_boot: int = N_BOOT,
                  seed: int = SEED, n_draws: int = N_BOOT, log=print) -> dict:
     """The registered Module B analysis.  Returns a dict of AGGREGATE tables
     and summary values only (person-level frames are local to this call)."""
-    out = {}
+    out = {"n_boot": int(n_boot), "n_draws": int(n_draws)}   # recorded for the output labels
     main = prepare_long(pw)
     comp = completers(pw)
     b4_people = set(pw.loc[pw["phq4_total_first"].notna(), "uid"])
@@ -660,14 +660,14 @@ def output_tables(out: dict) -> Dict[str, pd.DataFrame]:
     sf = fit["summary"].copy()
     sf["n_people"] = fit["n_people"]
     sf["n_obs"] = fit["n_obs"]
-    sf["interval"] = "person-clustered sandwich, 2,000 normal draws"
+    sf["interval"] = f"person-clustered sandwich, {out['n_draws']:,} normal draws"
     for k, v in fit["params"].items():
         sf.loc[len(sf)] = dict(quantity=f"param_{k}", estimate=v, lo=np.nan, hi=np.nan,
                                n_people=fit["n_people"], n_obs=fit["n_obs"], interval="point estimate")
     mem = fit["memory"].copy()
     mem["n_people"] = fit["n_people"]
     mem["definition"] = ("best linear prediction of next week's answer from the previous 156 weekly answers "
-                         "(all present), full-model parameters; intervals from 2,000 sandwich draws")
+                         f"(all present), full-model parameters; intervals from {out['n_draws']:,} sandwich draws")
     return {"retest_by_gap.csv": cur, "anchors.csv": anchors, "statespace_fit.csv": sf,
             "nested_tests.csv": fit["nested"].copy(), "memory_weights.csv": mem,
             "same_week_ceiling.csv": out["ceiling"].copy(), "robustness.csv": out["robustness"].copy()}
@@ -681,8 +681,9 @@ def verdict_markdown(out: dict) -> str:
     L = ["# Q2 verdict: how long does the PHQ-4 baseline last?", "",
          f"**Verdict: {v['verdict'].upper()}** (pre-registration section 7, Q2).", "",
          f"Analysis set: {n} people with at least 52 answered weeks; post-commencement weeks dropped (B20); "
-         "first answer of each ISO week, total recomputed from items (B2, B3). Intervals: 2,000-draw person "
-         "bootstrap for model-free quantities; person-clustered sandwich for the state-space fit (B17).", "",
+         "first answer of each ISO week, total recomputed from items (B2, B3). "
+         f"Intervals: {out['n_boot']:,}-draw person bootstrap for model-free quantities; person-clustered "
+         "sandwich for the state-space fit (B17).", "",
          "## Each condition of the 'held' rule", "", "| condition | value | result |", "|---|---|---|"]
     for name, ok, val in v["checks"]:
         L.append(f"| {name} | {val} | {'hit' if ok else 'missed'} |")

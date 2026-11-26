@@ -275,3 +275,18 @@ def test_run_module_b_end_to_end_on_simulated_inputs(tmp_path):
     assert tabs["retest_by_gap.csv"]["n_pairs"].min() >= 0 and len(tabs["retest_by_gap.csv"]) == 156
     md = mb.verdict_markdown(out)
     assert "Verdict:" in md and "Known biases" in md
+
+
+def test_output_labels_report_the_draw_counts_used():
+    """Interval labels follow n_boot / n_draws (review finding 192021d1)."""
+    pw, ans = simulate_inputs(W["Half-year season"], seed=7)
+    out = mb.run_module_b(pw, ans, n_boot=100, n_draws=80, log=lambda m: None)
+    assert (out["n_boot"], out["n_draws"]) == (100, 80)
+    tabs = mb.output_tables(out)
+    sf = tabs["statespace_fit.csv"]
+    assert set(sf.loc[~sf["quantity"].str.startswith("param_"), "interval"]) == {
+        "person-clustered sandwich, 80 normal draws"}
+    assert tabs["memory_weights.csv"]["definition"].str.contains("intervals from 80 sandwich draws").all()
+    md = mb.verdict_markdown(out)
+    assert "100-draw person bootstrap" in md
+    assert "2,000" not in md and "2,000" not in sf.to_csv() and "2,000" not in tabs["memory_weights.csv"].to_csv()
