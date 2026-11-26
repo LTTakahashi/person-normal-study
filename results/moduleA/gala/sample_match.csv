@@ -1,0 +1,19 @@
+definition,cutset,quantity,gala_target,target_status,rebuild,difference
+b,primary_0-2,people_ge160,121.0,printed (Gala Sec. II-C1 / III-B1),121,0.0
+b,primary_0-2,records_kept,,not printed,26876,
+b,primary_0-2,samples,,not printed,26392,
+b,primary_0-2,min_records_per_person,160.0,printed (Gala Sec. II-C1 / III-B1),160,0.0
+b,primary_0-2,share0,0.6287,printed (Gala Sec. II-C1 / III-B1),0.6291486828397083,0.0004486828397082254
+b,primary_0-2,share1,0.2603,printed (Gala Sec. II-C1 / III-B1),0.2598228903110582,-0.0004771096889417681
+b,primary_0-2,share2,0.0724,printed (Gala Sec. II-C1 / III-B1),0.07229498437267451,-0.00010501562732549707
+b,primary_0-2,share3,0.0387,printed (Gala Sec. II-C1 / III-B1),0.038733442476559014,3.3442476559016054e-05
+b,primary_0-2,REGISTERED MATCH (118-124 people AND 0-2 lowest share within 1 pp of 62.87%),,"Amendment 1, 2.4",matched,
+b,alt_0-3,people_ge160,121.0,printed (Gala Sec. II-C1 / III-B1),121,0.0
+b,alt_0-3,records_kept,,not printed,26876,
+b,alt_0-3,samples,,not printed,26392,
+b,alt_0-3,min_records_per_person,160.0,printed (Gala Sec. II-C1 / III-B1),160,0.0
+b,alt_0-3,share0,0.6287,printed (Gala Sec. II-C1 / III-B1),0.7179267748176812,0.08922677481768115
+b,alt_0-3,share1,0.2603,printed (Gala Sec. II-C1 / III-B1),0.20021580592350052,-0.06008419407649945
+b,alt_0-3,share2,0.0724,printed (Gala Sec. II-C1 / III-B1),0.05357940169668105,-0.018820598303318954
+b,alt_0-3,share3,0.0387,printed (Gala Sec. II-C1 / III-B1),0.02827801756213722,-0.010421982437862777
+b,alt_0-3,REGISTERED MATCH (118-124 people AND 0-2 lowest share within 1 pp of 62.87%),,"Amendment 1, 2.4",matched,

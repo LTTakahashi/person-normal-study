@@ -1,0 +1,5 @@
+definition,description,people_all,records_all,people_ge160,records_kept,min_records_per_person,max_records_per_person,samples,share_gap_gt7d,share_gap_eq0d,share0_primary_0-2,share1_primary_0-2,share2_primary_0-2,share3_primary_0-2,share_distance_primary_0-2,share0_alt_0-3,share1_alt_0-3,share2_alt_0-3,share3_alt_0-3,share_distance_alt_0-3
+a,every PHQ-4 answer,218,35348,121,26926,160,441,26442,0.2321,0.0000,0.6292,0.2598,0.0723,0.0387,0.0011,0.7180,0.2002,0.0536,0.0282,0.1787
+b,every answer with a daily-sensing row for the same person and day,218,35289,121,26876,160,441,26392,0.2317,0.0000,0.6291,0.2598,0.0723,0.0387,0.0011,0.7179,0.2002,0.0536,0.0283,0.1786
+c,"(b) after the I-HOPE exclusions (day unlock time > 1,000 min; people whose PHQ-4 or unlock never varies)",217,35279,121,26867,160,441,26383,0.2317,0.0000,0.6292,0.2598,0.0723,0.0387,0.0011,0.7180,0.2001,0.0536,0.0283,0.1787
+d,the first answer of each ISO week,218,24405,40,6816,160,184,6656,0.4570,0.0000,0.7259,0.2110,0.0359,0.0271,0.1946,0.8200,0.1337,0.0246,0.0217,0.3827
