@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Does a personal baseline expire? A pre-registered four-year audit of the College Experience Study"
+type: software
+authors:
+  - family-names: Takahashi
+    given-names: Luiz
+    affiliation: Washington State University
+    email: l.takahashidosreis@wsu.edu
+repository-code: "https://github.com/LTTakahashi/person-normal-study"
+url: "https://osf.io/r346m"
+license: MIT
+version: 1.0.0
+date-released: 2026-11-26
+keywords:
+  - mobile sensing
+  - personal baseline
+  - PHQ-4
+  - test-retest reliability
+  - pre-registration
+  - digital phenotyping
+abstract: >-
+  Pre-registered audit of how long a person's own baseline stays valid, using
+  four years of public smartphone sensing and weekly PHQ-4 data from the
+  College Experience Study. Six registered predictions test the label
+  benchmarks, the shelf life of the PHQ-4 and of six sensing features, the
+  scale at which the sensor-symptom link lives, the meaning of deviations
+  after context changes, and how many questionnaires sensing can save.
+references:
+  - type: article
+    title: "Capturing the College Experience: A Four-Year Mobile Sensing Study of Mental Health, Resilience and Behavior of College Students during the Pandemic"
+    authors:
+      - family-names: Nepal
+        given-names: Subigya
+      - family-names: Liu
+        given-names: Wenjun
+      - family-names: Pillai
+        given-names: Arvind
+      - family-names: Wang
+        given-names: Weichen
+      - family-names: Vojdanovski
+        given-names: Vlado
+      - family-names: Huckins
+        given-names: Jeremy F.
+      - family-names: Rogers
+        given-names: Courtney
+      - family-names: Meyer
+        given-names: Meghan L.
+      - family-names: Campbell
+        given-names: Andrew T.
+    journal: "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies"
+    volume: 8
+    issue: 1
+    year: 2024
+    doi: 10.1145/3643501
