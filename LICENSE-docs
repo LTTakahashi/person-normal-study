@@ -1,0 +1,24 @@
+Documents, results and figures: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Luiz Takahashi
+
+The following are licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/; full legal code at
+https://creativecommons.org/licenses/by/4.0/legalcode):
+
+  prereg/    the pre-registration, amendments and decision log
+  docs/      methods, derivation rules, benchmark specifications, provenance
+  results/   aggregate result tables, verdicts, the report and all figures
+  README.md and data/README.md
+
+You may share and adapt this material for any purpose, provided you give
+appropriate credit (see CITATION.cff), link to the licence and indicate if
+changes were made.
+
+Source code (src/, scripts/, tests/, Makefile, configuration files) is licensed
+under the MIT License; see LICENSE.
+
+Third-party material is not covered by either licence. The College Experience
+Study data are not included in this repository and remain under their own terms
+(see data/README.md). Calendar and release dates in data/derived/ are public
+facts compiled from the sources cited in each row.

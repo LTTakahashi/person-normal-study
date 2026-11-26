@@ -1,0 +1,23 @@
+# --- Participant data: never committed (see data/README.md) ---
+archive.zip
+*.zip
+data/raw/
+*.parquet
+data/derived/stage0_counts.csv
+data/derived/build_summary.csv
+data/derived/stage0_people_overlap.csv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+build/
+dist/
+
+# --- Scratch and editor files ---
+*.kept-*
+.DS_Store
+*.swp
