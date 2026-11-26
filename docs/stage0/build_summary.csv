@@ -1,0 +1,4 @@
+table,rows,columns,people
+person_week.parquet,31818,62,220
+person_day.parquet,216065,17,220
+phq4_answers.parquet,35348,12,218

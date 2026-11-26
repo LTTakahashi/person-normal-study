@@ -1,0 +1,9 @@
+simulated_world,scores,Fixed baseline,Half-year season,One-year drift,No fixed baseline
+Fixed baseline,continuous,100,0,0,0
+Half-year season,continuous,0,93,7,0
+One-year drift,continuous,0,7,93,0
+No fixed baseline,continuous,0,0,0,100
+Fixed baseline,integer 0-12 with floor,100,0,0,0
+Half-year season,integer 0-12 with floor,0,80,20,0
+One-year drift,integer 0-12 with floor,0,2,98,0
+No fixed baseline,integer 0-12 with floor,0,0,9,91

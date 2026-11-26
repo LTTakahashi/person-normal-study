@@ -1,0 +1,149 @@
+world,scores,quantity,n_reps,criterion,passed,truth,mean_est,median_est,bias,sd_est,coverage,bias_ok,coverage_ok
+Fixed baseline,continuous,share_fixed,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.53,0.49629184556177075,0.5043930874318029,-0.033708154438229276,0.060438913941973225,0.9,True,True
+Fixed baseline,continuous,share_slow,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),False,0.0,0.0361833900090063,0.008053807548300873,0.0361833900090063,0.06581992463164124,0.64,True,False
+Fixed baseline,continuous,share_fast,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.27,0.26334763349373363,0.2696607815703658,-0.006652366506266383,0.039391095549132206,0.98,True,True
+Fixed baseline,continuous,share_error,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.2,0.20417713093548948,0.2043672182340721,0.004177130935489465,0.013379124328433037,0.95,True,True
+Fixed baseline,continuous,half_life,100,not defined (no slow part in this world),,,,429.5395893537326,,,,,
+Fixed baseline,continuous,r_1,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.72,0.7132113353290523,0.7123907022078781,-0.006788664670947631,0.01600543838024467,0.95,True,True
+Fixed baseline,continuous,r_13,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.5328017645919886,0.5241603543358618,0.5239917669793921,-0.008641410256126747,0.026857766947009216,0.97,True,True
+Fixed baseline,continuous,r_52,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.5300000031306555,0.5199321104113526,0.5196381586738534,-0.010067892719302973,0.027184425613136325,0.96,True,True
+Fixed baseline,continuous,r_156,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.53,0.5182566205899944,0.5182037414260883,-0.011743379410005583,0.027371575899729363,0.94,True,True
+Fixed baseline,continuous,emp_r_1,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.72,0.7136759462161932,0.7118068245020757,-0.006324053783806738,0.016389979683068795,0.92,True,True
+Fixed baseline,continuous,emp_r_13,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.5328017645919886,0.523441285538933,0.5216801365745691,-0.009360479053055593,0.02802772017108053,0.91,True,True
+Fixed baseline,continuous,emp_r_52,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.5300000031306555,0.5213746751623831,0.5221953646906545,-0.008625327968272423,0.02808230977820747,0.97,True,True
+Fixed baseline,continuous,emp_r_156,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.53,0.5232109629225647,0.5240504415600373,-0.006789037077435278,0.032000968641675315,0.95,True,True
+Fixed baseline,continuous,LR test rejects 'no slow part',100,"C6: <= 10% when the world has no slow part, else >= 80%",True,0.0,0.06,,,,,,
+Fixed baseline,continuous,LR test rejects 'no fixed part',100,"C6: <= 10% when the world has no fixed part, else >= 80%",True,1.0,1.0,,,,,,
+Fixed baseline,continuous,true world has the highest likelihood of the four,100,C6: >= 80% of replicates,True,1.0,1.0,,,,,,
+Fixed baseline,continuous,share of replicates with a parameter on a boundary,100,information only,,,0.54,,,,,,
+Fixed baseline,continuous,share of replicates where the optimiser reported convergence,100,information only,,,1.0,,,,,,
+Fixed baseline,integer 0-12 with floor,share_fixed,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),False,0.53,0.46876584886807243,0.47252049740016466,-0.061234151131927594,0.04906062261547943,0.63,False,False
+Fixed baseline,integer 0-12 with floor,share_slow,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),False,0.0,0.04392206935613659,0.014436237318694086,0.04392206935613659,0.06149162657151386,0.58,True,False
+Fixed baseline,integer 0-12 with floor,share_fast,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.27,0.253789069410448,0.26399527110595933,-0.01621093058955203,0.04603861456433647,0.94,True,True
+Fixed baseline,integer 0-12 with floor,share_error,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),False,0.2,0.23352301236534298,0.23373620974782872,0.03352301236534297,0.021220954929357255,0.74,True,False
+Fixed baseline,integer 0-12 with floor,half_life,100,not defined (no slow part in this world),,,,433.62205891133124,,,,,
+Fixed baseline,integer 0-12 with floor,r_1,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.6813544468447855,0.6802153970648928,0.6799697583075444,-0.0011390497798927646,0.018870467567131215,0.95,True,True
+Fixed baseline,integer 0-12 with floor,r_13,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.4921812079616016,0.4928653322978723,0.4932572618703923,0.0006841243362707417,0.029652626934250116,0.91,True,True
+Fixed baseline,integer 0-12 with floor,r_52,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.4894232617986138,0.4881468369068115,0.48837194807964723,-0.001276424891802297,0.030437434743276173,0.91,True,True
+Fixed baseline,integer 0-12 with floor,r_156,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.489423258718047,0.48673648255001084,0.4871619993812174,-0.0026867761680361424,0.030338301546115973,0.91,True,True
+Fixed baseline,integer 0-12 with floor,emp_r_1,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.6813544468447855,0.6810181005404476,0.6819603938110161,-0.0003363463043378756,0.01947205976350138,0.9,True,True
+Fixed baseline,integer 0-12 with floor,emp_r_13,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.4921812079616016,0.49106883064913065,0.4881847859282861,-0.0011123773124709357,0.03155019226605174,0.92,True,True
+Fixed baseline,integer 0-12 with floor,emp_r_52,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.4894232617986138,0.4880384839082459,0.48762121751647114,-0.0013847778903678942,0.033979647598063455,0.92,True,True
+Fixed baseline,integer 0-12 with floor,emp_r_156,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.489423258718047,0.4883737363133309,0.4872205253122744,-0.0010495224047160634,0.03871166890366935,0.91,True,True
+Fixed baseline,integer 0-12 with floor,LR test rejects 'no slow part',100,"C6: <= 10% when the world has no slow part, else >= 80%",False,0.0,0.11,,,,,,
+Fixed baseline,integer 0-12 with floor,LR test rejects 'no fixed part',100,"C6: <= 10% when the world has no fixed part, else >= 80%",True,1.0,1.0,,,,,,
+Fixed baseline,integer 0-12 with floor,true world has the highest likelihood of the four,100,C6: >= 80% of replicates,True,1.0,1.0,,,,,,
+Fixed baseline,integer 0-12 with floor,share of replicates with a parameter on a boundary,100,information only,,,0.48,,,,,,
+Fixed baseline,integer 0-12 with floor,share of replicates where the optimiser reported convergence,100,information only,,,1.0,,,,,,
+Fixed baseline,integer 0-12 with floor,share of zeros in the simulated scores,100,information only (target 0.34),,0.34,0.3403789388160891,,,,,,
+Half-year season,continuous,share_fixed,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.42,0.4175075027588311,0.4228709499145022,-0.0024924972411689006,0.03562835103083769,0.91,True,True
+Half-year season,continuous,share_slow,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.16,0.16103051970186474,0.1608175490757074,0.0010305197018647405,0.016443830269435324,0.96,True,True
+Half-year season,continuous,share_fast,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.22000000000000006,0.21942365119436752,0.21944326979443984,-0.0005763488056325372,0.015438522949601356,0.92,True,True
+Half-year season,continuous,share_error,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.2,0.20203832634493663,0.20183139609768608,0.002038326344936614,0.013832480611544169,0.93,True,True
+Half-year season,continuous,half_life,100,C4: median within +/-25% of truth; coverage 85-99%,True,26.00000000000005,26.269615021139092,25.71601172415075,0.26961502113904245,4.931139732846226,0.96,True,True
+Half-year season,continuous,r_1,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.72,0.7179528432297981,0.7190617466719149,-0.002047156770201841,0.01575081964405177,0.93,True,True
+Half-year season,continuous,r_13,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.5340445607359613,0.5318871269800198,0.532415245788683,-0.0021574337559414625,0.02614839194034256,0.93,True,True
+Half-year season,continuous,r_52,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.4600000000636902,0.45806341916630816,0.4595018107847234,-0.001936580897382023,0.030255783151124715,0.92,True,True
+Half-year season,continuous,r_156,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.4225,0.4205610473180993,0.42536398456833674,-0.0019389526819006964,0.03468582476983326,0.91,True,True
+Half-year season,continuous,emp_r_1,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.72,0.7185428542992799,0.7183497002361732,-0.001457145700720086,0.01643103107462779,0.93,True,True
+Half-year season,continuous,emp_r_13,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.5340445607359613,0.5316888131950948,0.5311510728728941,-0.0023557475408665374,0.02733722123425445,0.94,True,True
+Half-year season,continuous,emp_r_52,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.4600000000636902,0.4565413148218325,0.4559432650269891,-0.003458685241857662,0.03297781774134153,0.92,True,True
+Half-year season,continuous,emp_r_156,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.4225,0.4204111795014123,0.42647288391871835,-0.0020888204985876624,0.043003607234466786,0.92,True,True
+Half-year season,continuous,LR test rejects 'no slow part',100,"C6: <= 10% when the world has no slow part, else >= 80%",True,1.0,1.0,,,,,,
+Half-year season,continuous,LR test rejects 'no fixed part',100,"C6: <= 10% when the world has no fixed part, else >= 80%",True,1.0,1.0,,,,,,
+Half-year season,continuous,true world has the highest likelihood of the four,100,C6: >= 80% of replicates,True,1.0,0.93,,,,,,
+Half-year season,continuous,share of replicates with a parameter on a boundary,100,information only,,,0.0,,,,,,
+Half-year season,continuous,share of replicates where the optimiser reported convergence,100,information only,,,1.0,,,,,,
+Half-year season,integer 0-12 with floor,share_fixed,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),False,0.42,0.37355781563748386,0.37477722634443345,-0.046442184362516126,0.03361504299677113,0.7,True,False
+Half-year season,integer 0-12 with floor,share_slow,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.16,0.15957945289798922,0.15940526899423196,-0.00042054710201078205,0.017243184624970244,0.97,True,True
+Half-year season,integer 0-12 with floor,share_fast,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.22000000000000006,0.2269637025007816,0.22737674265985802,0.006963702500781543,0.014747411190570924,0.96,True,True
+Half-year season,integer 0-12 with floor,share_error,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),False,0.2,0.23989902896374515,0.2413181566790034,0.03989902896374514,0.015762957016892298,0.28,True,False
+Half-year season,integer 0-12 with floor,half_life,100,C4: median within +/-25% of truth; coverage 85-99%,True,26.00000000000005,27.350017419694233,25.932410208874266,1.3500174196941828,7.630853765650429,0.97,True,True
+Half-year season,integer 0-12 with floor,r_1,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.6813544468447855,0.6764940958527006,0.6750982386073957,-0.0048603509920849275,0.016624947143270532,0.93,True,True
+Half-year season,integer 0-12 with floor,r_13,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.49340521713661645,0.487577385220198,0.4838203568883835,-0.005827831916418447,0.02610882033267783,0.94,True,True
+Half-year season,integer 0-12 with floor,r_52,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.4211614908956313,0.4153813241815724,0.4152720977566694,-0.005780166714058899,0.03029946655036725,0.93,True,True
+Half-year season,integer 0-12 with floor,r_156,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.38508677143797176,0.37748058117919847,0.38000048480049353,-0.007606190258773293,0.03272715456429883,0.95,True,True
+Half-year season,integer 0-12 with floor,emp_r_1,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.6813544468447855,0.6774229108435438,0.6770166663857522,-0.003931536001241742,0.017298531370061033,0.92,True,True
+Half-year season,integer 0-12 with floor,emp_r_13,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.49340521713661645,0.48742374098160846,0.4885814160700882,-0.005981476155007992,0.02851285551974508,0.94,True,True
+Half-year season,integer 0-12 with floor,emp_r_52,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.4211614908956313,0.4152522354748979,0.4141338478598301,-0.005909255420733395,0.033845320872774795,0.94,True,True
+Half-year season,integer 0-12 with floor,emp_r_156,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.38508677143797176,0.37639831899624326,0.37539834040134357,-0.0086884524417285,0.04442707810158374,0.94,True,True
+Half-year season,integer 0-12 with floor,LR test rejects 'no slow part',100,"C6: <= 10% when the world has no slow part, else >= 80%",True,1.0,1.0,,,,,,
+Half-year season,integer 0-12 with floor,LR test rejects 'no fixed part',100,"C6: <= 10% when the world has no fixed part, else >= 80%",True,1.0,1.0,,,,,,
+Half-year season,integer 0-12 with floor,true world has the highest likelihood of the four,100,C6: >= 80% of replicates,True,1.0,0.8,,,,,,
+Half-year season,integer 0-12 with floor,share of replicates with a parameter on a boundary,100,information only,,,0.0,,,,,,
+Half-year season,integer 0-12 with floor,share of replicates where the optimiser reported convergence,100,information only,,,1.0,,,,,,
+Half-year season,integer 0-12 with floor,share of zeros in the simulated scores,100,information only (target 0.34),,0.34,0.33915387333758334,,,,,,
+One-year drift,continuous,share_fixed,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.32,0.316750992004757,0.32357165537545385,-0.003249007995243025,0.05122456304550229,0.95,True,True
+One-year drift,continuous,share_slow,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.25,0.25315018655068733,0.24967918151661445,0.0031501865506873283,0.04303945868052597,0.94,True,True
+One-year drift,continuous,share_fast,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.23000000000000004,0.23014135426229654,0.23049169447827683,0.00014135426229650028,0.013805247091785187,0.94,True,True
+One-year drift,continuous,share_error,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.2,0.19995746718225915,0.19869575459987965,-4.253281774085904e-05,0.01081907774643491,0.98,True,True
+One-year drift,continuous,half_life,100,C4: median within +/-25% of truth; coverage 85-99%,True,51.99999999999991,54.303502399371965,52.71150966125519,2.303502399372057,15.419481841864156,0.94,True,True
+One-year drift,continuous,r_1,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.72,0.7201879744816404,0.723325087408306,0.0001879744816404294,0.01266061132863694,0.98,True,True
+One-year drift,continuous,r_13,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.5314035938495775,0.5316394879751943,0.5336338084365375,0.00023589412561686451,0.02087664912542808,0.98,True,True
+One-year drift,continuous,r_52,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.44500000015907176,0.4462784611107739,0.4490503203182168,0.0012784609517021428,0.023839492970736884,0.98,True,True
+One-year drift,continuous,r_156,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.3512499999999999,0.35328678939722463,0.3555557959258946,0.0020367893972247364,0.030826473699855052,0.97,True,True
+One-year drift,continuous,emp_r_1,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.72,0.7213590080738256,0.7244011610475993,0.0013590080738256072,0.013505355838900815,0.96,True,True
+One-year drift,continuous,emp_r_13,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.5314035938495775,0.5320648791617792,0.5360172138451236,0.0006612853122017759,0.02304135918910209,0.94,True,True
+One-year drift,continuous,emp_r_52,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.44500000015907176,0.4457268127489084,0.45052475917613793,0.0007268125898366451,0.02794927625401002,0.95,True,True
+One-year drift,continuous,emp_r_156,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.3512499999999999,0.3537880407100541,0.35547082516956896,0.0025380407100542013,0.040644953059395694,0.94,True,True
+One-year drift,continuous,LR test rejects 'no slow part',100,"C6: <= 10% when the world has no slow part, else >= 80%",True,1.0,1.0,,,,,,
+One-year drift,continuous,LR test rejects 'no fixed part',100,"C6: <= 10% when the world has no fixed part, else >= 80%",True,1.0,0.97,,,,,,
+One-year drift,continuous,true world has the highest likelihood of the four,100,C6: >= 80% of replicates,True,1.0,0.93,,,,,,
+One-year drift,continuous,share of replicates with a parameter on a boundary,100,information only,,,0.01,,,,,,
+One-year drift,continuous,share of replicates where the optimiser reported convergence,100,information only,,,1.0,,,,,,
+One-year drift,integer 0-12 with floor,share_fixed,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.32,0.2746092410859821,0.28222720262682766,-0.04539075891401789,0.05917692814541074,0.95,True,True
+One-year drift,integer 0-12 with floor,share_slow,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.25,0.2513931626917714,0.2418323279450465,0.0013931626917714213,0.04982430094992001,0.9,True,True
+One-year drift,integer 0-12 with floor,share_fast,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.23000000000000004,0.23612867347074437,0.2354664615882122,0.0061286734707443336,0.014064362569136202,0.96,True,True
+One-year drift,integer 0-12 with floor,share_error,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),False,0.2,0.2378689227515021,0.23693365541664424,0.03786892275150208,0.013432491078788208,0.32,True,False
+One-year drift,integer 0-12 with floor,half_life,100,C4: median within +/-25% of truth; coverage 85-99%,True,51.99999999999991,52.79222642817684,50.68040427785711,0.7922264281769316,18.886180950167816,0.87,True,True
+One-year drift,integer 0-12 with floor,r_1,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.6813544468447855,0.6775780882278388,0.6775705490995707,-0.0037763586169466956,0.013875499076153291,0.99,True,True
+One-year drift,integer 0-12 with floor,r_13,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.4908046495140527,0.4858156282825207,0.4846906506997397,-0.004989021231532054,0.022330927876834147,0.97,True,True
+One-year drift,integer 0-12 with floor,r_52,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.4066911390545294,0.3996130028628325,0.39884005015300306,-0.007078136191696893,0.02770306382454587,0.94,True,True
+One-year drift,integer 0-12 with floor,r_156,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.3174538086661822,0.31014412925209284,0.3102988497843367,-0.007309679414089387,0.036602386818427486,0.96,True,True
+One-year drift,integer 0-12 with floor,emp_r_1,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.6813544468447855,0.6780506097000246,0.6766854918477037,-0.0033038371447609016,0.014371458513603766,0.95,True,True
+One-year drift,integer 0-12 with floor,emp_r_13,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.4908046495140527,0.4850860156641328,0.48396197162650717,-0.005718633849919941,0.024909298942479913,0.94,True,True
+One-year drift,integer 0-12 with floor,emp_r_52,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.4066911390545294,0.39935297904924,0.40178808769205493,-0.007338160005289418,0.03175998678741127,0.94,True,True
+One-year drift,integer 0-12 with floor,emp_r_156,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.3174538086661822,0.3088173178795012,0.3139812590521162,-0.00863649078668105,0.04742611737834726,0.93,True,True
+One-year drift,integer 0-12 with floor,LR test rejects 'no slow part',100,"C6: <= 10% when the world has no slow part, else >= 80%",True,1.0,1.0,,,,,,
+One-year drift,integer 0-12 with floor,LR test rejects 'no fixed part',100,"C6: <= 10% when the world has no fixed part, else >= 80%",True,1.0,0.93,,,,,,
+One-year drift,integer 0-12 with floor,true world has the highest likelihood of the four,100,C6: >= 80% of replicates,True,1.0,0.98,,,,,,
+One-year drift,integer 0-12 with floor,share of replicates with a parameter on a boundary,100,information only,,,0.01,,,,,,
+One-year drift,integer 0-12 with floor,share of replicates where the optimiser reported convergence,100,information only,,,1.0,,,,,,
+One-year drift,integer 0-12 with floor,share of zeros in the simulated scores,100,information only (target 0.34),,0.34,0.33943360209777707,,,,,,
+No fixed baseline,continuous,share_fixed,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),False,0.0,0.04523744672840912,1.042726298407015e-06,0.04523744672840912,0.05708008293427047,0.67,True,False
+No fixed baseline,continuous,share_slow,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.58,0.5357515966432029,0.5557934040022755,-0.04424840335679703,0.05800983373606287,0.92,True,True
+No fixed baseline,continuous,share_fast,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.22000000000000008,0.21867107505219913,0.21895663297566095,-0.001328924947800958,0.012522665869283712,0.92,True,True
+No fixed baseline,continuous,share_error,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.2,0.20033988157618893,0.19993448784955264,0.00033988157618891623,0.011305810656232628,0.92,True,True
+No fixed baseline,continuous,half_life,100,C4: median within +/-25% of truth; coverage 85-99%,True,115.00000000000051,104.80464808242407,105.07252360372857,-10.195351917576446,18.42463521356623,0.94,True,True
+No fixed baseline,continuous,r_1,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.72,0.719171827653458,0.7193645739683316,-0.0008281723465419777,0.01168275988727973,0.95,True,True
+No fixed baseline,continuous,r_13,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.537138553769797,0.5370479213484076,0.5382159156347655,-9.063242138940275e-05,0.02031853348960817,0.91,True,True
+No fixed baseline,continuous,r_52,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.42394555149786733,0.4237248770850341,0.42523857426579265,-0.00022067441283324385,0.024993685820272563,0.9,True,True
+No fixed baseline,continuous,r_156,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.2265031573801031,0.23645212778764557,0.2370572991498359,0.009948970407542473,0.030097214186208972,0.85,True,True
+No fixed baseline,continuous,emp_r_1,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.72,0.7203548227780755,0.7191196930379016,0.0003548227780755253,0.012130368430313232,0.98,True,True
+No fixed baseline,continuous,emp_r_13,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.537138553769797,0.5366944141714418,0.5369462542332665,-0.0004441395983552088,0.02229236126721216,0.92,True,True
+No fixed baseline,continuous,emp_r_52,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.42394555149786733,0.42312829532773,0.41983153737065315,-0.0008172561701373371,0.027902723277860076,0.94,True,True
+No fixed baseline,continuous,emp_r_156,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.2265031573801031,0.22220725644138373,0.2249498092391003,-0.004295900938719371,0.049595618745370364,0.95,True,True
+No fixed baseline,continuous,LR test rejects 'no slow part',100,"C6: <= 10% when the world has no slow part, else >= 80%",True,1.0,1.0,,,,,,
+No fixed baseline,continuous,LR test rejects 'no fixed part',100,"C6: <= 10% when the world has no fixed part, else >= 80%",True,0.0,0.03,,,,,,
+No fixed baseline,continuous,true world has the highest likelihood of the four,100,C6: >= 80% of replicates,True,1.0,1.0,,,,,,
+No fixed baseline,continuous,share of replicates with a parameter on a boundary,100,information only,,,0.53,,,,,,
+No fixed baseline,continuous,share of replicates where the optimiser reported convergence,100,information only,,,1.0,,,,,,
+No fixed baseline,integer 0-12 with floor,share_fixed,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),False,0.0,0.047010700370715475,1.0386605087507757e-06,0.047010700370715475,0.06491914893501194,0.66,True,False
+No fixed baseline,integer 0-12 with floor,share_slow,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),False,0.58,0.4896187244169058,0.5158638972765319,-0.09038127558309417,0.06300274164265411,0.5,False,False
+No fixed baseline,integer 0-12 with floor,share_fast,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),True,0.22000000000000008,0.22695813272515356,0.2262699566540393,0.006958132725153471,0.01516800889949646,0.93,True,True
+No fixed baseline,integer 0-12 with floor,share_error,100,C3: |bias| <= 0.05; coverage 85-99% (truth = latent world),False,0.2,0.23641244248722523,0.2366095047970868,0.03641244248722522,0.013492958368275128,0.53,True,False
+No fixed baseline,integer 0-12 with floor,half_life,100,C4: median within +/-25% of truth; coverage 85-99%,True,115.00000000000051,97.37457453500045,98.81574817869092,-17.625425465000063,19.940482597492554,0.88,True,True
+No fixed baseline,integer 0-12 with floor,r_1,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.6813544468447855,0.6787290783909466,0.6773398700778557,-0.002625368453838872,0.014443265343687044,0.94,True,True
+No fixed baseline,integer 0-12 with floor,r_13,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.49645417405071474,0.49334749819473567,0.4914590226501054,-0.0031066758559790686,0.022494047777401934,0.91,True,True
+No fixed baseline,integer 0-12 with floor,r_52,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.38647116422410854,0.38357613867647644,0.3794808231932203,-0.002895025547632102,0.027594259082304843,0.91,True,True
+No fixed baseline,integer 0-12 with floor,r_156,100,C1+C2: |bias| <= 0.03; coverage 85-99%,True,0.2017718362384767,0.20901975392721003,0.20842283554803942,0.007247917688733341,0.03512889027340962,0.87,True,True
+No fixed baseline,integer 0-12 with floor,emp_r_1,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.6813544468447855,0.6801633610394369,0.680466635649323,-0.0011910858053486573,0.015390534018460333,0.93,True,True
+No fixed baseline,integer 0-12 with floor,emp_r_13,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.49645417405071474,0.49418379372386,0.4948542749721673,-0.0022703803268547262,0.02443780804263297,0.91,True,True
+No fixed baseline,integer 0-12 with floor,emp_r_52,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.38647116422410854,0.3844370978003335,0.3828058603931832,-0.002034066423775016,0.030072637946736314,0.9,True,True
+No fixed baseline,integer 0-12 with floor,emp_r_156,100,C5: |bias| <= 0.03; bootstrap coverage 85-99%,True,0.2017718362384767,0.20013759750317753,0.20382801246661775,-0.001634238735299165,0.04894651303201865,0.91,True,True
+No fixed baseline,integer 0-12 with floor,LR test rejects 'no slow part',100,"C6: <= 10% when the world has no slow part, else >= 80%",True,1.0,1.0,,,,,,
+No fixed baseline,integer 0-12 with floor,LR test rejects 'no fixed part',100,"C6: <= 10% when the world has no fixed part, else >= 80%",True,0.0,0.07,,,,,,
+No fixed baseline,integer 0-12 with floor,true world has the highest likelihood of the four,100,C6: >= 80% of replicates,True,1.0,0.91,,,,,,
+No fixed baseline,integer 0-12 with floor,share of replicates with a parameter on a boundary,100,information only,,,0.53,,,,,,
+No fixed baseline,integer 0-12 with floor,share of replicates where the optimiser reported convergence,100,information only,,,1.0,,,,,,
+No fixed baseline,integer 0-12 with floor,share of zeros in the simulated scores,100,information only (target 0.34),,0.34,0.3416495374875334,,,,,,

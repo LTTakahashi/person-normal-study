@@ -1,0 +1,31 @@
+section,quantity,pdf_value,recomputed,match,definition
+stage0_counts,People in demographics,216,216,True,distinct uid in Demographics/demographics.csv
+stage0_counts,Person-days in daily sensing,"216,065","216,065",True,rows of Sensing/sensing.csv (one per uid x day; no duplicates)
+stage0_counts,Columns in daily sensing,651,651,True,header fields of Sensing/sensing.csv
+stage0_counts,First calendar date,2017-09-07,2017-09-07,True,earliest day over sensing.csv and general_ema.csv
+stage0_counts,Last calendar date,2022-07-04,2022-07-04 (last sensing day 2022-06-15; last PHQ-4 answer 2022-07-02),True,latest day over sensing.csv and general_ema.csv rows; the last general_ema row carries no PHQ-4
+stage0_counts,"Answered PHQ-4 rows, all four items present","35,348","35,348 (rows with any item: 35,348)",True,rows of general_ema.csv with phq4-1..phq4-4 all non-missing
+stage0_counts,Stored totals differing from the item sum: count,182,182,True,answered rows where phq4_score != phq4-1 + phq4-2 + phq4-3 + phq4-4
+stage0_counts,Stored totals differing from the item sum: size,1 to 3 points,"1 to 6 points (167 differ by 1-3, 15 by 4-6); in 89 people",False,"absolute difference stored minus recomputed, over the mismatching rows"
+stage0_counts,Answered weeks holding two or more answers,"30% to 41%, falling over the years","overall 35.1% of 24,405 answered person-weeks; by calendar year 2017: 41.3%, 2018: 40.9%, 2019: 36.4%, 2020: 31.4%, 2021: 30.3%, 2022: 27.5%",False,ISO weeks (Monday start) with >= 1 answer; share with >= 2; year = calendar year of the week's Monday
+stage0_counts,Median share of weeks answered per person,75%,"74.4% (alternative denominator, days between first and last answer / 7: 75.3%)",False,per person: answered ISO weeks / ISO weeks from first to last answered week inclusive; median over 218 people
+stage0_counts,People with any PHQ-4 answer,218,218,True,distinct uid with >= 1 answered row
+stage0_counts,People with >= 52 answered weeks,178,178,True,answered ISO weeks per uid >= 52
+stage0_counts,People with >= 104 answered weeks,136,136,True,answered ISO weeks per uid >= 104
+stage0_counts,People starting in fall 2017,105,105 (first answer before 1 Sep 2018); 104 strictly in Sep-Dec 2017,True,"first PHQ-4 answer date per uid, split at 1 Sep 2018"
+stage0_counts,People starting in fall 2018,113,113 (first answer on or after 1 Sep 2018); 112 strictly in Sep-Dec 2018,True,"first PHQ-4 answer date per uid, split at 1 Sep 2018"
+stage0_counts,Platform: iPhone only,185,185,True,uid with is_ios = 1 on every sensing day
+stage0_counts,Platform: Android only,21,21,True,uid with is_ios = 0 on every sensing day
+stage0_counts,Platform: switched,14 (once or twice),"14 (13 switched 1x, 1 switched 2x); groups sum to 220",True,uid with both is_ios values; switches = day-to-day changes of is_ios
+stage0_counts,"Sleep, phone use and stillness present",every day,"non-missing on sleep_duration 100.0%, unlock_duration_ep_0 100.0%, unlock_num_ep_0 100.0%, act_still_ep_0 100.0% of person-days; zero-valued on sleep_duration 0.04%, unlock_duration_ep_0 1.73%, unlock_num_ep_0 1.73%, act_still_ep_0 0.00%; quality_activity = 0 on 1.65%",True,share of sensing person-days with a non-missing value
+stage0_counts,Distance and locations visited present,about 80% of days,"loc_dist_ep_0 79.9%, loc_visit_num_ep_0 80.9% of person-days",True,share of sensing person-days with a non-missing value
+stage0_counts,Share of answers equal to 0,34%,33.9% (recomputed total); 33.9% (stored total),True,answered rows with total = 0 / all answered rows
+stage0_counts,Share of answers in the 0 to 3 class,71.5%,71.5% with total <= 3 (stored: 71.5%); 62.4% with total <= 2,True,answered rows with recomputed total <= 3 / all answered rows; total <= 2 shown because the usual PHQ-4 'normal' band is 0-2
+people_reconciliation,uid with a daily-sensing row (the platform groups 185 + 21 + 14),220,220,True,distinct uid in Sensing/sensing.csv
+people_reconciliation,uid with a row in the general survey file,not stated,220; the same 220 uid as daily sensing,True,distinct uid in EMA/general_ema.csv; most rows carry no answer
+people_reconciliation,uid with at least one PHQ-4 answer,218,218; 2 sensing uid have no PHQ-4 answer,True,uid with a row holding all four items
+people_reconciliation,uid in demographics,216,216; all 216 have a PHQ-4 answer; 2 PHQ-4 uid and 4 sensing uid have no demographics row,True,distinct uid in Demographics/demographics.csv
+people_reconciliation,uid in neither demographics nor the PHQ-4 set,not stated,2; both have 30 or fewer sensing days (3 of 220 uid have 30 or fewer),True,set difference; record length = number of sensing days
+people_reconciliation,uid in iPhone step counts / COVID survey,not stated,198 / 181; all are among the 220,True,distinct uid in Sensing/steps.csv and EMA/covid_ema.csv
+people_reconciliation,Union of uid over all files,not stated,220,True,union of the six uid sets
+people_reconciliation,"Enrolled participants (paper: 217 recruited, 215 enrolled)",215,no file holds exactly 215 uid and there is no enrolment field; nearest set is demographics (216),False,cannot be derived from the files without identifying people; not attempted
