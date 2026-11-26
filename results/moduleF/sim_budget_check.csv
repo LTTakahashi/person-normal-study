@@ -1,0 +1,7 @@
+check,k,which,plan_value,module_f_value,abs_diff,within_tol,worlds
+"plan simulated no-sensing BA (complete Gaussian panels, 400 people x 160 weeks per world)",1,lowest world,0.78,0.7656,0.0144,True,Fixed baseline: 0.7815 | Half-year season: 0.7831 | One-year drift: 0.7656 | No fixed baseline: 0.7848
+"plan simulated no-sensing BA (complete Gaussian panels, 400 people x 160 weeks per world)",1,highest world,0.79,0.7848,0.0052,True,Fixed baseline: 0.7815 | Half-year season: 0.7831 | One-year drift: 0.7656 | No fixed baseline: 0.7848
+"plan simulated no-sensing BA (complete Gaussian panels, 400 people x 160 weeks per world)",4,lowest world,0.75,0.738,0.012,True,Fixed baseline: 0.7615 | Half-year season: 0.7608 | One-year drift: 0.7380 | No fixed baseline: 0.7620
+"plan simulated no-sensing BA (complete Gaussian panels, 400 people x 160 weeks per world)",4,highest world,0.77,0.762,0.008,True,Fixed baseline: 0.7615 | Half-year season: 0.7608 | One-year drift: 0.7380 | No fixed baseline: 0.7620
+"plan simulated no-sensing BA (complete Gaussian panels, 400 people x 160 weeks per world)",13,lowest world,0.72,0.7116,0.0084,True,Fixed baseline: 0.7457 | Half-year season: 0.7359 | One-year drift: 0.7116 | No fixed baseline: 0.7349
+"plan simulated no-sensing BA (complete Gaussian panels, 400 people x 160 weeks per world)",13,highest world,0.75,0.7457,0.0043,True,Fixed baseline: 0.7457 | Half-year season: 0.7359 | One-year drift: 0.7116 | No fixed baseline: 0.7349

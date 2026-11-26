@@ -1,0 +1,39 @@
+cutset,rule,part,quantity,feng_target,target_status,rebuild,difference,relative_difference
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,users,215.0,printed (Table 1),213.0,-2.0,-0.009302325581395349
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,samples,24778.0,printed (Table 1),24824.0,46.0,0.0018564855920574703
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,min_per_user,61.0,printed (Table 1),5.0,-56.0,-0.9180327868852459
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,max_per_user,432.0,printed (Table 1),432.0,0.0,0.0
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,class0_n,15477.0,printed (Table 1),15706.0,229.0,0.014796149124507333
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,class1_n,6524.0,printed (Table 1),6449.0,-75.0,-0.011496014714898835
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,class2_n,1795.0,printed (Table 1),1808.0,13.0,0.0072423398328690805
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,class3_n,982.0,printed (Table 1),861.0,-121.0,-0.12321792260692464
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,lowest_share,0.6246,printed (Table 1),0.632694166935224,0.008094166935223912,
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,users,,"derived, not printed (benchmark_specs)",213.0,,
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,samples,5171.0,"derived, not printed (benchmark_specs)",5156.0,-15.0,-0.0029007928833881262
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,min_per_user,,"derived, not printed (benchmark_specs)",2.0,,
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,max_per_user,,"derived, not printed (benchmark_specs)",87.0,,
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,class0_n,2856.0,"derived, not printed (benchmark_specs)",2813.0,-43.0,-0.015056022408963586
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,class1_n,1639.0,"derived, not printed (benchmark_specs)",1647.0,8.0,0.004881025015253203
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,class2_n,438.0,"derived, not printed (benchmark_specs)",475.0,37.0,0.08447488584474885
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,class3_n,238.0,"derived, not printed (benchmark_specs)",221.0,-17.0,-0.07142857142857142
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,lowest_share,0.5523,"derived, not printed (benchmark_specs)",0.545577967416602,-0.0067220325833979855,
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,users,215.0,printed (Table 1),213.0,-2.0,-0.009302325581395349
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,samples,24778.0,printed (Table 1),24824.0,46.0,0.0018564855920574703
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,min_per_user,61.0,printed (Table 1),5.0,-56.0,-0.9180327868852459
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,max_per_user,432.0,printed (Table 1),432.0,0.0,0.0
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,class0_n,15477.0,printed (Table 1),17946.0,2469.0,0.15952704012405505
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,class1_n,6524.0,printed (Table 1),4954.0,-1570.0,-0.24064990803188227
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,class2_n,1795.0,printed (Table 1),1298.0,-497.0,-0.27688022284122565
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,class3_n,982.0,printed (Table 1),626.0,-356.0,-0.3625254582484725
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,lowest_share,0.6246,printed (Table 1),0.7229294231388979,0.09832942313889781,
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,users,,"derived, not printed (benchmark_specs)",213.0,,
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,samples,5171.0,"derived, not printed (benchmark_specs)",5156.0,-15.0,-0.0029007928833881262
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,min_per_user,,"derived, not printed (benchmark_specs)",2.0,,
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,max_per_user,,"derived, not printed (benchmark_specs)",87.0,,
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,class0_n,2856.0,"derived, not printed (benchmark_specs)",3324.0,468.0,0.1638655462184874
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,class1_n,1639.0,"derived, not printed (benchmark_specs)",1315.0,-324.0,-0.19768151311775473
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,class2_n,438.0,"derived, not printed (benchmark_specs)",352.0,-86.0,-0.1963470319634703
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,class3_n,238.0,"derived, not printed (benchmark_specs)",165.0,-73.0,-0.3067226890756303
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,test split,lowest_share,0.5523,"derived, not printed (benchmark_specs)",0.6446858029480217,0.09238580294802168,
+primary_0-2,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,REGISTERED MATCH (samples within 2% AND lowest share within 1 pp),,section 6 Module A,matched,,
+alt_0-3,quality_loc>=8; window d-13..d+0; >= 14 days; user_min 0; split separate,full sample,REGISTERED MATCH (samples within 2% AND lowest share within 1 pp),,section 6 Module A,not matched -> APPROXIMATE,,

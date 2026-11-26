@@ -1,0 +1,61 @@
+world,latent_r,state,level,estimate_type,mean,sd,n_rep,n_people_per_rep
+"plan world, weak calendar",0.25,before_B14,person,descriptive,0.2465724962890814,0.07276893989453723,40,178
+"plan world, weak calendar",0.25,before_B14,person,moment_corrected,0.2518187532250375,0.07501696394795,40,178
+"plan world, weak calendar",0.0,before_B14,term,descriptive,0.05637116997691473,0.02951150888028235,40,178
+"plan world, weak calendar",0.0,before_B14,term,moment_corrected,0.07580455319772934,0.039056369426471164,40,178
+"plan world, weak calendar",0.0,before_B14,week,descriptive,0.0008177028296149299,0.007068639031040054,40,178
+"plan world, weak calendar",0.0,before_B14,week,moment_corrected,0.0008177028296149299,0.007068639031040054,40,178
+"plan world, weak calendar",0.25,after_B14,person,descriptive,0.2462508820120252,0.07302885455540963,40,178
+"plan world, weak calendar",0.25,after_B14,person,moment_corrected,0.25221626411324527,0.07497696038518192,40,178
+"plan world, weak calendar",0.0,after_B14,term,descriptive,-0.0006533405454035468,0.0191807677980756,40,178
+"plan world, weak calendar",0.0,after_B14,term,moment_corrected,-0.0012006997606576475,0.027118828603492184,40,178
+"plan world, weak calendar",0.0,after_B14,week,descriptive,0.0007300825114631411,0.007163932527918395,40,178
+"plan world, weak calendar",0.0,after_B14,week,moment_corrected,0.0007300825114631409,0.007163932527918395,40,178
+"plan world, strong calendar",0.2,before_B14,person,descriptive,0.19193909671932197,0.06620326567126389,40,178
+"plan world, strong calendar",0.2,before_B14,person,moment_corrected,0.17306268018274448,0.07185588772310461,40,178
+"plan world, strong calendar",0.0,before_B14,term,descriptive,0.47708365552097065,0.05621284204483572,40,178
+"plan world, strong calendar",0.0,before_B14,term,moment_corrected,0.5413082444175974,0.056364921454979525,40,178
+"plan world, strong calendar",0.0,before_B14,week,descriptive,0.0003806023597942446,0.0064677035009787125,40,178
+"plan world, strong calendar",0.0,before_B14,week,moment_corrected,0.00038060235979424487,0.0064677035009787125,40,178
+"plan world, strong calendar",0.2,after_B14,person,descriptive,0.19168873705609715,0.06613315650395718,40,178
+"plan world, strong calendar",0.2,after_B14,person,moment_corrected,0.19642683179778006,0.06781397440835735,40,178
+"plan world, strong calendar",0.0,after_B14,term,descriptive,-0.0002396277786013635,0.01186939828125082,40,178
+"plan world, strong calendar",0.0,after_B14,term,moment_corrected,-0.000512422054462589,0.01777795960683772,40,178
+"plan world, strong calendar",0.0,after_B14,week,descriptive,0.0004643810441894258,0.006310380888937374,40,178
+"plan world, strong calendar",0.0,after_B14,week,moment_corrected,0.00046438104418942565,0.006310380888937374,40,178
+"week-level link, no calendar",0.2,before_B14,person,descriptive,0.18792450680477685,0.07692035907857878,40,178
+"week-level link, no calendar",0.2,before_B14,person,moment_corrected,0.19035455325607692,0.07872263998474169,40,178
+"week-level link, no calendar",0.05,before_B14,term,descriptive,0.08932521548571996,0.0165854309304111,40,178
+"week-level link, no calendar",0.05,before_B14,term,moment_corrected,0.04332458819992093,0.023276501788874374,40,178
+"week-level link, no calendar",0.2,before_B14,week,descriptive,0.1993604676724736,0.005579174316446957,40,178
+"week-level link, no calendar",0.2,before_B14,week,moment_corrected,0.1993604676724736,0.005579174316446957,40,178
+"week-level link, no calendar",0.2,after_B14,person,descriptive,0.18957502628155204,0.07789642724515464,40,178
+"week-level link, no calendar",0.2,after_B14,person,moment_corrected,0.19204070834750814,0.07970621167876528,40,178
+"week-level link, no calendar",0.05,after_B14,term,descriptive,0.08895901462782634,0.01692788963602822,40,178
+"week-level link, no calendar",0.05,after_B14,term,moment_corrected,0.04298082360158883,0.023781564472527047,40,178
+"week-level link, no calendar",0.2,after_B14,week,descriptive,0.19826094186208948,0.005619093094857657,40,178
+"week-level link, no calendar",0.2,after_B14,week,moment_corrected,0.19826094186208948,0.005619093094857663,40,178
+"personal term link, no calendar",0.2,before_B14,person,descriptive,0.20876263267826092,0.07012754978148494,40,178
+"personal term link, no calendar",0.2,before_B14,person,moment_corrected,0.2087794155309019,0.07190130967439716,40,178
+"personal term link, no calendar",0.3,before_B14,term,descriptive,0.20706240057561337,0.01711927504919356,40,178
+"personal term link, no calendar",0.3,before_B14,term,moment_corrected,0.2964802305970619,0.022756886881018262,40,178
+"personal term link, no calendar",0.0,before_B14,week,descriptive,-0.001689206203633243,0.005828818475156223,40,178
+"personal term link, no calendar",0.0,before_B14,week,moment_corrected,-0.0016892062036332426,0.005828818475156223,40,178
+"personal term link, no calendar",0.2,after_B14,person,descriptive,0.20889640688481678,0.07087244503979925,40,178
+"personal term link, no calendar",0.2,after_B14,person,moment_corrected,0.20891595917825026,0.07266926420596313,40,178
+"personal term link, no calendar",0.3,after_B14,term,descriptive,0.20685070415386778,0.017495043771562312,40,178
+"personal term link, no calendar",0.3,after_B14,term,moment_corrected,0.29668779854409694,0.023241242513660474,40,178
+"personal term link, no calendar",0.0,after_B14,week,descriptive,-0.0017559258572797574,0.005769326775751857,40,178
+"personal term link, no calendar",0.0,after_B14,week,moment_corrected,-0.0017559258572797578,0.005769326775751858,40,178
+null world,0.0,before_B14,person,descriptive,0.007579719695743804,0.08092432521758916,40,178
+null world,0.0,before_B14,person,moment_corrected,0.007757970138761039,0.08292487096341804,40,178
+null world,0.0,before_B14,term,descriptive,0.0013398110053955813,0.017706831141054754,40,178
+null world,0.0,before_B14,term,moment_corrected,0.0019926341404311134,0.02496226065961597,40,178
+null world,0.0,before_B14,week,descriptive,-0.00025368504435878804,0.007795158122522407,40,178
+null world,0.0,before_B14,week,moment_corrected,-0.0002536850443587881,0.007795158122522407,40,178
+null world,0.0,after_B14,person,descriptive,0.007424168531920986,0.08227312963798912,40,178
+null world,0.0,after_B14,person,moment_corrected,0.007585957590427242,0.08430736584636721,40,178
+null world,0.0,after_B14,term,descriptive,0.001826627285917265,0.017770286028853242,40,178
+null world,0.0,after_B14,term,moment_corrected,0.0027416000370672653,0.02506205766377672,40,178
+null world,0.0,after_B14,week,descriptive,-0.00037666682513611395,0.00771683919311692,40,178
+null world,0.0,after_B14,week,moment_corrected,-0.00037666682513611395,0.0077168391931169205,40,178

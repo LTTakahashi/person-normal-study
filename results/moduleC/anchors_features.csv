@@ -1,0 +1,253 @@
+run,stratum,series,anchor,gap,gap_lo,gap_hi,r_pearson,r_pearson_lo,r_pearson_hi,r_spearman,r_spearman_lo,r_spearman_hi,n_pairs,n_people,suppressed_lt10_people,n_people_set,status
+main,within_platform,sleep_duration,one_week,1,1,1,0.737847,0.678529,0.783267,0.687259,0.650557,0.720522,26198,166,False,166,registered
+main,within_platform,sleep_duration,one_term,13,12,14,0.418475,0.308555,0.517679,0.513556,0.455591,0.566673,69713,166,False,166,registered
+main,within_platform,sleep_duration,one_year,52,50,54,0.274936,0.168715,0.387148,0.422008,0.352531,0.486941,85728,166,False,166,registered
+main,within_platform,sleep_duration,three_years,156,150,162,0.24643,0.14574,0.356404,0.341525,0.231385,0.435169,49680,143,False,166,registered
+main,within_platform,unlock_duration_ep_0,one_week,1,1,1,0.828186,0.797437,0.851342,0.808968,0.782827,0.830488,26198,166,False,166,registered
+main,within_platform,unlock_duration_ep_0,one_term,13,12,14,0.611954,0.544969,0.665501,0.605467,0.552798,0.653271,69713,166,False,166,registered
+main,within_platform,unlock_duration_ep_0,one_year,52,50,54,0.509751,0.429025,0.5737,0.517178,0.443713,0.582348,85728,166,False,166,registered
+main,within_platform,unlock_duration_ep_0,three_years,156,150,162,0.405833,0.273129,0.527233,0.437733,0.336207,0.531495,49680,143,False,166,registered
+main,within_platform,unlock_num_ep_0,one_week,1,1,1,0.89525,0.873708,0.910509,0.876536,0.857795,0.892294,26198,166,False,166,registered
+main,within_platform,unlock_num_ep_0,one_term,13,12,14,0.699146,0.640984,0.741964,0.672853,0.621446,0.71622,69713,166,False,166,registered
+main,within_platform,unlock_num_ep_0,one_year,52,50,54,0.553732,0.461512,0.622871,0.575179,0.504163,0.635739,85728,166,False,166,registered
+main,within_platform,unlock_num_ep_0,three_years,156,150,162,0.532279,0.403307,0.617021,0.472737,0.381453,0.556239,49680,143,False,166,registered
+main,within_platform,act_still_ep_0,one_week,1,1,1,0.733527,0.70058,0.761202,0.697131,0.664546,0.726197,26198,166,False,166,registered
+main,within_platform,act_still_ep_0,one_term,13,12,14,0.504326,0.452697,0.545568,0.49662,0.449348,0.539921,69713,166,False,166,registered
+main,within_platform,act_still_ep_0,one_year,52,50,54,0.348848,0.284537,0.404012,0.393261,0.329713,0.449627,85728,166,False,166,registered
+main,within_platform,act_still_ep_0,three_years,156,150,162,0.377293,0.30079,0.442575,0.408714,0.324046,0.480133,49680,143,False,166,registered
+main,within_platform,loc_dist_ep_0,one_week,1,1,1,0.657545,0.611074,0.694387,0.550206,0.514988,0.58275,20471,165,False,166,registered
+main,within_platform,loc_dist_ep_0,one_term,13,12,14,0.344522,0.279843,0.401061,0.285299,0.240988,0.32778,52093,165,False,166,registered
+main,within_platform,loc_dist_ep_0,one_year,52,50,54,0.222059,0.168198,0.260565,0.213237,0.171168,0.255728,58310,157,False,166,registered
+main,within_platform,loc_dist_ep_0,three_years,156,150,162,0.19395,0.108095,0.272522,0.199188,0.111295,0.282134,29433,93,False,166,registered
+main,within_platform,loc_visit_num_ep_0,one_week,1,1,1,0.684431,0.655204,0.712793,0.64168,0.620695,0.66139,20511,166,False,166,registered
+main,within_platform,loc_visit_num_ep_0,one_term,13,12,14,0.274062,0.220562,0.322507,0.261738,0.223956,0.302422,52230,165,False,166,registered
+main,within_platform,loc_visit_num_ep_0,one_year,52,50,54,0.148907,0.0713771,0.211612,0.154121,0.103524,0.203799,58494,158,False,166,registered
+main,within_platform,loc_visit_num_ep_0,three_years,156,150,162,0.219383,0.134274,0.29698,0.224143,0.134027,0.310488,29806,103,False,166,registered
+main,within_platform,phq4,one_week,1,1,1,0.772636,0.720571,0.813068,0.741639,0.705527,0.773598,17873,166,False,166,registered
+main,within_platform,phq4,one_term,13,12,14,0.599701,0.501992,0.672078,0.564305,0.503015,0.618134,47000,166,False,166,registered
+main,within_platform,phq4,one_year,52,50,54,0.507232,0.404025,0.587824,0.484414,0.407268,0.549897,57086,166,False,166,registered
+main,within_platform,phq4,three_years,156,150,162,0.353469,0.246943,0.450061,0.350947,0.255762,0.43621,30326,140,False,166,registered
+main,ios,sleep_duration,one_week,1,1,1,0.736964,0.673833,0.787386,0.68727,0.650104,0.718569,23701,149,False,149,registered (B19 platform reporting)
+main,ios,sleep_duration,one_term,13,12,14,0.410611,0.289061,0.526313,0.513638,0.45765,0.563754,63085,149,False,149,registered (B19 platform reporting)
+main,ios,sleep_duration,one_year,52,50,54,0.278767,0.164293,0.404949,0.422113,0.349481,0.486614,77579,149,False,149,registered (B19 platform reporting)
+main,ios,sleep_duration,three_years,156,150,162,0.287751,0.176405,0.396455,0.34166,0.23724,0.440537,45766,130,False,149,registered (B19 platform reporting)
+main,ios,unlock_duration_ep_0,one_week,1,1,1,0.812636,0.785428,0.837268,0.808943,0.782831,0.832115,23701,149,False,149,registered (B19 platform reporting)
+main,ios,unlock_duration_ep_0,one_term,13,12,14,0.598009,0.536018,0.653425,0.605478,0.550516,0.656163,63085,149,False,149,registered (B19 platform reporting)
+main,ios,unlock_duration_ep_0,one_year,52,50,54,0.507933,0.420454,0.579735,0.517255,0.442004,0.583897,77579,149,False,149,registered (B19 platform reporting)
+main,ios,unlock_duration_ep_0,three_years,156,150,162,0.441715,0.334211,0.538031,0.437848,0.336414,0.532769,45766,130,False,149,registered (B19 platform reporting)
+main,ios,unlock_num_ep_0,one_week,1,1,1,0.89425,0.868771,0.913258,0.876496,0.857636,0.892523,23701,149,False,149,registered (B19 platform reporting)
+main,ios,unlock_num_ep_0,one_term,13,12,14,0.696451,0.630811,0.747257,0.672781,0.621966,0.719867,63085,149,False,149,registered (B19 platform reporting)
+main,ios,unlock_num_ep_0,one_year,52,50,54,0.569895,0.478585,0.644764,0.575253,0.499787,0.637256,77579,149,False,149,registered (B19 platform reporting)
+main,ios,unlock_num_ep_0,three_years,156,150,162,0.501876,0.351492,0.611494,0.472596,0.37969,0.562713,45766,130,False,149,registered (B19 platform reporting)
+main,ios,act_still_ep_0,one_week,1,1,1,0.717234,0.679409,0.750832,0.696999,0.66391,0.726355,23701,149,False,149,registered (B19 platform reporting)
+main,ios,act_still_ep_0,one_term,13,12,14,0.491942,0.43478,0.540291,0.496563,0.445536,0.540153,63085,149,False,149,registered (B19 platform reporting)
+main,ios,act_still_ep_0,one_year,52,50,54,0.352143,0.283676,0.413645,0.393331,0.3291,0.449583,77579,149,False,149,registered (B19 platform reporting)
+main,ios,act_still_ep_0,three_years,156,150,162,0.37911,0.299205,0.452433,0.408718,0.328748,0.485814,45766,130,False,149,registered (B19 platform reporting)
+main,ios,loc_dist_ep_0,one_week,1,1,1,0.63532,0.58421,0.681025,0.549846,0.517476,0.580971,17980,148,False,149,registered (B19 platform reporting)
+main,ios,loc_dist_ep_0,one_term,13,12,14,0.330901,0.261769,0.39752,0.285081,0.239586,0.327752,45484,148,False,149,registered (B19 platform reporting)
+main,ios,loc_dist_ep_0,one_year,52,50,54,0.197844,0.150109,0.240495,0.212787,0.17018,0.253841,50186,140,False,149,registered (B19 platform reporting)
+main,ios,loc_dist_ep_0,three_years,156,150,162,0.1961,0.0939146,0.302975,0.198842,0.109753,0.287205,25531,80,False,149,registered (B19 platform reporting)
+main,ios,loc_visit_num_ep_0,one_week,1,1,1,0.681313,0.651729,0.713048,0.641566,0.620467,0.660337,18019,149,False,149,registered (B19 platform reporting)
+main,ios,loc_visit_num_ep_0,one_term,13,12,14,0.253794,0.201483,0.301609,0.261503,0.22042,0.298269,45616,148,False,149,registered (B19 platform reporting)
+main,ios,loc_visit_num_ep_0,one_year,52,50,54,0.136464,0.0544129,0.208469,0.153898,0.100119,0.204471,50365,141,False,149,registered (B19 platform reporting)
+main,ios,loc_visit_num_ep_0,three_years,156,150,162,0.214012,0.128076,0.294889,0.224106,0.127812,0.314167,25904,90,False,149,registered (B19 platform reporting)
+main,ios,phq4,one_week,1,1,1,0.767011,0.711485,0.812247,0.741646,0.705937,0.77276,15566,149,False,149,registered (B19 platform reporting)
+main,ios,phq4,one_term,13,12,14,0.588813,0.487411,0.669905,0.564251,0.504997,0.618004,40872,149,False,149,registered (B19 platform reporting)
+main,ios,phq4,one_year,52,50,54,0.497769,0.386629,0.587444,0.484487,0.409842,0.549456,49588,149,False,149,registered (B19 platform reporting)
+main,ios,phq4,three_years,156,150,162,0.376093,0.275879,0.466745,0.351514,0.261114,0.434873,27074,127,False,149,registered (B19 platform reporting)
+main,android,sleep_duration,one_week,1,1,1,0.744149,0.572654,0.825688,0.677673,0.576606,0.747681,2497,17,False,17,registered (B19 platform reporting)
+main,android,sleep_duration,one_term,13,12,14,0.477711,0.28103,0.569174,0.443086,0.289977,0.559622,6628,17,False,17,registered (B19 platform reporting)
+main,android,sleep_duration,one_year,52,50,54,0.245208,0.145514,0.355224,0.331277,0.190031,0.429429,8149,17,False,17,registered (B19 platform reporting)
+main,android,sleep_duration,three_years,156,150,162,0.0760229,-0.162513,0.294793,0.126178,-0.0892073,0.387113,3914,13,False,17,registered (B19 platform reporting)
+main,android,unlock_duration_ep_0,one_week,1,1,1,0.862269,0.771919,0.904488,0.830181,0.751234,0.876644,2497,17,False,17,registered (B19 platform reporting)
+main,android,unlock_duration_ep_0,one_term,13,12,14,0.644488,0.432735,0.761187,0.596076,0.429601,0.7028,6628,17,False,17,registered (B19 platform reporting)
+main,android,unlock_duration_ep_0,one_year,52,50,54,0.516214,0.300031,0.656304,0.450587,0.244765,0.591771,8149,17,False,17,registered (B19 platform reporting)
+main,android,unlock_duration_ep_0,three_years,156,150,162,0.30026,-0.284417,0.617468,0.252698,-0.227738,0.594027,3914,13,False,17,registered (B19 platform reporting)
+main,android,unlock_num_ep_0,one_week,1,1,1,0.899977,0.859762,0.924304,0.91063,0.861851,0.939418,2497,17,False,17,registered (B19 platform reporting)
+main,android,unlock_num_ep_0,one_term,13,12,14,0.712593,0.582951,0.794169,0.734767,0.583562,0.823848,6628,17,False,17,registered (B19 platform reporting)
+main,android,unlock_num_ep_0,one_year,52,50,54,0.478655,0.205239,0.659693,0.511613,0.223844,0.704524,8149,17,False,17,registered (B19 platform reporting)
+main,android,unlock_num_ep_0,three_years,156,150,162,0.722784,0.395345,0.836975,0.697057,0.40294,0.854259,3914,13,False,17,registered (B19 platform reporting)
+main,android,act_still_ep_0,one_week,1,1,1,0.81175,0.746474,0.849146,0.809755,0.754294,0.84217,2497,17,False,17,registered (B19 platform reporting)
+main,android,act_still_ep_0,one_term,13,12,14,0.566516,0.443597,0.638151,0.545687,0.403898,0.630319,6628,17,False,17,registered (B19 platform reporting)
+main,android,act_still_ep_0,one_year,52,50,54,0.335046,0.160243,0.45996,0.333226,0.154194,0.45758,8149,17,False,17,registered (B19 platform reporting)
+main,android,act_still_ep_0,three_years,156,150,162,0.403799,0.155372,0.588117,0.402491,0.147022,0.602651,3914,13,False,17,registered (B19 platform reporting)
+main,android,loc_dist_ep_0,one_week,1,1,1,0.734467,0.64208,0.787686,0.685452,0.597541,0.744446,2491,17,False,17,registered (B19 platform reporting)
+main,android,loc_dist_ep_0,one_term,13,12,14,0.389069,0.220151,0.505967,0.356249,0.175356,0.488875,6609,17,False,17,registered (B19 platform reporting)
+main,android,loc_dist_ep_0,one_year,52,50,54,0.291946,0.133761,0.367362,0.319286,0.141027,0.42437,8124,17,False,17,registered (B19 platform reporting)
+main,android,loc_dist_ep_0,three_years,156,150,162,0.199335,0.0432866,0.319501,0.296183,0.119885,0.408791,3902,13,False,17,registered (B19 platform reporting)
+main,android,loc_visit_num_ep_0,one_week,1,1,1,0.701819,0.605402,0.76328,0.684762,0.6068,0.739318,2492,17,False,17,registered (B19 platform reporting)
+main,android,loc_visit_num_ep_0,one_term,13,12,14,0.385781,0.188637,0.516438,0.338789,0.160798,0.480973,6614,17,False,17,registered (B19 platform reporting)
+main,android,loc_visit_num_ep_0,one_year,52,50,54,0.212994,0.0529462,0.316277,0.20694,0.0544508,0.320506,8129,17,False,17,registered (B19 platform reporting)
+main,android,loc_visit_num_ep_0,three_years,156,150,162,0.247859,-0.0471297,0.458015,0.234973,-0.0382091,0.457619,3902,13,False,17,registered (B19 platform reporting)
+main,android,phq4,one_week,1,1,1,0.817786,0.647617,0.881093,0.739511,0.622752,0.822757,2307,17,False,17,registered (B19 platform reporting)
+main,android,phq4,one_term,13,12,14,0.68631,0.391362,0.791153,0.580501,0.398179,0.712929,6128,17,False,17,registered (B19 platform reporting)
+main,android,phq4,one_year,52,50,54,0.587358,0.278694,0.696747,0.463101,0.256566,0.613702,7498,17,False,17,registered (B19 platform reporting)
+main,android,phq4,three_years,156,150,162,0.0697371,-0.198041,0.379749,0.0237635,-0.240462,0.33151,3252,13,False,17,registered (B19 platform reporting)
+switchers,within_platform,sleep_duration,one_week,1,1,1,0.809213,0.428988,0.917972,0.558037,0.421075,0.651864,1861,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,sleep_duration,one_term,13,12,14,0.670231,0.122689,0.84444,0.255487,0.118012,0.393008,4518,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,sleep_duration,one_year,52,50,54,0.492995,0.0174313,0.761883,0.11867,0.00323825,0.215419,4213,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,sleep_duration,three_years,156,150,162,,,,,,,1188,7,True,12,EXPLORATORY (B19)
+switchers,within_platform,unlock_duration_ep_0,one_week,1,1,1,0.786793,0.677817,0.83818,0.735756,0.640178,0.793804,1861,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,unlock_duration_ep_0,one_term,13,12,14,0.555735,0.265108,0.693733,0.429885,0.188871,0.588186,4518,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,unlock_duration_ep_0,one_year,52,50,54,0.469727,0.161038,0.569445,0.320255,0.0100213,0.531784,4213,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,unlock_duration_ep_0,three_years,156,150,162,,,,,,,1188,7,True,12,EXPLORATORY (B19)
+switchers,within_platform,unlock_num_ep_0,one_week,1,1,1,0.911537,0.84056,0.926279,0.87281,0.800529,0.908583,1861,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,unlock_num_ep_0,one_term,13,12,14,0.71308,0.496608,0.778397,0.672819,0.450116,0.768764,4518,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,unlock_num_ep_0,one_year,52,50,54,0.622911,0.166378,0.75797,0.518353,0.0796106,0.678909,4213,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,unlock_num_ep_0,three_years,156,150,162,,,,,,,1188,7,True,12,EXPLORATORY (B19)
+switchers,within_platform,act_still_ep_0,one_week,1,1,1,0.730557,0.608841,0.790066,0.726974,0.600776,0.795326,1861,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,act_still_ep_0,one_term,13,12,14,0.553799,0.37339,0.654418,0.547444,0.3348,0.671113,4518,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,act_still_ep_0,one_year,52,50,54,0.446173,0.213221,0.541072,0.52417,0.256655,0.641047,4213,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,act_still_ep_0,three_years,156,150,162,,,,,,,1188,7,True,12,EXPLORATORY (B19)
+switchers,within_platform,loc_dist_ep_0,one_week,1,1,1,0.580978,0.465542,0.660347,0.545107,0.422128,0.638513,1670,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,loc_dist_ep_0,one_term,13,12,14,0.311447,0.127135,0.437332,0.289104,0.10467,0.445439,3903,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,loc_dist_ep_0,one_year,52,50,54,0.165226,-0.0102784,0.327818,0.202153,0.0143635,0.372158,3419,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,loc_dist_ep_0,three_years,156,150,162,,,,,,,924,7,True,12,EXPLORATORY (B19)
+switchers,within_platform,loc_visit_num_ep_0,one_week,1,1,1,0.715973,0.627578,0.770259,0.597371,0.529848,0.644929,1678,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,loc_visit_num_ep_0,one_term,13,12,14,0.0882102,-0.175009,0.32351,0.145204,-0.0258155,0.29407,3935,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,loc_visit_num_ep_0,one_year,52,50,54,0.146111,-0.100052,0.313714,0.0514357,-0.0894093,0.219679,3432,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,loc_visit_num_ep_0,three_years,156,150,162,,,,,,,924,7,True,12,EXPLORATORY (B19)
+switchers,within_platform,phq4,one_week,1,1,1,0.718248,0.581514,0.785349,0.757614,0.591261,0.862002,1361,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,phq4,one_term,13,12,14,0.55202,0.2755,0.664323,0.573276,0.293073,0.744411,3220,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,phq4,one_year,52,50,54,0.434415,0.0670501,0.593527,0.454706,0.118379,0.675118,2912,12,False,12,EXPLORATORY (B19)
+switchers,within_platform,phq4,three_years,156,150,162,,,,,,,540,6,True,12,EXPLORATORY (B19)
+completers (B5),within_platform,sleep_duration,one_week,1,1,1,0.756868,0.682707,0.806504,0.715314,0.670739,0.7506,18320,106,False,106,registered robustness
+completers (B5),within_platform,sleep_duration,one_term,13,12,14,0.472445,0.33909,0.57789,0.558947,0.491725,0.613223,49246,106,False,106,registered robustness
+completers (B5),within_platform,sleep_duration,one_year,52,50,54,0.299734,0.173969,0.436719,0.466247,0.382183,0.539287,62364,106,False,106,registered robustness
+completers (B5),within_platform,sleep_duration,three_years,156,150,162,0.255926,0.151439,0.376405,0.355136,0.243725,0.460475,43816,105,False,106,registered robustness
+completers (B5),within_platform,unlock_duration_ep_0,one_week,1,1,1,0.831808,0.796173,0.853241,0.815753,0.781633,0.841973,18320,106,False,106,registered robustness
+completers (B5),within_platform,unlock_duration_ep_0,one_term,13,12,14,0.617649,0.540412,0.672932,0.614249,0.542172,0.673508,49246,106,False,106,registered robustness
+completers (B5),within_platform,unlock_duration_ep_0,one_year,52,50,54,0.520406,0.422565,0.589096,0.522834,0.424016,0.602179,62364,106,False,106,registered robustness
+completers (B5),within_platform,unlock_duration_ep_0,three_years,156,150,162,0.423612,0.266459,0.553565,0.452407,0.336388,0.548579,43816,105,False,106,registered robustness
+completers (B5),within_platform,unlock_num_ep_0,one_week,1,1,1,0.89091,0.859366,0.911317,0.873792,0.849004,0.893115,18320,106,False,106,registered robustness
+completers (B5),within_platform,unlock_num_ep_0,one_term,13,12,14,0.694611,0.615043,0.748935,0.670156,0.605913,0.721456,49246,106,False,106,registered robustness
+completers (B5),within_platform,unlock_num_ep_0,one_year,52,50,54,0.560602,0.445765,0.641713,0.564432,0.477179,0.637695,62364,106,False,106,registered robustness
+completers (B5),within_platform,unlock_num_ep_0,three_years,156,150,162,0.517936,0.362708,0.614696,0.464522,0.362539,0.562295,43816,105,False,106,registered robustness
+completers (B5),within_platform,act_still_ep_0,one_week,1,1,1,0.748085,0.705717,0.779939,0.725071,0.684076,0.758474,18320,106,False,106,registered robustness
+completers (B5),within_platform,act_still_ep_0,one_term,13,12,14,0.533082,0.470262,0.578034,0.54066,0.479924,0.590736,49246,106,False,106,registered robustness
+completers (B5),within_platform,act_still_ep_0,one_year,52,50,54,0.366436,0.282195,0.43304,0.426945,0.347533,0.494591,62364,106,False,106,registered robustness
+completers (B5),within_platform,act_still_ep_0,three_years,156,150,162,0.387134,0.307841,0.456276,0.42182,0.334006,0.495063,43816,105,False,106,registered robustness
+completers (B5),within_platform,loc_dist_ep_0,one_week,1,1,1,0.676781,0.616848,0.723379,0.565912,0.523783,0.605845,14110,105,False,106,registered robustness
+completers (B5),within_platform,loc_dist_ep_0,one_term,13,12,14,0.368826,0.284875,0.435543,0.300868,0.245466,0.353634,36193,105,False,106,registered robustness
+completers (B5),within_platform,loc_dist_ep_0,one_year,52,50,54,0.249517,0.179434,0.287364,0.228378,0.174778,0.274648,41954,100,False,106,registered robustness
+completers (B5),within_platform,loc_dist_ep_0,three_years,156,150,162,0.207467,0.107398,0.294313,0.202821,0.107009,0.292748,26323,71,False,106,registered robustness
+completers (B5),within_platform,loc_visit_num_ep_0,one_week,1,1,1,0.691224,0.649972,0.726926,0.642373,0.615835,0.66523,14143,106,False,106,registered robustness
+completers (B5),within_platform,loc_visit_num_ep_0,one_term,13,12,14,0.292582,0.215983,0.347755,0.268969,0.21599,0.314744,36312,105,False,106,registered robustness
+completers (B5),within_platform,loc_visit_num_ep_0,one_year,52,50,54,0.152521,0.0504102,0.234632,0.161167,0.0934358,0.216769,42095,101,False,106,registered robustness
+completers (B5),within_platform,loc_visit_num_ep_0,three_years,156,150,162,0.216277,0.116232,0.299242,0.224363,0.12374,0.313912,26656,78,False,106,registered robustness
+completers (B5),within_platform,phq4,one_week,1,1,1,0.79061,0.723869,0.841679,0.750446,0.707547,0.789051,12652,106,False,106,registered robustness
+completers (B5),within_platform,phq4,one_term,13,12,14,0.633928,0.512721,0.723504,0.572016,0.496639,0.642401,33480,106,False,106,registered robustness
+completers (B5),within_platform,phq4,one_year,52,50,54,0.53702,0.406708,0.631854,0.4847,0.391602,0.569831,42053,106,False,106,registered robustness
+completers (B5),within_platform,phq4,three_years,156,150,162,0.34814,0.236032,0.455816,0.344525,0.248844,0.437295,27339,105,False,106,registered robustness
+cohort 2017 (B6),within_platform,sleep_duration,one_week,1,1,1,0.730303,0.650916,0.783386,0.667445,0.614908,0.709578,12661,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,sleep_duration,one_term,13,12,14,0.371079,0.251195,0.478592,0.461268,0.381847,0.529438,33816,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,sleep_duration,one_year,52,50,54,0.154363,0.0759984,0.258776,0.343887,0.245129,0.427569,42065,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,sleep_duration,three_years,156,150,162,0.162907,0.0245749,0.321541,0.245501,0.077546,0.386091,24431,71,False,79,registered robustness
+cohort 2017 (B6),within_platform,unlock_duration_ep_0,one_week,1,1,1,0.81709,0.777679,0.84195,0.800956,0.76154,0.832132,12661,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,unlock_duration_ep_0,one_term,13,12,14,0.582969,0.502013,0.639976,0.588213,0.507087,0.651999,33816,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,unlock_duration_ep_0,one_year,52,50,54,0.481924,0.35763,0.566835,0.491711,0.377806,0.58355,42065,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,unlock_duration_ep_0,three_years,156,150,162,0.275725,0.0991291,0.460195,0.339314,0.180211,0.473757,24431,71,False,79,registered robustness
+cohort 2017 (B6),within_platform,unlock_num_ep_0,one_week,1,1,1,0.872939,0.847189,0.891567,0.876994,0.850255,0.897946,12661,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,unlock_num_ep_0,one_term,13,12,14,0.656019,0.586085,0.705747,0.67403,0.602185,0.731051,33816,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,unlock_num_ep_0,one_year,52,50,54,0.49287,0.382454,0.576762,0.569749,0.465988,0.653854,42065,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,unlock_num_ep_0,three_years,156,150,162,0.500935,0.389491,0.594444,0.55869,0.430209,0.662553,24431,71,False,79,registered robustness
+cohort 2017 (B6),within_platform,act_still_ep_0,one_week,1,1,1,0.732457,0.676273,0.772239,0.707449,0.657682,0.744081,12661,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,act_still_ep_0,one_term,13,12,14,0.51529,0.437746,0.573276,0.515372,0.445249,0.569246,33816,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,act_still_ep_0,one_year,52,50,54,0.323704,0.227727,0.404066,0.394504,0.309054,0.467401,42065,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,act_still_ep_0,three_years,156,150,162,0.372517,0.2672,0.472443,0.433679,0.318563,0.526313,24431,71,False,79,registered robustness
+cohort 2017 (B6),within_platform,loc_dist_ep_0,one_week,1,1,1,0.606789,0.538239,0.674453,0.525988,0.474464,0.574934,9844,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,loc_dist_ep_0,one_term,13,12,14,0.313115,0.20554,0.420309,0.264924,0.19681,0.329918,25069,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,loc_dist_ep_0,one_year,52,50,54,0.169616,0.116803,0.21084,0.193729,0.133463,0.251329,28716,73,False,79,registered robustness
+cohort 2017 (B6),within_platform,loc_dist_ep_0,three_years,156,150,162,0.233272,0.0896943,0.348473,0.21542,0.0747557,0.34537,14117,47,False,79,registered robustness
+cohort 2017 (B6),within_platform,loc_visit_num_ep_0,one_week,1,1,1,0.698393,0.650257,0.73733,0.657109,0.627029,0.684279,9863,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,loc_visit_num_ep_0,one_term,13,12,14,0.30869,0.226063,0.36786,0.289186,0.227191,0.343045,25137,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,loc_visit_num_ep_0,one_year,52,50,54,0.169927,0.0434845,0.26709,0.188761,0.100283,0.264156,28818,74,False,79,registered robustness
+cohort 2017 (B6),within_platform,loc_visit_num_ep_0,three_years,156,150,162,0.299683,0.156556,0.390744,0.253899,0.119406,0.371892,14380,53,False,79,registered robustness
+cohort 2017 (B6),within_platform,phq4,one_week,1,1,1,0.781252,0.71304,0.832472,0.747969,0.695653,0.791187,8767,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,phq4,one_term,13,12,14,0.622211,0.498833,0.70911,0.581383,0.496171,0.653883,23207,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,phq4,one_year,52,50,54,0.516623,0.384457,0.610698,0.505447,0.401258,0.590902,28250,79,False,79,registered robustness
+cohort 2017 (B6),within_platform,phq4,three_years,156,150,162,0.354355,0.170286,0.509777,0.318484,0.177932,0.444248,16013,69,False,79,registered robustness
+cohort 2018 (B6),within_platform,sleep_duration,one_week,1,1,1,0.744731,0.653938,0.814037,0.70622,0.650201,0.753124,13537,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,sleep_duration,one_term,13,12,14,0.465756,0.29303,0.614162,0.564242,0.478507,0.633688,35897,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,sleep_duration,one_year,52,50,54,0.412305,0.26251,0.534597,0.500421,0.398333,0.584549,43663,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,sleep_duration,three_years,156,150,162,0.323531,0.19796,0.461841,0.445049,0.314475,0.55728,25249,72,False,87,registered robustness
+cohort 2018 (B6),within_platform,unlock_duration_ep_0,one_week,1,1,1,0.830107,0.781408,0.859422,0.813616,0.775261,0.843982,13537,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,unlock_duration_ep_0,one_term,13,12,14,0.619697,0.514879,0.685157,0.61765,0.536685,0.682865,35897,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,unlock_duration_ep_0,one_year,52,50,54,0.516288,0.403907,0.595597,0.540968,0.433967,0.624545,43663,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,unlock_duration_ep_0,three_years,156,150,162,0.523334,0.367665,0.620488,0.538155,0.403902,0.649848,25249,72,False,87,registered robustness
+cohort 2018 (B6),within_platform,unlock_num_ep_0,one_week,1,1,1,0.906608,0.876021,0.923453,0.875948,0.847912,0.897064,13537,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,unlock_num_ep_0,one_term,13,12,14,0.72262,0.640175,0.771863,0.672696,0.593939,0.732726,35897,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,unlock_num_ep_0,one_year,52,50,54,0.60758,0.471597,0.689301,0.589012,0.487072,0.670478,43663,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,unlock_num_ep_0,three_years,156,150,162,0.608404,0.416087,0.703204,0.470568,0.3125,0.592824,25249,72,False,87,registered robustness
+cohort 2018 (B6),within_platform,act_still_ep_0,one_week,1,1,1,0.733199,0.681258,0.768291,0.685515,0.636997,0.727077,13537,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,act_still_ep_0,one_term,13,12,14,0.492333,0.410001,0.55212,0.476433,0.401718,0.543318,35897,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,act_still_ep_0,one_year,52,50,54,0.37215,0.273446,0.44269,0.391688,0.289802,0.481643,43663,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,act_still_ep_0,three_years,156,150,162,0.408083,0.288081,0.494684,0.388792,0.268419,0.493591,25249,72,False,87,registered robustness
+cohort 2018 (B6),within_platform,loc_dist_ep_0,one_week,1,1,1,0.687144,0.62729,0.730478,0.56365,0.516516,0.609802,10627,86,False,87,registered robustness
+cohort 2018 (B6),within_platform,loc_dist_ep_0,one_term,13,12,14,0.354159,0.266267,0.415979,0.288299,0.227973,0.344676,27024,86,False,87,registered robustness
+cohort 2018 (B6),within_platform,loc_dist_ep_0,one_year,52,50,54,0.233922,0.14609,0.283733,0.203708,0.139108,0.262634,29594,84,False,87,registered robustness
+cohort 2018 (B6),within_platform,loc_dist_ep_0,three_years,156,150,162,0.159872,0.0579041,0.244565,0.187013,0.0812641,0.285402,15316,46,False,87,registered robustness
+cohort 2018 (B6),within_platform,loc_visit_num_ep_0,one_week,1,1,1,0.664985,0.637184,0.685758,0.624814,0.594806,0.650621,10648,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,loc_visit_num_ep_0,one_term,13,12,14,0.224143,0.163906,0.273386,0.228645,0.173653,0.276889,27093,86,False,87,registered robustness
+cohort 2018 (B6),within_platform,loc_visit_num_ep_0,one_year,52,50,54,0.113345,0.0506869,0.162604,0.106447,0.0406552,0.16673,29676,84,False,87,registered robustness
+cohort 2018 (B6),within_platform,loc_visit_num_ep_0,three_years,156,150,162,0.150281,0.0400839,0.254049,0.191697,0.0630712,0.303606,15426,50,False,87,registered robustness
+cohort 2018 (B6),within_platform,phq4,one_week,1,1,1,0.762328,0.682783,0.818558,0.729943,0.67812,0.771772,9106,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,phq4,one_term,13,12,14,0.572802,0.428072,0.678902,0.537269,0.450985,0.609968,23793,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,phq4,one_year,52,50,54,0.494493,0.333637,0.611809,0.456117,0.342949,0.548058,28836,87,False,87,registered robustness
+cohort 2018 (B6),within_platform,phq4,three_years,156,150,162,0.342272,0.234179,0.430785,0.379054,0.260338,0.471534,14313,71,False,87,registered robustness
+pre-remote weeks only (B9),within_platform,sleep_duration,one_week,1,1,1,0.725215,0.652743,0.778788,0.672176,0.632244,0.706171,14322,166,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,sleep_duration,one_term,13,12,14,0.344638,0.225118,0.45375,0.473271,0.40548,0.532743,36142,166,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,sleep_duration,one_year,52,50,54,0.217501,0.142978,0.316889,0.3925,0.316412,0.463109,31652,164,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,sleep_duration,three_years,156,150,162,,,,,,,0,0,True,166,registered robustness
+pre-remote weeks only (B9),within_platform,unlock_duration_ep_0,one_week,1,1,1,0.812758,0.782932,0.835041,0.803086,0.773779,0.826468,14322,166,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,unlock_duration_ep_0,one_term,13,12,14,0.592987,0.52614,0.646206,0.595947,0.533824,0.648988,36142,166,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,unlock_duration_ep_0,one_year,52,50,54,0.484471,0.386682,0.564614,0.514944,0.424984,0.590959,31652,164,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,unlock_duration_ep_0,three_years,156,150,162,,,,,,,0,0,True,166,registered robustness
+pre-remote weeks only (B9),within_platform,unlock_num_ep_0,one_week,1,1,1,0.897851,0.872778,0.914956,0.879841,0.859144,0.89734,14322,166,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,unlock_num_ep_0,one_term,13,12,14,0.701569,0.639244,0.749815,0.665914,0.60844,0.715539,36142,166,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,unlock_num_ep_0,one_year,52,50,54,0.509242,0.418093,0.582138,0.578494,0.496158,0.651618,31652,164,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,unlock_num_ep_0,three_years,156,150,162,,,,,,,0,0,True,166,registered robustness
+pre-remote weeks only (B9),within_platform,act_still_ep_0,one_week,1,1,1,0.708209,0.658635,0.745682,0.659654,0.619367,0.694683,14322,166,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,act_still_ep_0,one_term,13,12,14,0.479831,0.404662,0.540487,0.461527,0.402024,0.513542,36142,166,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,act_still_ep_0,one_year,52,50,54,0.386477,0.297083,0.465288,0.416585,0.343468,0.474411,31652,164,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,act_still_ep_0,three_years,156,150,162,,,,,,,0,0,True,166,registered robustness
+pre-remote weeks only (B9),within_platform,loc_dist_ep_0,one_week,1,1,1,0.487524,0.440423,0.530297,0.439235,0.40649,0.471866,12650,165,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,loc_dist_ep_0,one_term,13,12,14,0.169944,0.132464,0.205675,0.191782,0.150773,0.232249,30976,165,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,loc_dist_ep_0,one_year,52,50,54,0.17636,0.12836,0.226579,0.209034,0.160317,0.256279,24656,149,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,loc_dist_ep_0,three_years,156,150,162,,,,,,,0,0,True,166,registered robustness
+pre-remote weeks only (B9),within_platform,loc_visit_num_ep_0,one_week,1,1,1,0.677112,0.640053,0.713045,0.646591,0.619911,0.670795,12673,165,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,loc_visit_num_ep_0,one_term,13,12,14,0.273145,0.214406,0.329247,0.271457,0.221892,0.322184,31045,165,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,loc_visit_num_ep_0,one_year,52,50,54,0.182681,0.061884,0.277184,0.214448,0.123477,0.29184,24703,149,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,loc_visit_num_ep_0,three_years,156,150,162,,,,,,,0,0,True,166,registered robustness
+pre-remote weeks only (B9),within_platform,phq4,one_week,1,1,1,0.75403,0.705823,0.793772,0.717426,0.67502,0.752526,10716,166,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,phq4,one_term,13,12,14,0.559114,0.471642,0.631378,0.525282,0.456355,0.58447,26798,166,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,phq4,one_year,52,50,54,0.453284,0.364698,0.53037,0.468699,0.38409,0.539863,23063,164,False,166,registered robustness
+pre-remote weeks only (B9),within_platform,phq4,three_years,156,150,162,,,,,,,0,0,True,166,registered robustness
+distance weekly median (B13),within_platform,sleep_duration,one_week,1,1,1,0.737847,0.678529,0.783267,0.687259,0.650557,0.720522,26198,166,False,166,registered robustness
+distance weekly median (B13),within_platform,sleep_duration,one_term,13,12,14,0.418475,0.308555,0.517679,0.513556,0.455591,0.566673,69713,166,False,166,registered robustness
+distance weekly median (B13),within_platform,sleep_duration,one_year,52,50,54,0.274936,0.168715,0.387148,0.422008,0.352531,0.486941,85728,166,False,166,registered robustness
+distance weekly median (B13),within_platform,sleep_duration,three_years,156,150,162,0.24643,0.14574,0.356404,0.341525,0.231385,0.435169,49680,143,False,166,registered robustness
+distance weekly median (B13),within_platform,unlock_duration_ep_0,one_week,1,1,1,0.828186,0.797437,0.851342,0.808968,0.782827,0.830488,26198,166,False,166,registered robustness
+distance weekly median (B13),within_platform,unlock_duration_ep_0,one_term,13,12,14,0.611954,0.544969,0.665501,0.605467,0.552798,0.653271,69713,166,False,166,registered robustness
+distance weekly median (B13),within_platform,unlock_duration_ep_0,one_year,52,50,54,0.509751,0.429025,0.5737,0.517178,0.443713,0.582348,85728,166,False,166,registered robustness
+distance weekly median (B13),within_platform,unlock_duration_ep_0,three_years,156,150,162,0.405833,0.273129,0.527233,0.437733,0.336207,0.531495,49680,143,False,166,registered robustness
+distance weekly median (B13),within_platform,unlock_num_ep_0,one_week,1,1,1,0.89525,0.873708,0.910509,0.876536,0.857795,0.892294,26198,166,False,166,registered robustness
+distance weekly median (B13),within_platform,unlock_num_ep_0,one_term,13,12,14,0.699146,0.640984,0.741964,0.672853,0.621446,0.71622,69713,166,False,166,registered robustness
+distance weekly median (B13),within_platform,unlock_num_ep_0,one_year,52,50,54,0.553732,0.461512,0.622871,0.575179,0.504163,0.635739,85728,166,False,166,registered robustness
+distance weekly median (B13),within_platform,unlock_num_ep_0,three_years,156,150,162,0.532279,0.403307,0.617021,0.472737,0.381453,0.556239,49680,143,False,166,registered robustness
+distance weekly median (B13),within_platform,act_still_ep_0,one_week,1,1,1,0.733527,0.70058,0.761202,0.697131,0.664546,0.726197,26198,166,False,166,registered robustness
+distance weekly median (B13),within_platform,act_still_ep_0,one_term,13,12,14,0.504326,0.452697,0.545568,0.49662,0.449348,0.539921,69713,166,False,166,registered robustness
+distance weekly median (B13),within_platform,act_still_ep_0,one_year,52,50,54,0.348848,0.284537,0.404012,0.393261,0.329713,0.449627,85728,166,False,166,registered robustness
+distance weekly median (B13),within_platform,act_still_ep_0,three_years,156,150,162,0.377293,0.30079,0.442575,0.408714,0.324046,0.480133,49680,143,False,166,registered robustness
+distance weekly median (B13),within_platform,loc_dist_ep_0,one_week,1,1,1,0.592963,0.540564,0.638229,0.583281,0.553865,0.611647,20471,165,False,166,registered robustness
+distance weekly median (B13),within_platform,loc_dist_ep_0,one_term,13,12,14,0.296767,0.232686,0.356215,0.279933,0.239048,0.322199,52093,165,False,166,registered robustness
+distance weekly median (B13),within_platform,loc_dist_ep_0,one_year,52,50,54,0.159795,0.107885,0.198307,0.172638,0.131021,0.214233,58310,157,False,166,registered robustness
+distance weekly median (B13),within_platform,loc_dist_ep_0,three_years,156,150,162,0.11456,0.0414663,0.190469,0.180844,0.0950304,0.265497,29433,93,False,166,registered robustness
+distance weekly median (B13),within_platform,loc_visit_num_ep_0,one_week,1,1,1,0.684431,0.655204,0.712793,0.64168,0.620695,0.66139,20511,166,False,166,registered robustness
+distance weekly median (B13),within_platform,loc_visit_num_ep_0,one_term,13,12,14,0.274062,0.220562,0.322507,0.261738,0.223956,0.302422,52230,165,False,166,registered robustness
+distance weekly median (B13),within_platform,loc_visit_num_ep_0,one_year,52,50,54,0.148907,0.0713771,0.211612,0.154121,0.103524,0.203799,58494,158,False,166,registered robustness
+distance weekly median (B13),within_platform,loc_visit_num_ep_0,three_years,156,150,162,0.219383,0.134274,0.29698,0.224143,0.134027,0.310488,29806,103,False,166,registered robustness
+distance weekly median (B13),within_platform,phq4,one_week,1,1,1,0.772636,0.720571,0.813068,0.741639,0.705527,0.773598,17873,166,False,166,registered robustness
+distance weekly median (B13),within_platform,phq4,one_term,13,12,14,0.599701,0.501992,0.672078,0.564305,0.503015,0.618134,47000,166,False,166,registered robustness
+distance weekly median (B13),within_platform,phq4,one_year,52,50,54,0.507232,0.404025,0.587824,0.484414,0.407268,0.549897,57086,166,False,166,registered robustness
+distance weekly median (B13),within_platform,phq4,three_years,156,150,162,0.353469,0.246943,0.450061,0.350947,0.255762,0.43621,30326,140,False,166,registered robustness

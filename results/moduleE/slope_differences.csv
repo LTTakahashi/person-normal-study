@@ -1,0 +1,151 @@
+run,test,feature,label,contrast,difference,lo,hi,includes_zero,n_people,status
+main,Test 2: periods,sleep_duration,Sleep duration,pre_remote - remote,-0.0369370253118374,-0.08632536545403215,0.014292025330949218,True,178,registered
+main,Test 2: periods,sleep_duration,Sleep duration,pre_remote - post_return,-0.10729637766566247,-0.18935947819553903,-0.02559039913535595,False,178,registered
+main,Test 2: periods,sleep_duration,Sleep duration,remote - post_return,-0.07035935235382507,-0.15860846790537744,0.01599557727230458,True,178,registered
+main,Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - remote,-4.069397599656246e-05,-6.120975881413345e-05,-1.9192186799531432e-05,False,178,registered
+main,Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - post_return,1.0270602070359617e-05,-2.9438376500317548e-05,4.595815905774956e-05,True,178,registered
+main,Test 2: periods,unlock_duration_ep_0,Phone-unlock time,remote - post_return,5.096457806692207e-05,1.0890285410295733e-05,8.951259063259514e-05,False,178,registered
+main,Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - remote,0.004744378447309896,0.0014679776333073591,0.008148950291097344,False,178,registered
+main,Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - post_return,0.0030212178512605114,-0.0007069936591728472,0.007199483462720509,True,178,registered
+main,Test 2: periods,unlock_num_ep_0,Number of unlocks,remote - post_return,-0.0017231605960493853,-0.005896978977231193,0.002723490249059297,True,178,registered
+main,Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - remote,1.1025789409564705e-05,-1.851730581603645e-06,2.4081004916295722e-05,True,178,registered
+main,Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - post_return,-4.8542271581273485e-06,-2.5897715961441513e-05,1.6859024420193646e-05,True,178,registered
+main,Test 2: periods,act_still_ep_0,Sedentary time,remote - post_return,-1.5880016567692053e-05,-3.7138193044443755e-05,6.5210401659087095e-06,True,178,registered
+main,Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - remote,-0.08209436326327163,-0.12096930073338788,-0.04429383208092257,False,178,registered
+main,Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - post_return,-0.022087725135407757,-0.10242476150202841,0.07165041204247172,True,178,registered
+main,Test 2: periods,loc_dist_ep_0,Distance travelled,remote - post_return,0.06000663812786387,-0.024054111699416618,0.16444210662657513,True,178,registered
+main,Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - remote,0.1264654738047024,0.050044339775417564,0.20266978914830547,False,178,registered
+main,Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - post_return,0.13655375426125677,0.03755653420136887,0.24309077673420754,False,178,registered
+main,Test 2: periods,loc_visit_num_ep_0,Locations visited,remote - post_return,0.010088280456554362,-0.09827342006233426,0.13243614743860246,True,178,registered
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,sleep_duration,Sleep duration,pre_remote - remote,0.03256252574774246,-0.016654311873368095,0.0831585103444879,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,sleep_duration,Sleep duration,pre_remote - post_return,-0.0697225320676937,-0.16693154830349488,0.014198789914637685,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,sleep_duration,Sleep duration,remote - post_return,-0.10228505781543616,-0.2120046026444326,-0.0108207139293044,False,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - remote,-3.177147904028512e-05,-5.4092317927388215e-05,-8.760422462114703e-06,False,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - post_return,8.924091192709286e-06,-4.0389898874758876e-05,5.063012231006301e-05,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,unlock_duration_ep_0,Phone-unlock time,remote - post_return,4.0695570232994405e-05,-7.52579758955838e-06,8.452889443295512e-05,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - remote,0.0011199875067043775,-0.002097644961354737,0.004367642748560726,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - post_return,0.0016191846496614523,-0.0036320590465585005,0.007501176740666749,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,unlock_num_ep_0,Number of unlocks,remote - post_return,0.0004991971429570747,-0.0049053631696120556,0.00690440424502006,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - remote,8.87272426719796e-06,-5.290776828941399e-06,2.3644850301211907e-05,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - post_return,-2.3650192276685956e-05,-4.9836187461231287e-05,2.458188518027382e-06,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,act_still_ep_0,Sedentary time,remote - post_return,-3.252291654388392e-05,-6.101362860419513e-05,-3.3514650538546374e-06,False,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - remote,-0.03830206633614798,-0.0803531857009819,0.004605723472142613,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - post_return,0.038230337678581985,-0.04473498606676159,0.13257662353838842,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,loc_dist_ep_0,Distance travelled,remote - post_return,0.07653240401472997,-0.007556996886413528,0.17716419110718637,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - remote,-0.09049737481760392,-0.2115859791637525,0.01847905819514844,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - post_return,0.07995550971090895,-0.06973207954699548,0.2587502207629555,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 2: periods,loc_visit_num_ep_0,Locations visited,remote - post_return,0.17045288452851287,0.004482918927017384,0.37426436877633773,False,178,EXPLORATORY
+B4 (all with an answer),Test 2: periods,sleep_duration,Sleep duration,pre_remote - remote,-0.042343888100840554,-0.09474375740305167,0.005985589681286317,True,218,registered
+B4 (all with an answer),Test 2: periods,sleep_duration,Sleep duration,pre_remote - post_return,-0.11173772612659148,-0.19816884969668833,-0.03240434676333876,False,218,registered
+B4 (all with an answer),Test 2: periods,sleep_duration,Sleep duration,remote - post_return,-0.06939383802575093,-0.15704530566793867,0.016893673575818627,True,218,registered
+B4 (all with an answer),Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - remote,-4.2308716064963105e-05,-6.242504509060016e-05,-2.2615140183385854e-05,False,218,registered
+B4 (all with an answer),Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - post_return,8.95569626856627e-06,-2.9157247450202394e-05,4.714214020926733e-05,True,218,registered
+B4 (all with an answer),Test 2: periods,unlock_duration_ep_0,Phone-unlock time,remote - post_return,5.126441233352938e-05,1.0767519631330507e-05,9.04843381318327e-05,False,218,registered
+B4 (all with an answer),Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - remote,0.004656837466779907,0.0016513378606266102,0.007852992050081593,False,218,registered
+B4 (all with an answer),Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - post_return,0.002889936797498024,-0.0008325585170084458,0.0073630102817798275,True,218,registered
+B4 (all with an answer),Test 2: periods,unlock_num_ep_0,Number of unlocks,remote - post_return,-0.001766900669281883,-0.005854558865268037,0.0028730581586510584,True,218,registered
+B4 (all with an answer),Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - remote,1.066182145631085e-05,-2.6051591171598227e-06,2.3168206957666972e-05,True,218,registered
+B4 (all with an answer),Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - post_return,-5.229962453161988e-06,-2.6402545052205524e-05,1.671945008935709e-05,True,218,registered
+B4 (all with an answer),Test 2: periods,act_still_ep_0,Sedentary time,remote - post_return,-1.5891783909472838e-05,-3.9307014162846834e-05,7.941285364363915e-06,True,218,registered
+B4 (all with an answer),Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - remote,-0.08517254421477,-0.12296812262443063,-0.04722194216152787,False,218,registered
+B4 (all with an answer),Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - post_return,-0.024442631313627422,-0.09872733790143819,0.06549780224859982,True,218,registered
+B4 (all with an answer),Test 2: periods,loc_dist_ep_0,Distance travelled,remote - post_return,0.06072991290114258,-0.014973758215278625,0.1560802362468321,True,218,registered
+B4 (all with an answer),Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - remote,0.1288228097921159,0.05402836997284673,0.2017582684417544,False,218,registered
+B4 (all with an answer),Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - post_return,0.13994836787018888,0.04126351544871462,0.24821779252157564,False,218,registered
+B4 (all with an answer),Test 2: periods,loc_visit_num_ep_0,Locations visited,remote - post_return,0.011125558078072997,-0.10321920443751334,0.1361558961591512,True,218,registered
+completers (B5),Test 2: periods,sleep_duration,Sleep duration,pre_remote - remote,-0.03493624037648998,-0.09033610960630624,0.02129852752145963,True,118,registered
+completers (B5),Test 2: periods,sleep_duration,Sleep duration,pre_remote - post_return,-0.11505881084481825,-0.21135910245390865,-0.03270271082641488,False,118,registered
+completers (B5),Test 2: periods,sleep_duration,Sleep duration,remote - post_return,-0.08012257046832828,-0.1870279451194518,0.014037706887061695,True,118,registered
+completers (B5),Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - remote,-5.488298983683059e-05,-7.877681433370913e-05,-2.951049206762892e-05,False,118,registered
+completers (B5),Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - post_return,-9.023340921514379e-08,-4.626043502813986e-05,3.9180751839735164e-05,True,118,registered
+completers (B5),Test 2: periods,unlock_duration_ep_0,Phone-unlock time,remote - post_return,5.479275642761545e-05,7.773777914923789e-06,9.962633015912354e-05,False,118,registered
+completers (B5),Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - remote,0.0038637828758514847,-8.846326730472103e-06,0.0074233646725068315,True,118,registered
+completers (B5),Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - post_return,0.0028801866556275543,-0.0009409505782753176,0.007503519381643933,True,118,registered
+completers (B5),Test 2: periods,unlock_num_ep_0,Number of unlocks,remote - post_return,-0.00098359622022393,-0.005571922610714156,0.004109612177738895,True,118,registered
+completers (B5),Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - remote,1.0630429643896654e-05,-5.021711534384374e-06,2.58631937381311e-05,True,118,registered
+completers (B5),Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - post_return,-6.501725629936195e-06,-2.965639679715214e-05,1.8170734248551995e-05,True,118,registered
+completers (B5),Test 2: periods,act_still_ep_0,Sedentary time,remote - post_return,-1.713215527383285e-05,-4.243381280092814e-05,1.079058548030843e-05,True,118,registered
+completers (B5),Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - remote,-0.0813543523334823,-0.12454144016073106,-0.03996581174142201,False,118,registered
+completers (B5),Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - post_return,-0.02134388509887017,-0.11220234301480321,0.08249016908835678,True,118,registered
+completers (B5),Test 2: periods,loc_dist_ep_0,Distance travelled,remote - post_return,0.06001046723461213,-0.034256578290811406,0.17174017888738471,True,118,registered
+completers (B5),Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - remote,0.09357470420537546,0.015062033051633051,0.16850141348491351,False,118,registered
+completers (B5),Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - post_return,0.11389473894769152,0.018000469090185576,0.22374617768314028,False,118,registered
+completers (B5),Test 2: periods,loc_visit_num_ep_0,Locations visited,remote - post_return,0.02032003474231605,-0.0993791748013354,0.15831819538329522,True,118,registered
+cohort 2017,Test 2: periods,sleep_duration,Sleep duration,pre_remote - remote,-0.09100721025255759,-0.16212743485456194,-0.022541862173379713,False,87,registered
+cohort 2017,Test 2: periods,sleep_duration,Sleep duration,pre_remote - post_return,,,,,87,registered
+cohort 2017,Test 2: periods,sleep_duration,Sleep duration,remote - post_return,,,,,87,registered
+cohort 2017,Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - remote,-4.7442990492046696e-05,-7.483748686953734e-05,-1.7769072960617615e-05,False,87,registered
+cohort 2017,Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - post_return,,,,,87,registered
+cohort 2017,Test 2: periods,unlock_duration_ep_0,Phone-unlock time,remote - post_return,,,,,87,registered
+cohort 2017,Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - remote,0.0035714368290759003,-0.00021525277210359659,0.00703877099932534,True,87,registered
+cohort 2017,Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - post_return,,,,,87,registered
+cohort 2017,Test 2: periods,unlock_num_ep_0,Number of unlocks,remote - post_return,,,,,87,registered
+cohort 2017,Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - remote,3.5071115950140443e-06,-1.4635627728748206e-05,2.1239412433431738e-05,True,87,registered
+cohort 2017,Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - post_return,,,,,87,registered
+cohort 2017,Test 2: periods,act_still_ep_0,Sedentary time,remote - post_return,,,,,87,registered
+cohort 2017,Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - remote,-0.10412003475697691,-0.16203777742116188,-0.047784669857856885,False,87,registered
+cohort 2017,Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - post_return,,,,,87,registered
+cohort 2017,Test 2: periods,loc_dist_ep_0,Distance travelled,remote - post_return,,,,,87,registered
+cohort 2017,Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - remote,0.13221806346219867,0.00500416093053419,0.26177981983356025,False,87,registered
+cohort 2017,Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - post_return,,,,,87,registered
+cohort 2017,Test 2: periods,loc_visit_num_ep_0,Locations visited,remote - post_return,,,,,87,registered
+cohort 2018,Test 2: periods,sleep_duration,Sleep duration,pre_remote - remote,0.01781855053593917,-0.04731214707119592,0.08360821570464959,True,91,registered
+cohort 2018,Test 2: periods,sleep_duration,Sleep duration,pre_remote - post_return,-0.09770908328359293,-0.19551416923106654,-0.007127397179549655,False,91,registered
+cohort 2018,Test 2: periods,sleep_duration,Sleep duration,remote - post_return,-0.1155276338195321,-0.2240452409158901,-0.023308834205221975,False,91,registered
+cohort 2018,Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - remote,-3.7260873479747935e-05,-6.705305857484087e-05,-8.903067704761335e-06,False,91,registered
+cohort 2018,Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - post_return,8.036443407773117e-06,-3.421023785785405e-05,4.835607668498103e-05,True,91,registered
+cohort 2018,Test 2: periods,unlock_duration_ep_0,Phone-unlock time,remote - post_return,4.5297316887521056e-05,2.956165492750318e-06,9.01170187693303e-05,False,91,registered
+cohort 2018,Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - remote,0.005718570103907241,0.0010779948871042957,0.010969321046344824,False,91,registered
+cohort 2018,Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - post_return,0.003463803744962855,-0.0004629927261966073,0.008486762331275972,True,91,registered
+cohort 2018,Test 2: periods,unlock_num_ep_0,Number of unlocks,remote - post_return,-0.002254766358944387,-0.007246456415035119,0.0032875190203633556,True,91,registered
+cohort 2018,Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - remote,1.0366436476284701e-05,-6.924891462974287e-06,2.8551003282866016e-05,True,91,registered
+cohort 2018,Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - post_return,-1.4401796024567639e-05,-3.4965730907990234e-05,8.999614567453163e-06,True,91,registered
+cohort 2018,Test 2: periods,act_still_ep_0,Sedentary time,remote - post_return,-2.4768232500852342e-05,-4.9098216324238616e-05,2.034665807240048e-08,True,91,registered
+cohort 2018,Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - remote,-0.057084201689992814,-0.11193155358028285,-0.007494828411889868,False,91,registered
+cohort 2018,Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - post_return,-0.0026679810970141465,-0.0848016827039365,0.08895865627519536,True,91,registered
+cohort 2018,Test 2: periods,loc_dist_ep_0,Distance travelled,remote - post_return,0.05441622059297867,-0.027941074460454435,0.15573220417828035,True,91,registered
+cohort 2018,Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - remote,0.15197746142765245,0.06279132926979202,0.24717513041629222,False,91,registered
+cohort 2018,Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - post_return,0.18601317447219662,0.08153019123645053,0.30259731477131047,False,91,registered
+cohort 2018,Test 2: periods,loc_visit_num_ep_0,Locations visited,remote - post_return,0.03403571304454416,-0.08222908986633944,0.16507797375049593,True,91,registered
+distance weekly median (B13),Test 2: periods,sleep_duration,Sleep duration,pre_remote - remote,-0.0369370253118374,-0.08632536545403215,0.014292025330949218,True,178,registered
+distance weekly median (B13),Test 2: periods,sleep_duration,Sleep duration,pre_remote - post_return,-0.10729637766566247,-0.18935947819553903,-0.02559039913535595,False,178,registered
+distance weekly median (B13),Test 2: periods,sleep_duration,Sleep duration,remote - post_return,-0.07035935235382507,-0.15860846790537744,0.01599557727230458,True,178,registered
+distance weekly median (B13),Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - remote,-4.069397599656246e-05,-6.120975881413345e-05,-1.9192186799531432e-05,False,178,registered
+distance weekly median (B13),Test 2: periods,unlock_duration_ep_0,Phone-unlock time,pre_remote - post_return,1.0270602070359617e-05,-2.9438376500317548e-05,4.595815905774956e-05,True,178,registered
+distance weekly median (B13),Test 2: periods,unlock_duration_ep_0,Phone-unlock time,remote - post_return,5.096457806692207e-05,1.0890285410295733e-05,8.951259063259514e-05,False,178,registered
+distance weekly median (B13),Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - remote,0.004744378447309896,0.0014679776333073591,0.008148950291097344,False,178,registered
+distance weekly median (B13),Test 2: periods,unlock_num_ep_0,Number of unlocks,pre_remote - post_return,0.0030212178512605114,-0.0007069936591728472,0.007199483462720509,True,178,registered
+distance weekly median (B13),Test 2: periods,unlock_num_ep_0,Number of unlocks,remote - post_return,-0.0017231605960493853,-0.005896978977231193,0.002723490249059297,True,178,registered
+distance weekly median (B13),Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - remote,1.1025789409564705e-05,-1.851730581603645e-06,2.4081004916295722e-05,True,178,registered
+distance weekly median (B13),Test 2: periods,act_still_ep_0,Sedentary time,pre_remote - post_return,-4.8542271581273485e-06,-2.5897715961441513e-05,1.6859024420193646e-05,True,178,registered
+distance weekly median (B13),Test 2: periods,act_still_ep_0,Sedentary time,remote - post_return,-1.5880016567692053e-05,-3.7138193044443755e-05,6.5210401659087095e-06,True,178,registered
+distance weekly median (B13),Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - remote,-0.07481758794732776,-0.1097523002894952,-0.04303211495657991,False,178,registered
+distance weekly median (B13),Test 2: periods,loc_dist_ep_0,Distance travelled,pre_remote - post_return,-0.08178463897430419,-0.15441236604715408,0.0003872585504974967,True,178,registered
+distance weekly median (B13),Test 2: periods,loc_dist_ep_0,Distance travelled,remote - post_return,-0.006967051026976423,-0.07036662923124695,0.07125484817478214,True,178,registered
+distance weekly median (B13),Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - remote,0.1264654738047024,0.050044339775417564,0.20266978914830547,False,178,registered
+distance weekly median (B13),Test 2: periods,loc_visit_num_ep_0,Locations visited,pre_remote - post_return,0.13655375426125677,0.03755653420136887,0.24309077673420754,False,178,registered
+distance weekly median (B13),Test 2: periods,loc_visit_num_ep_0,Locations visited,remote - post_return,0.010088280456554362,-0.09827342006233426,0.13243614743860246,True,178,registered
+main,Test 3: term vs break,sleep_duration,Sleep duration,term - break,0.07537743046416154,0.033519447350020125,0.11742794868672184,False,178,registered
+main,Test 3: term vs break,unlock_duration_ep_0,Phone-unlock time,term - break,7.4001192994216804e-06,-7.85172092771496e-06,2.4054756093565328e-05,True,178,registered
+main,Test 3: term vs break,unlock_num_ep_0,Number of unlocks,term - break,-0.005526720170215638,-0.007267558104837744,-0.003697024604670516,False,178,registered
+main,Test 3: term vs break,act_still_ep_0,Sedentary time,term - break,-2.4548288376404824e-06,-1.3665256896418138e-05,8.635763575963166e-06,True,178,registered
+main,Test 3: term vs break,loc_dist_ep_0,Distance travelled,term - break,0.026579078946718043,-0.007045879405770666,0.06060655512374492,True,178,registered
+main,Test 3: term vs break,loc_visit_num_ep_0,Locations visited,term - break,-0.09788168131033653,-0.13395041589466883,-0.06556798452662217,False,178,registered
+main,Test 3: on campus vs away,sleep_duration,Sleep duration,on campus - away,-0.004619561116492435,-0.06046028398282038,0.04722236320709083,True,178,registered
+main,Test 3: on campus vs away,unlock_duration_ep_0,Phone-unlock time,on campus - away,-8.092777200468474e-06,-3.0386568555404546e-05,1.3698862936184938e-05,True,178,registered
+main,Test 3: on campus vs away,unlock_num_ep_0,Number of unlocks,on campus - away,-0.002055879146935534,-0.004361115836660191,0.00018308591406195797,True,178,registered
+main,Test 3: on campus vs away,act_still_ep_0,Sedentary time,on campus - away,1.2179458044784261e-05,9.790168347778157e-07,2.3297164568740495e-05,False,178,registered
+main,Test 3: on campus vs away,loc_dist_ep_0,Distance travelled,on campus - away,-0.0719156794000218,-0.10561571340197828,-0.038309827317214,False,178,registered
+main,Test 3: on campus vs away,loc_visit_num_ep_0,Locations visited,on campus - away,-0.07914195420232908,-0.11611089436243598,-0.042789432661055324,False,178,registered
+main: B14 shared calendar removed (EXPLORATORY),Test 3: term vs break,sleep_duration,Sleep duration,term - break,0.028639231752106444,-0.016364548762863012,0.0714566528447988,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 3: term vs break,unlock_duration_ep_0,Phone-unlock time,term - break,-8.042101910963714e-06,-2.3861058210215376e-05,9.173072924944612e-06,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 3: term vs break,unlock_num_ep_0,Number of unlocks,term - break,-0.0026172713856425014,-0.004525075097052705,-0.0005481171268786829,False,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 3: term vs break,act_still_ep_0,Sedentary time,term - break,4.20317570434246e-06,-7.036188142031385e-06,1.508930160863968e-05,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 3: term vs break,loc_dist_ep_0,Distance travelled,term - break,0.0015500623927189386,-0.03252120146272654,0.03628294572308195,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 3: term vs break,loc_visit_num_ep_0,Locations visited,term - break,-0.022952572515594235,-0.07295807444737981,0.027819791090579617,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 3: on campus vs away,sleep_duration,Sleep duration,on campus - away,-0.01412184940393297,-0.06691329443605112,0.03698579906506546,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 3: on campus vs away,unlock_duration_ep_0,Phone-unlock time,on campus - away,-1.8068441457358195e-05,-4.01646125077755e-05,4.2268026496405235e-06,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 3: on campus vs away,unlock_num_ep_0,Number of unlocks,on campus - away,-0.0016868819458681415,-0.004051683919868055,0.0005993150768365674,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 3: on campus vs away,act_still_ep_0,Sedentary time,on campus - away,1.0918142796427805e-05,-1.7735039601275767e-06,2.3431817953235566e-05,True,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 3: on campus vs away,loc_dist_ep_0,Distance travelled,on campus - away,-0.04339206804554016,-0.07914193207861868,-0.0049675697529960585,False,178,EXPLORATORY
+main: B14 shared calendar removed (EXPLORATORY),Test 3: on campus vs away,loc_visit_num_ep_0,Locations visited,on campus - away,-0.07265430140218294,-0.13225998295895305,-0.00985406339038933,False,178,EXPLORATORY

@@ -1,0 +1,23 @@
+cutset,predictor,accuracy,accuracy_lo,accuracy_hi,macro_f1,macro_f1_lo,macro_f1_hi,n_people,n_samples,n_filled,is_best_no_sensor,val_accuracy,val_macro_f1,role,sample_status,n_boot
+primary_0-2,last,0.7035,0.6721,0.7365,0.5932,0.5395,0.6338,213,5156,0.0000,False,0.7176,0.6001,"registered (no-sensor, eligible)",matched,2000
+primary_0-2,ewm,0.7176,0.6832,0.7522,0.6026,0.5368,0.6510,213,5156,0.0000,True,0.7310,0.5984,"registered (no-sensor, eligible)",matched,2000
+primary_0-2,loo_prev,0.4069,0.3763,0.4381,0.2182,0.2024,0.2342,213,5156,0.0000,False,0.4114,0.2190,"registered (no-sensor, eligible)",matched,2000
+primary_0-2,loo_target,0.4168,0.3880,0.4480,0.2236,0.2084,0.2391,213,5156,0.0000,False,0.4160,0.2220,registered beside; NOT available at forecast time; never eligible,matched,2000
+primary_0-2,id_only,0.6268,0.5742,0.6777,0.4407,0.3341,0.5094,213,5156,0.0000,False,0.6678,0.4538,"registered (no-sensor, eligible)",matched,2000
+primary_0-2,always_normal,0.5456,0.4838,0.6031,0.1765,0.1630,0.1881,213,5156,0.0000,False,0.5656,0.1806,check against Feng's printed always-Normal (0.5523 / 0.1779),matched,2000
+primary_0-2,sensing (chosen: L2 logistic),0.7151,0.6811,0.7494,0.5639,0.4948,0.6084,213,5156,0.0000,False,0.7197,,"registered reference sensing model (A4 ii, A5); beside the verdict",matched,2000
+primary_0-2,"sensing (distance weekly median, B13 robustness)",0.7133,0.6796,0.7475,0.5543,0.4902,0.5971,213,5156,0.0000,False,0.7160,,"registered robustness run (section 8, B13)",matched,2000
+alt_0-3,last,0.7477,0.7132,0.7795,0.6000,0.5197,0.6507,213,5156,0.0000,False,0.7453,0.5791,"registered (no-sensor, eligible)",APPROXIMATE,2000
+alt_0-3,ewm,0.7653,0.7329,0.7968,0.6089,0.4917,0.6706,213,5156,0.0000,True,0.7687,0.5974,"registered (no-sensor, eligible)",APPROXIMATE,2000
+alt_0-3,loo_prev,0.6387,0.5800,0.6934,0.1981,0.1863,0.2084,213,5156,0.0000,False,0.6594,0.2004,"registered (no-sensor, eligible)",APPROXIMATE,2000
+alt_0-3,loo_target,0.6406,0.5822,0.6959,0.1977,0.1865,0.2082,213,5156,0.0000,False,0.6623,0.2025,registered beside; NOT available at forecast time; never eligible,APPROXIMATE,2000
+alt_0-3,id_only,0.7151,0.6657,0.7608,0.4779,0.3373,0.5671,213,5156,0.0000,False,0.7248,0.4373,"registered (no-sensor, eligible)",APPROXIMATE,2000
+alt_0-3,always_normal,0.6447,0.5847,0.7008,0.1960,0.1845,0.2060,213,5156,0.0000,False,0.6669,0.2001,check against Feng's printed always-Normal (0.5523 / 0.1779),APPROXIMATE,2000
+alt_0-3,sensing (chosen: L2 logistic),0.7587,0.7235,0.7915,0.5501,0.4490,0.6078,213,5156,0.0000,False,0.7700,,"registered reference sensing model (A4 ii, A5); beside the verdict",APPROXIMATE,2000
+alt_0-3,"sensing (distance weekly median, B13 robustness)",0.7589,0.7238,0.7918,0.5549,0.4592,0.6092,213,5156,0.0000,False,0.7696,,"registered robustness run (section 8, B13)",APPROXIMATE,2000
+primary_0-2,DIFFERENCE Feng best 0.6662 minus best no-sensor (ewm),-0.0514,-0.0860,-0.0170,,,,213,5156,,,,,registered verdict quantity (A4 i); published score fixed,matched,2000
+primary_0-2,PAIRED sensing minus ewm,-0.0025,-0.0159,0.0107,-0.0388,-0.0689,-0.0054,213,5156,,,,,registered beside the verdict (A4 ii); paired person bootstrap,matched,2000
+primary_0-2,"PAIRED sensing (distance weekly median, B13 robustness) minus ewm",-0.0043,-0.0182,0.0098,-0.0483,-0.0756,-0.0168,213,5156,,,,,registered beside the verdict (A4 ii); paired person bootstrap,matched,2000
+alt_0-3,DIFFERENCE Feng best 0.6662 minus best no-sensor (ewm),-0.0991,-0.1306,-0.0667,,,,213,5156,,,,,registered verdict quantity (A4 i); published score fixed,APPROXIMATE,2000
+alt_0-3,PAIRED sensing minus ewm,-0.0066,-0.0188,0.0040,-0.0588,-0.0831,-0.0272,213,5156,,,,,registered beside the verdict (A4 ii); paired person bootstrap,APPROXIMATE,2000
+alt_0-3,"PAIRED sensing (distance weekly median, B13 robustness) minus ewm",-0.0064,-0.0189,0.0042,-0.0540,-0.0788,-0.0178,213,5156,,,,,registered beside the verdict (A4 ii); paired person bootstrap,APPROXIMATE,2000

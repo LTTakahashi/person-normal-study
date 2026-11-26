@@ -1,0 +1,52 @@
+run,status,quantity,k,estimate,lo,hi,n_people,note
+main,registered,sensing_gain,2,0.0006837157429828711,-0.002598601824275515,0.003961688404166622,178,
+main,registered,loss_vs_weekly,2,0.017800938534222932,0.012064753811774666,0.023934715743696267,178,
+main,registered,recovery,2,0.03840897162070435,-0.1816213864835663,0.19793875227001745,178,
+main,registered,sensing_gain,4,-0.0046286681613254554,-0.007689656706874401,-0.001500368150441863,178,
+main,registered,loss_vs_weekly,4,0.03012553690788422,0.022177098076807726,0.03854607445810316,178,
+main,registered,recovery,4,-0.15364599726400482,-0.28074280655141953,-0.0521264960968336,178,
+main,registered,sensing_gain,8,-0.005720667244030864,-0.009690451840414657,-0.0016635611234911542,178,
+main,registered,loss_vs_weekly,8,0.044919562336818375,0.03509826669308205,0.055565780804731436,178,
+main,registered,recovery,8,-0.12735358374900976,-0.23028733936953372,-0.036717177732290454,178,
+main,registered,sensing_gain,13,-0.009384602177529566,-0.014124302947852083,-0.004613137341986732,178,
+main,registered,loss_vs_weekly,13,0.056567951338492684,0.045963129744318806,0.0681102301144995,178,
+main,registered,recovery,13,-0.16589962965732585,-0.2723731735370668,-0.07827391028945449,178,
+main,registered,sensing_gain,26,-0.0074792452355439965,-0.013376650904898075,-0.0015240462710453078,178,
+main,registered,loss_vs_weekly,26,0.079550737282715,0.0669021922257146,0.09306416822078513,178,
+main,registered,recovery,26,-0.09401855332859507,-0.17907954118713246,-0.018427092574751194,178,
+completers_B5,registered,sensing_gain,4,-0.0036167363428721844,-0.007633341023847032,0.00022407993496969896,118,B5 completers within the main set
+completers_B5,registered,loss_vs_weekly,4,0.029646187343357888,0.020315446891661572,0.0393053092484578,118,B5 completers within the main set
+completers_B5,registered,recovery,4,-0.1219966770426046,-0.29423397762313763,0.0071657755138883755,118,B5 completers within the main set
+completers_B5,registered,sensing_gain,13,-0.010170274229702514,-0.016235872558551277,-0.004119292099353709,118,B5 completers within the main set
+completers_B5,registered,loss_vs_weekly,13,0.05603399580020785,0.04255493296515294,0.070915786254595,118,B5 completers within the main set
+completers_B5,registered,recovery,13,-0.18150185587273054,-0.3215554321450705,-0.06435627875027644,118,B5 completers within the main set
+cohort_2017,registered,sensing_gain,4,-0.0023120676862173895,-0.006758461147377042,0.0023842963473563873,87,cohort 2017 alone
+cohort_2017,registered,loss_vs_weekly,4,0.026744403725118326,0.01616285709410915,0.03802530907541293,87,cohort 2017 alone
+cohort_2017,registered,recovery,4,-0.08645052288250857,-0.3298922403855249,0.08075138723451306,87,cohort 2017 alone
+cohort_2017,registered,sensing_gain,13,-0.007661893147403842,-0.014150266313719677,-0.0015244083319294508,87,cohort 2017 alone
+cohort_2017,registered,loss_vs_weekly,13,0.05162786503038652,0.03604405967308274,0.06840659826210051,87,cohort 2017 alone
+cohort_2017,registered,recovery,13,-0.1484061590169242,-0.3257214344630881,-0.026734196338567776,87,cohort 2017 alone
+cohort_2018,registered,sensing_gain,4,-0.005846884606504288,-0.010249905517300642,-0.0010921891929058796,91,cohort 2018 alone
+cohort_2018,registered,loss_vs_weekly,4,0.026551805235670023,0.015657451087056785,0.03876189165513527,91,cohort 2018 alone
+cohort_2018,registered,recovery,4,-0.2202066697389566,-0.4993271361705899,-0.03616355651334507,91,cohort 2018 alone
+cohort_2018,registered,sensing_gain,13,-0.014062964431339031,-0.021364031857161746,-0.007206449844575392,91,cohort 2018 alone
+cohort_2018,registered,loss_vs_weekly,13,0.05657671104853568,0.04123159561401228,0.07228643537893654,91,cohort 2018 alone
+cohort_2018,registered,recovery,13,-0.24856454485795015,-0.45807323967819596,-0.1113016097330406,91,cohort 2018 alone
+pre_remote_weeks,registered,sensing_gain,4,0.001727814872384159,-0.006196929040987622,0.009971287343275787,178,"only weeks before 16 Mar 2020 (period pre_remote, B9); 60/40 split within them"
+pre_remote_weeks,registered,loss_vs_weekly,4,0.03600593764813764,0.024920839707414672,0.04798446203933992,178,"only weeks before 16 Mar 2020 (period pre_remote, B9); 60/40 split within them"
+pre_remote_weeks,registered,recovery,4,0.04798694285561893,-0.2115558244564436,0.24086891247831968,178,"only weeks before 16 Mar 2020 (period pre_remote, B9); 60/40 split within them"
+pre_remote_weeks,registered,sensing_gain,13,-0.0014186403901168543,-0.008791478656238583,0.006652665674855025,178,"only weeks before 16 Mar 2020 (period pre_remote, B9); 60/40 split within them"
+pre_remote_weeks,registered,loss_vs_weekly,13,0.07286273222815065,0.05827008029116897,0.08844612448828557,178,"only weeks before 16 Mar 2020 (period pre_remote, B9); 60/40 split within them"
+pre_remote_weeks,registered,recovery,13,-0.01947004108595258,-0.13883808047044263,0.08563135135176143,178,"only weeks before 16 Mar 2020 (period pre_remote, B9); 60/40 split within them"
+distance_weekly_median_B13,registered,sensing_gain,4,-0.0039285093831220586,-0.007334232497779728,-0.0005703582567313746,178,distance as weekly median of log(1 + metres); other features unchanged
+distance_weekly_median_B13,registered,loss_vs_weekly,4,0.03012553690788422,0.022177098076807726,0.03854607445810316,178,distance as weekly median of log(1 + metres); other features unchanged
+distance_weekly_median_B13,registered,recovery,4,-0.13040462631867383,-0.264679938970231,-0.017411546551795335,178,distance as weekly median of log(1 + metres); other features unchanged
+distance_weekly_median_B13,registered,sensing_gain,13,-0.008961598291913786,-0.01421007373195479,-0.0038342178083526886,178,distance as weekly median of log(1 + metres); other features unchanged
+distance_weekly_median_B13,registered,loss_vs_weekly,13,0.056567951338492684,0.045963129744318806,0.0681102301144995,178,distance as weekly median of log(1 + metres); other features unchanged
+distance_weekly_median_B13,registered,recovery,13,-0.15842182861262125,-0.2747238197383528,-0.06350533180584426,178,distance as weekly median of log(1 + metres); other features unchanged
+shared_calendar_removed_B14,EXPLORATORY,sensing_gain,4,-0.004708431914455802,-0.008226181493056619,-0.0014193154707822693,178,EXPLORATORY: each feature minus the leave-one-out cohort-week mean (B14) before the window means; not in the Module F registration text
+shared_calendar_removed_B14,EXPLORATORY,loss_vs_weekly,4,0.03012553690788422,0.022177098076807726,0.03854607445810316,178,EXPLORATORY: each feature minus the leave-one-out cohort-week mean (B14) before the window means; not in the Module F registration text
+shared_calendar_removed_B14,EXPLORATORY,recovery,4,-0.156293709514719,-0.27731488616862704,-0.04805676966340305,178,EXPLORATORY: each feature minus the leave-one-out cohort-week mean (B14) before the window means; not in the Module F registration text
+shared_calendar_removed_B14,EXPLORATORY,sensing_gain,13,-0.004864203122018296,-0.00923271491079172,-0.0006124169255408962,178,EXPLORATORY: each feature minus the leave-one-out cohort-week mean (B14) before the window means; not in the Module F registration text
+shared_calendar_removed_B14,EXPLORATORY,loss_vs_weekly,13,0.056567951338492684,0.045963129744318806,0.0681102301144995,178,EXPLORATORY: each feature minus the leave-one-out cohort-week mean (B14) before the window means; not in the Module F registration text
+shared_calendar_removed_B14,EXPLORATORY,recovery,13,-0.0859886739208878,-0.1687733395566517,-0.010371376243397094,178,EXPLORATORY: each feature minus the leave-one-out cohort-week mean (B14) before the window means; not in the Module F registration text

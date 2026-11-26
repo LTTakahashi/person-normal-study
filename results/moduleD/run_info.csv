@@ -1,0 +1,23 @@
+key,value
+n_boot,2000
+n_people_B4,218
+n_people_main,178
+late_starters_in_main,0
+n_people_completers_main,118
+rows_main_y,23144
+rows_main_y_with_B14,23092
+rows_main_sleep_duration,28847
+rows_main_sleep_duration_with_B14,28800
+rows_main_unlock_duration_ep_0,28847
+rows_main_unlock_duration_ep_0_with_B14,28800
+rows_main_unlock_num_ep_0,28847
+rows_main_unlock_num_ep_0_with_B14,28800
+rows_main_act_still_ep_0,28847
+rows_main_act_still_ep_0_with_B14,28800
+rows_main_loc_dist_ep_0,22997
+rows_main_loc_dist_ep_0_with_B14,22966
+rows_main_loc_visit_num_ep_0,23071
+rows_main_loc_visit_num_ep_0_with_B14,23040
+run_start_utc,2026-11-22 23:15:12.358916+00:00
+run_end_utc,2026-11-22 23:21:42.151010+00:00
+module_d_sha256,2154f7a903d7cdc79b422d693d5d70f61265ed6d6c8e61582dee68132e68c4c6

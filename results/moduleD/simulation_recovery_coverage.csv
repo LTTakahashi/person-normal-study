@@ -1,0 +1,16 @@
+world,level,state,covered,n_rep,n_boot
+null world,person,after_B14,0.95,20,200
+null world,term,after_B14,0.9,20,200
+null world,week,after_B14,0.9,20,200
+"personal term link, no calendar",person,after_B14,0.9,20,200
+"personal term link, no calendar",term,after_B14,0.95,20,200
+"personal term link, no calendar",week,after_B14,1.0,20,200
+"plan world, strong calendar",person,after_B14,0.9,20,200
+"plan world, strong calendar",term,after_B14,1.0,20,200
+"plan world, strong calendar",week,after_B14,0.95,20,200
+"plan world, weak calendar",person,after_B14,1.0,20,200
+"plan world, weak calendar",term,after_B14,0.85,20,200
+"plan world, weak calendar",week,after_B14,1.0,20,200
+"week-level link, no calendar",person,after_B14,0.9,20,200
+"week-level link, no calendar",term,after_B14,0.95,20,200
+"week-level link, no calendar",week,after_B14,0.95,20,200

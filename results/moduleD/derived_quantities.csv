@@ -1,0 +1,112 @@
+quantity,estimate,lo,hi,n_valid_draws,variant,feature,n_people
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",-1.0140548769556732,-25.366851098820696,0.649154220525647,2000,main,sleep_duration,178
+|week r_adj| - |term r_adj| (before B14),0.014296543028437185,-0.0674053355640356,0.05560027858220323,2000,main,sleep_duration,178
+|person r_adj| - |term r_adj| (before B14),0.08262831579911617,-0.042215716927106475,0.22293124339458317,2000,main,sleep_duration,178
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.6026957531156778,0.3315358220533363,0.9743475090750058,2000,main,unlock_duration_ep_0,178
+|week r_adj| - |term r_adj| (before B14),-0.1536817283607635,-0.2451874526322308,-0.058888541221160266,2000,main,unlock_duration_ep_0,178
+|person r_adj| - |term r_adj| (before B14),-0.16640811255598303,-0.23088506387343352,0.012380389664771535,2000,main,unlock_duration_ep_0,178
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.536567439901195,-7.982240932526852,0.9534198250350878,2000,main,unlock_num_ep_0,178
+|week r_adj| - |term r_adj| (before B14),-0.013501414040651229,-0.09976773567276405,0.03681484769921521,2000,main,unlock_num_ep_0,178
+|person r_adj| - |term r_adj| (before B14),-0.03249895091313533,-0.08767900033714154,0.1598061971256585,2000,main,unlock_num_ep_0,178
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.9015027546739849,0.12968421076877767,0.9902129304953807,2000,main,act_still_ep_0,178
+|week r_adj| - |term r_adj| (before B14),-0.10145463025929996,-0.18950720303918125,-0.008405271287016718,2000,main,act_still_ep_0,178
+|person r_adj| - |term r_adj| (before B14),-0.16996024846619126,-0.21810317792992098,0.058746117730409914,2000,main,act_still_ep_0,178
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.9594254999099909,0.48677243852464325,0.9911104987048526,2000,main,loc_dist_ep_0,177
+|week r_adj| - |term r_adj| (before B14),-0.1349763141782125,-0.20495485804998226,-0.06721236501841599,2000,main,loc_dist_ep_0,177
+|person r_adj| - |term r_adj| (before B14),-0.17070451903744385,-0.22806589790473847,0.044135197214610254,2000,main,loc_dist_ep_0,177
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.8765078445922926,0.39181697323851805,0.9913891571951192,2000,main,loc_visit_num_ep_0,178
+|week r_adj| - |term r_adj| (before B14),-0.13291965638331596,-0.203171412433722,-0.06125293337437556,2000,main,loc_visit_num_ep_0,178
+|person r_adj| - |term r_adj| (before B14),-0.09278930014639236,-0.21563122963828357,0.15635608345039778,2000,main,loc_visit_num_ep_0,178
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",-0.6207308718681797,-14.59657961999795,0.3662661393090744,2000,rank (Spearman-type),sleep_duration,178
+|week r_adj| - |term r_adj| (before B14),-0.002938118451895441,-0.08153194981901338,0.05293846120968481,2000,rank (Spearman-type),sleep_duration,178
+|person r_adj| - |term r_adj| (before B14),0.022851840494735355,-0.0899072571132423,0.18486126686338758,2000,rank (Spearman-type),sleep_duration,178
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.9432671238968825,-0.4078077275114587,0.9918316896324956,2000,rank (Spearman-type),unlock_duration_ep_0,178
+|week r_adj| - |term r_adj| (before B14),-0.12768844086318049,-0.20828663103146378,-0.03734700905055859,2000,rank (Spearman-type),unlock_duration_ep_0,178
+|person r_adj| - |term r_adj| (before B14),-0.1284997847672382,-0.18138187068296077,0.06802795155361954,2000,rank (Spearman-type),unlock_duration_ep_0,178
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",-0.7176287086670365,-17.44514326705611,0.8955042432884889,2000,rank (Spearman-type),unlock_num_ep_0,178
+|week r_adj| - |term r_adj| (before B14),0.020169879968637765,-0.059597421799027335,0.04758247303239584,2000,rank (Spearman-type),unlock_num_ep_0,178
+|person r_adj| - |term r_adj| (before B14),0.09846929697534038,-0.04385156243211458,0.2543228637237028,2000,rank (Spearman-type),unlock_num_ep_0,178
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.6975789194571032,0.4757843156920447,0.9724995381705812,2000,rank (Spearman-type),act_still_ep_0,178
+|week r_adj| - |term r_adj| (before B14),-0.17438837963181708,-0.24732323770290937,-0.09579455769897995,2000,rank (Spearman-type),act_still_ep_0,178
+|person r_adj| - |term r_adj| (before B14),-0.2241265333809067,-0.2897706268154647,-0.03596925759935273,2000,rank (Spearman-type),act_still_ep_0,178
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.7231616328288837,0.5239176610026017,0.9612255707762608,2000,rank (Spearman-type),loc_dist_ep_0,177
+|week r_adj| - |term r_adj| (before B14),-0.20660540565371138,-0.2743433261679185,-0.13691707571953204,2000,rank (Spearman-type),loc_dist_ep_0,177
+|person r_adj| - |term r_adj| (before B14),-0.2623588832819405,-0.32884863336809345,-0.0553433014152128,2000,rank (Spearman-type),loc_dist_ep_0,177
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.8882972437866455,0.48142672306523726,0.9936826700225024,2000,rank (Spearman-type),loc_visit_num_ep_0,178
+|week r_adj| - |term r_adj| (before B14),-0.13440127767487267,-0.20893370105675182,-0.05622509912326291,2000,rank (Spearman-type),loc_visit_num_ep_0,178
+|person r_adj| - |term r_adj| (before B14),-0.13028243878405915,-0.23320699206587828,0.11180254278890378,2000,rank (Spearman-type),loc_visit_num_ep_0,178
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",-0.5987314243611959,-11.644469430608654,0.5557990876712842,2000,completers (B5),sleep_duration,118
+|week r_adj| - |term r_adj| (before B14),-0.009475784063368346,-0.11372457316610986,0.05078211076200468,2000,completers (B5),sleep_duration,118
+|person r_adj| - |term r_adj| (before B14),0.07412122336795254,-0.07828090358186275,0.24522537328638674,2000,completers (B5),sleep_duration,118
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.6043359526568682,-0.9614091849168666,0.972111295202958,2000,completers (B5),unlock_duration_ep_0,118
+|week r_adj| - |term r_adj| (before B14),-0.14328942748267015,-0.27181956698390525,-0.015303844328429106,2000,completers (B5),unlock_duration_ep_0,118
+|person r_adj| - |term r_adj| (before B14),-0.14647671066590215,-0.23486160748988594,0.08877154004078966,2000,completers (B5),unlock_duration_ep_0,118
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.9597632851228313,-15.80797879337815,0.9547210560477831,2000,completers (B5),unlock_num_ep_0,118
+|week r_adj| - |term r_adj| (before B14),0.0008139310822559663,-0.11040569968866497,0.035958171792317,2000,completers (B5),unlock_num_ep_0,118
+|person r_adj| - |term r_adj| (before B14),0.09265733549042526,-0.08313730448770246,0.29314321022342565,2000,completers (B5),unlock_num_ep_0,118
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.8852393641832109,-0.38916595875176674,0.9883658648335089,2000,completers (B5),act_still_ep_0,118
+|week r_adj| - |term r_adj| (before B14),-0.09720389553391043,-0.21000346692546878,0.00922388490855959,2000,completers (B5),act_still_ep_0,118
+|person r_adj| - |term r_adj| (before B14),-0.11023590550083939,-0.2276784429361084,0.11057185968586451,2000,completers (B5),act_still_ep_0,118
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.9200977511810726,0.3213606177306787,0.9897361232305979,2000,completers (B5),loc_dist_ep_0,117
+|week r_adj| - |term r_adj| (before B14),-0.13672291871446943,-0.23516144093910893,-0.0511985692202441,2000,completers (B5),loc_dist_ep_0,117
+|person r_adj| - |term r_adj| (before B14),-0.18642279558237324,-0.24267667633328308,0.07082774884969878,2000,completers (B5),loc_dist_ep_0,117
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.782597296995069,0.20639856774525087,0.9893897093441664,2000,completers (B5),loc_visit_num_ep_0,118
+|week r_adj| - |term r_adj| (before B14),-0.13286079823978533,-0.21440520304742222,-0.05063554375488449,2000,completers (B5),loc_visit_num_ep_0,118
+|person r_adj| - |term r_adj| (before B14),-0.16607241054749547,-0.21390533156896127,0.13833446130866486,2000,completers (B5),loc_visit_num_ep_0,118
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",-0.5389496081248859,-10.667532175916934,0.287826978617521,2000,cohort 2017,sleep_duration,87
+|week r_adj| - |term r_adj| (before B14),-0.019431320131379583,-0.15160245044873483,0.06011006558487527,2000,cohort 2017,sleep_duration,87
+|person r_adj| - |term r_adj| (before B14),0.020559760293773738,-0.12475068911066925,0.2580811482567225,2000,cohort 2017,sleep_duration,87
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.6485049031480541,-0.8307086738342377,0.9804611516838525,2000,cohort 2017,unlock_duration_ep_0,87
+|week r_adj| - |term r_adj| (before B14),-0.17182032646804532,-0.33049922827973754,-0.015359490389906876,2000,cohort 2017,unlock_duration_ep_0,87
+|person r_adj| - |term r_adj| (before B14),-0.14225142872183208,-0.26946073085188815,0.12111485153663926,2000,cohort 2017,unlock_duration_ep_0,87
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.9303813579299757,-9.315783264531424,0.9768912994324338,2000,cohort 2017,unlock_num_ep_0,87
+|week r_adj| - |term r_adj| (before B14),-0.05307938995031988,-0.15347347376315212,0.020146059998511198,2000,cohort 2017,unlock_num_ep_0,87
+|person r_adj| - |term r_adj| (before B14),0.11872754654145268,-0.12216972512170962,0.38204607712696315,2000,cohort 2017,unlock_num_ep_0,87
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.8375008615004256,-6.494436406954615,0.9780009841111045,2000,cohort 2017,act_still_ep_0,87
+|week r_adj| - |term r_adj| (before B14),-0.05933290011779961,-0.19091283392233513,0.07196521309291751,2000,cohort 2017,act_still_ep_0,87
+|person r_adj| - |term r_adj| (before B14),-0.04555292552738795,-0.20554528874859873,0.1695466793978325,2000,cohort 2017,act_still_ep_0,87
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.8945015333790657,-0.536659940843963,0.987801178501545,2000,cohort 2017,loc_dist_ep_0,87
+|week r_adj| - |term r_adj| (before B14),-0.12149636055405404,-0.24821437297580962,-0.0011892693207061092,2000,cohort 2017,loc_dist_ep_0,87
+|person r_adj| - |term r_adj| (before B14),-0.11891146145183831,-0.25424116281507875,0.20120702858860226,2000,cohort 2017,loc_dist_ep_0,87
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.9029705024441439,0.15276546256856016,0.9938668438731358,2000,cohort 2017,loc_visit_num_ep_0,87
+|week r_adj| - |term r_adj| (before B14),-0.12196414048896467,-0.21481172761381329,-0.029731007616704573,2000,cohort 2017,loc_visit_num_ep_0,87
+|person r_adj| - |term r_adj| (before B14),-0.05100298745249708,-0.19471933702762012,0.2970278790949778,2000,cohort 2017,loc_visit_num_ep_0,87
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",-1.629931994433759,-28.20456347128972,0.9428068776644575,2000,cohort 2018,sleep_duration,91
+|week r_adj| - |term r_adj| (before B14),0.0372241039540965,-0.050965518099943645,0.054262259386896515,2000,cohort 2018,sleep_duration,91
+|person r_adj| - |term r_adj| (before B14),0.13139701945656554,-0.04629201422576689,0.2888032414831946,2000,cohort 2018,sleep_duration,91
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.5348691150371703,0.2394328109108563,0.9460105070823108,2000,cohort 2018,unlock_duration_ep_0,91
+|week r_adj| - |term r_adj| (before B14),-0.13245742491114246,-0.2196652642552259,-0.040315675337511535,2000,cohort 2018,unlock_duration_ep_0,91
+|person r_adj| - |term r_adj| (before B14),-0.12304620238495402,-0.2009347382582783,0.08148680404534209,2000,cohort 2018,unlock_duration_ep_0,91
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.7377165435974016,0.3035519216798017,0.9842327218802849,2000,cohort 2018,unlock_num_ep_0,91
+|week r_adj| - |term r_adj| (before B14),-0.15782488586026067,-0.26719898185089624,-0.04976070952466333,2000,cohort 2018,unlock_num_ep_0,91
+|person r_adj| - |term r_adj| (before B14),-0.04960716103357454,-0.1870471416902491,0.1525923991648925,2000,cohort 2018,unlock_num_ep_0,91
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.952110018949291,-0.08150956874133636,0.9901443363977837,2000,cohort 2018,act_still_ep_0,91
+|week r_adj| - |term r_adj| (before B14),-0.14305987470596487,-0.2456304282126632,-0.03633038546286643,2000,cohort 2018,act_still_ep_0,91
+|person r_adj| - |term r_adj| (before B14),-0.08549221209192877,-0.24209892384116158,0.21555012919074765,2000,cohort 2018,act_still_ep_0,91
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.9862151131108298,0.29638856793462426,0.9924956757585768,2000,cohort 2018,loc_dist_ep_0,90
+|week r_adj| - |term r_adj| (before B14),-0.14910745214797597,-0.23753057404684372,-0.06671620343032994,2000,cohort 2018,loc_dist_ep_0,90
+|person r_adj| - |term r_adj| (before B14),-0.11784763183377586,-0.23669010227269338,0.15272837977496048,2000,cohort 2018,loc_dist_ep_0,90
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.8471309419693999,0.09589120366864332,0.9921673771169378,2000,cohort 2018,loc_visit_num_ep_0,91
+|week r_adj| - |term r_adj| (before B14),-0.14347214918564866,-0.24440324491401771,-0.04176508779615945,2000,cohort 2018,loc_visit_num_ep_0,91
+|person r_adj| - |term r_adj| (before B14),-0.10390127684481752,-0.24342660799482965,0.39806222643152034,1999,cohort 2018,loc_visit_num_ep_0,91
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",-1.3003558538706814,-27.990481063635965,0.6079770984937262,2000,iOS-only people (B14 within iOS),sleep_duration,149
+|week r_adj| - |term r_adj| (before B14),0.014229134510887767,-0.06364785748045822,0.050473006801387964,2000,iOS-only people (B14 within iOS),sleep_duration,149
+|person r_adj| - |term r_adj| (before B14),0.10027710056610176,-0.04473011212641859,0.2583609640892175,2000,iOS-only people (B14 within iOS),sleep_duration,149
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.7736200511325371,0.3988890569008093,0.986884731635023,2000,iOS-only people (B14 within iOS),unlock_duration_ep_0,149
+|week r_adj| - |term r_adj| (before B14),-0.16890134680951455,-0.2503686830891553,-0.08193402188919853,2000,iOS-only people (B14 within iOS),unlock_duration_ep_0,149
+|person r_adj| - |term r_adj| (before B14),-0.13986010587045036,-0.21911548024574395,0.04570214985787412,2000,iOS-only people (B14 within iOS),unlock_duration_ep_0,149
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.022651334246330146,-11.979784116786721,0.9001915694830837,2000,iOS-only people (B14 within iOS),unlock_num_ep_0,149
+|week r_adj| - |term r_adj| (before B14),-0.017731397455255357,-0.10752785170667331,0.032816764798509396,2000,iOS-only people (B14 within iOS),unlock_num_ep_0,149
+|person r_adj| - |term r_adj| (before B14),0.0010538015551262575,-0.08388103335477316,0.19930140837216445,2000,iOS-only people (B14 within iOS),unlock_num_ep_0,149
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.8371438916469187,0.5286776945997005,0.9870754589559113,2000,iOS-only people (B14 within iOS),act_still_ep_0,149
+|week r_adj| - |term r_adj| (before B14),-0.1074428198748822,-0.18462446075601388,-0.029573780587079344,2000,iOS-only people (B14 within iOS),act_still_ep_0,149
+|person r_adj| - |term r_adj| (before B14),-0.1800409072020663,-0.22402003335795007,0.050711101524586216,2000,iOS-only people (B14 within iOS),act_still_ep_0,149
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.917874606596213,0.27985568733675587,0.9922248881017274,2000,iOS-only people (B14 within iOS),loc_dist_ep_0,148
+|week r_adj| - |term r_adj| (before B14),-0.12933935446825418,-0.20494097719215762,-0.053856883586139374,2000,iOS-only people (B14 within iOS),loc_dist_ep_0,148
+|person r_adj| - |term r_adj| (before B14),-0.18571082017584867,-0.23109546066633407,0.062234678126653564,2000,iOS-only people (B14 within iOS),loc_dist_ep_0,148
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.9191924758481201,0.46887346783699474,0.9943136218815826,2000,iOS-only people (B14 within iOS),loc_visit_num_ep_0,149
+|week r_adj| - |term r_adj| (before B14),-0.13440084861972212,-0.20556999339770216,-0.05738651540494056,2000,iOS-only people (B14 within iOS),loc_visit_num_ep_0,149
+|person r_adj| - |term r_adj| (before B14),-0.04701066781300969,-0.21563969751149417,0.23535655639664865,2000,iOS-only people (B14 within iOS),loc_visit_num_ep_0,149
+"fall in |term-level r_adj| after B14 (1 - after/before, matched rows)",0.9529373081672846,0.3172347035157189,0.9908651011601748,2000,distance weekly median (B13),loc_dist_ep_0,177
+|week r_adj| - |term r_adj| (before B14),-0.10644412235014561,-0.18443139440916795,-0.033371355013234544,2000,distance weekly median (B13),loc_dist_ep_0,177
+|person r_adj| - |term r_adj| (before B14),-0.12856856468881842,-0.20896487793798882,0.07812482693082921,2000,distance weekly median (B13),loc_dist_ep_0,177

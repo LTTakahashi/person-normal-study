@@ -1,0 +1,219 @@
+run,quantity,feature,label,set,estimate,lo,hi,n_people,n_flagged,status,note
+main,share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),common,0.9659863945578231,0.9319727891156463,0.9931506849315068,147,142,registered,
+main,share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,common,0.24489795918367346,0.17762341358715938,0.31756756756756754,147,36,registered,
+main,share with a reliable fall (any spring RCI < -1.96),PHQ-4,PHQ-4,common,0.1292517006802721,0.081067476872846,0.18543046357615894,147,19,registered,descriptive companion to the rise
+main,share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),"common, evaluable on all 3 place features",0.9824561403508771,0.9541284403669725,1.0,114,112,registered,
+main,share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),own,0.9602649006622517,0.9256756756756757,0.987012987012987,151,145,registered,
+main,share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,own,0.2679738562091503,0.1986743626961807,0.34437645426883834,153,41,registered,
+main,share flagged (any spring week > 2 SD),sleep_duration,Sleep duration,common,0.7278911564625851,0.6533265306122449,0.798733766233766,147,107,registered,
+main,share flagged above (+2 SD),sleep_duration,Sleep duration,common,0.5578231292517006,0.47914402173913045,0.635776640577965,147,82,registered,
+main,share flagged below (-2 SD),sleep_duration,Sleep duration,common,0.24489795918367346,0.17419354838709677,0.31690140845070425,147,36,registered,
+main,share flagged (any spring week > 2 SD),sleep_duration,Sleep duration,own,0.7284768211920529,0.6556235457311617,0.7987023196928857,151,110,registered,
+main,share of spring person-weeks flagged,sleep_duration,Sleep duration,common,0.2193698949824971,0.18185703073864878,0.25776193848496604,147,376,registered,1714 person-weeks; compare with the no-change per-week floor
+main,share flagged (any spring week > 2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.7755102040816326,0.706283422459893,0.8400069444444443,147,114,registered,
+main,share flagged above (+2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.6462585034013606,0.5664335664335665,0.7181255317137725,147,95,registered,
+main,share flagged below (-2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.29931972789115646,0.22972972972972974,0.37579724703971273,147,44,registered,
+main,share flagged (any spring week > 2 SD),unlock_duration_ep_0,Phone-unlock time,own,0.7748344370860927,0.704679221123278,0.8389261744966443,151,117,registered,
+main,share of spring person-weeks flagged,unlock_duration_ep_0,Phone-unlock time,common,0.367561260210035,0.3187093237125071,0.41704925755185923,147,630,registered,1714 person-weeks; compare with the no-change per-week floor
+main,share flagged (any spring week > 2 SD),unlock_num_ep_0,Number of unlocks,common,0.7414965986394558,0.6711387318968562,0.8079538238229157,147,109,registered,
+main,share flagged above (+2 SD),unlock_num_ep_0,Number of unlocks,common,0.17006802721088435,0.11109307359307359,0.23240642485047264,147,25,registered,
+main,share flagged below (-2 SD),unlock_num_ep_0,Number of unlocks,common,0.6326530612244898,0.5533297872340426,0.7114093959731543,147,93,registered,
+main,share flagged (any spring week > 2 SD),unlock_num_ep_0,Number of unlocks,own,0.7417218543046358,0.6713262764632628,0.8092105263157895,151,112,registered,
+main,share of spring person-weeks flagged,unlock_num_ep_0,Number of unlocks,common,0.35530921820303385,0.3045589905384856,0.4090190100482146,147,609,registered,1714 person-weeks; compare with the no-change per-week floor
+main,share flagged (any spring week > 2 SD),act_still_ep_0,Sedentary time,common,0.8979591836734694,0.8461538461538461,0.9432657567242072,147,132,registered,
+main,share flagged above (+2 SD),act_still_ep_0,Sedentary time,common,0.8299319727891157,0.7650908014212396,0.8851351351351351,147,122,registered,
+main,share flagged below (-2 SD),act_still_ep_0,Sedentary time,common,0.1836734693877551,0.12318840579710146,0.24475881261595547,147,27,registered,
+main,share flagged (any spring week > 2 SD),act_still_ep_0,Sedentary time,own,0.8940397350993378,0.8420969353764157,0.9383561643835616,151,135,registered,
+main,share of spring person-weeks flagged,act_still_ep_0,Sedentary time,common,0.5781796966161027,0.5238088576225118,0.6316798692378788,147,991,registered,1714 person-weeks; compare with the no-change per-week floor
+main,share flagged (any spring week > 2 SD),loc_dist_ep_0,Distance travelled,common,0.9736842105263158,0.9406652904534261,1.0,114,111,registered,
+main,share flagged above (+2 SD),loc_dist_ep_0,Distance travelled,common,0.24561403508771928,0.1680655462184874,0.3235364145658263,114,28,registered,
+main,share flagged below (-2 SD),loc_dist_ep_0,Distance travelled,common,0.9473684210526315,0.9038377192982456,0.9829059829059829,114,108,registered,
+main,share flagged (any spring week > 2 SD),loc_dist_ep_0,Distance travelled,own,0.9741379310344828,0.9411764705882353,1.0,116,113,registered,
+main,share of spring person-weeks flagged,loc_dist_ep_0,Distance travelled,common,0.75658419792498,0.702561475409836,0.807305358838066,114,948,registered,1253 person-weeks; compare with the no-change per-week floor
+main,share flagged (any spring week > 2 SD),loc_visit_num_ep_0,Locations visited,common,0.9122807017543859,0.8571106821106821,0.9590163934426229,114,104,registered,
+main,share flagged above (+2 SD),loc_visit_num_ep_0,Locations visited,common,0.008771929824561403,0.0,0.027777777777777776,114,1,registered,
+main,share flagged below (-2 SD),loc_visit_num_ep_0,Locations visited,common,0.9035087719298246,0.8448275862068966,0.9541284403669725,114,103,registered,
+main,share flagged (any spring week > 2 SD),loc_visit_num_ep_0,Locations visited,own,0.9137931034482759,0.8584070796460177,0.959349593495935,116,106,registered,
+main,share of spring person-weeks flagged,loc_visit_num_ep_0,Locations visited,common,0.8320063694267515,0.7702462449471974,0.8871142739231646,114,1045,registered,1256 person-weeks; compare with the no-change per-week floor
+main: y1 pre-remote only (EXPLORATORY),share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,common,0.22448979591836735,0.1597222222222222,0.2913907284768212,147,33,EXPLORATORY,
+main: y1 pre-remote only (EXPLORATORY),share with a reliable fall (any spring RCI < -1.96),PHQ-4,PHQ-4,common,0.2108843537414966,0.14892898217366302,0.2781456953642384,147,31,EXPLORATORY,descriptive companion to the rise
+B4 (all with an answer),share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),common,0.9664429530201343,0.9333221476510067,0.9931972789115646,149,144,registered,
+B4 (all with an answer),share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,common,0.24161073825503357,0.17240808403745148,0.31125827814569534,149,36,registered,
+B4 (all with an answer),share with a reliable fall (any spring RCI < -1.96),PHQ-4,PHQ-4,common,0.12751677852348994,0.0763757183908046,0.18354430379746836,149,19,registered,descriptive companion to the rise
+B4 (all with an answer),share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),"common, evaluable on all 3 place features",0.9826086956521739,0.9553470881595882,1.0,115,113,registered,
+B4 (all with an answer),share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),own,0.961038961038961,0.9271401766004415,0.9876543209876543,154,148,registered,
+B4 (all with an answer),share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,own,0.26282051282051283,0.19374495967741936,0.33548387096774196,156,41,registered,
+B4 (all with an answer),share flagged (any spring week > 2 SD),sleep_duration,Sleep duration,common,0.7248322147651006,0.6533333333333333,0.7931091954022988,149,108,registered,
+B4 (all with an answer),share flagged above (+2 SD),sleep_duration,Sleep duration,common,0.5570469798657718,0.4794520547945205,0.637516447368421,149,83,registered,
+B4 (all with an answer),share flagged below (-2 SD),sleep_duration,Sleep duration,common,0.24161073825503357,0.17419354838709677,0.314126712328767,149,36,registered,
+B4 (all with an answer),share flagged (any spring week > 2 SD),sleep_duration,Sleep duration,own,0.7207792207792207,0.6489976731698586,0.7880794701986755,154,111,registered,
+B4 (all with an answer),share of spring person-weeks flagged,sleep_duration,Sleep duration,common,0.2186421173762946,0.18230307033155735,0.25894725707786226,149,380,registered,1738 person-weeks; compare with the no-change per-week floor
+B4 (all with an answer),share flagged (any spring week > 2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.7785234899328859,0.7077844774273345,0.8410596026490066,149,116,registered,
+B4 (all with an answer),share flagged above (+2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.6442953020134228,0.564625850340136,0.7189542483660131,149,96,registered,
+B4 (all with an answer),share flagged below (-2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.30201342281879195,0.22818791946308725,0.375,149,45,registered,
+B4 (all with an answer),share flagged (any spring week > 2 SD),unlock_duration_ep_0,Phone-unlock time,own,0.7792207792207793,0.7106876861966236,0.8414699947359185,154,120,registered,
+B4 (all with an answer),share of spring person-weeks flagged,unlock_duration_ep_0,Phone-unlock time,common,0.36881472957422323,0.3216104566015046,0.4174637787475152,149,641,registered,1738 person-weeks; compare with the no-change per-week floor
+B4 (all with an answer),share flagged (any spring week > 2 SD),unlock_num_ep_0,Number of unlocks,common,0.7449664429530202,0.6760514813016028,0.8133358208955224,149,111,registered,
+B4 (all with an answer),share flagged above (+2 SD),unlock_num_ep_0,Number of unlocks,common,0.16778523489932887,0.10810810810810811,0.2293076197216324,149,25,registered,
+B4 (all with an answer),share flagged below (-2 SD),unlock_num_ep_0,Number of unlocks,common,0.6375838926174496,0.5652103331451157,0.7162162162162162,149,95,registered,
+B4 (all with an answer),share flagged (any spring week > 2 SD),unlock_num_ep_0,Number of unlocks,own,0.7467532467532467,0.6790123456790124,0.8153126218640321,154,115,registered,
+B4 (all with an answer),share of spring person-weeks flagged,unlock_num_ep_0,Number of unlocks,common,0.3515535097813579,0.3010984113434086,0.4071316318833291,149,611,registered,1738 person-weeks; compare with the no-change per-week floor
+B4 (all with an answer),share flagged (any spring week > 2 SD),act_still_ep_0,Sedentary time,common,0.8926174496644296,0.8410522208630362,0.94,149,133,registered,
+B4 (all with an answer),share flagged above (+2 SD),act_still_ep_0,Sedentary time,common,0.825503355704698,0.765506827123351,0.8834387343474241,149,123,registered,
+B4 (all with an answer),share flagged below (-2 SD),act_still_ep_0,Sedentary time,common,0.18791946308724833,0.12582781456953643,0.2554978476511322,149,28,registered,
+B4 (all with an answer),share flagged (any spring week > 2 SD),act_still_ep_0,Sedentary time,own,0.8896103896103896,0.8376623376623377,0.9358974358974359,154,137,registered,
+B4 (all with an answer),share of spring person-weeks flagged,act_still_ep_0,Sedentary time,common,0.571921749136939,0.5181203886234854,0.6264149400500079,149,994,registered,1738 person-weeks; compare with the no-change per-week floor
+B4 (all with an answer),share flagged (any spring week > 2 SD),loc_dist_ep_0,Distance travelled,common,0.9739130434782609,0.9411513323278029,1.0,115,112,registered,
+B4 (all with an answer),share flagged above (+2 SD),loc_dist_ep_0,Distance travelled,common,0.24347826086956523,0.166626213592233,0.3247863247863248,115,28,registered,
+B4 (all with an answer),share flagged below (-2 SD),loc_dist_ep_0,Distance travelled,common,0.9478260869565217,0.904751552795031,0.9833333333333333,115,109,registered,
+B4 (all with an answer),share flagged (any spring week > 2 SD),loc_dist_ep_0,Distance travelled,own,0.9745762711864406,0.9421487603305785,1.0,118,115,registered,
+B4 (all with an answer),share of spring person-weeks flagged,loc_dist_ep_0,Distance travelled,common,0.7565217391304347,0.705777017058294,0.8062761688222942,115,957,registered,1265 person-weeks; compare with the no-change per-week floor
+B4 (all with an answer),share flagged (any spring week > 2 SD),loc_visit_num_ep_0,Locations visited,common,0.9130434782608695,0.8628902781888133,0.9615384615384616,115,105,registered,
+B4 (all with an answer),share flagged above (+2 SD),loc_visit_num_ep_0,Locations visited,common,0.008695652173913044,0.0,0.02857142857142857,115,1,registered,
+B4 (all with an answer),share flagged below (-2 SD),loc_visit_num_ep_0,Locations visited,common,0.9043478260869565,0.8487394957983193,0.954954954954955,115,104,registered,
+B4 (all with an answer),share flagged (any spring week > 2 SD),loc_visit_num_ep_0,Locations visited,own,0.9152542372881356,0.8661268444385628,0.9619137466307277,118,108,registered,
+B4 (all with an answer),share of spring person-weeks flagged,loc_visit_num_ep_0,Locations visited,common,0.833596214511041,0.7760958071450182,0.8919971308316826,115,1057,registered,1268 person-weeks; compare with the no-change per-week floor
+completers (B5),share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),common,0.9636363636363636,0.9259259259259259,0.9911504424778761,110,106,registered,
+completers (B5),share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,common,0.24545454545454545,0.16822429906542055,0.3276489789086036,110,27,registered,
+completers (B5),share with a reliable fall (any spring RCI < -1.96),PHQ-4,PHQ-4,common,0.12727272727272726,0.07079646017699115,0.19266859810075646,110,14,registered,descriptive companion to the rise
+completers (B5),share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),"common, evaluable on all 3 place features",0.9885057471264368,0.9625,1.0,87,86,registered,
+completers (B5),share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),own,0.963963963963964,0.9272727272727272,0.9912280701754386,111,107,registered,
+completers (B5),share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,own,0.25225225225225223,0.17272727272727273,0.3334070796460173,111,28,registered,
+completers (B5),share flagged (any spring week > 2 SD),sleep_duration,Sleep duration,common,0.7272727272727273,0.6454396771452847,0.8095443349753694,110,80,registered,
+completers (B5),share flagged above (+2 SD),sleep_duration,Sleep duration,common,0.5636363636363636,0.4716447908121411,0.6574074074074074,110,62,registered,
+completers (B5),share flagged below (-2 SD),sleep_duration,Sleep duration,common,0.24545454545454545,0.16822223141179388,0.3275025045917512,110,27,registered,
+completers (B5),share flagged (any spring week > 2 SD),sleep_duration,Sleep duration,own,0.7297297297297297,0.6486486486486487,0.8108235594084651,111,81,registered,
+completers (B5),share of spring person-weeks flagged,sleep_duration,Sleep duration,common,0.21678321678321677,0.17503232176456343,0.26316107297228575,110,279,registered,1287 person-weeks; compare with the no-change per-week floor
+completers (B5),share flagged (any spring week > 2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.7909090909090909,0.7181818181818181,0.863667076167076,110,87,registered,
+completers (B5),share flagged above (+2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.6454545454545455,0.5545454545454546,0.7339449541284404,110,71,registered,
+completers (B5),share flagged below (-2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.3,0.21618464258651177,0.39090909090909093,110,33,registered,
+completers (B5),share flagged (any spring week > 2 SD),unlock_duration_ep_0,Phone-unlock time,own,0.7927927927927928,0.7207207207207207,0.8660714285714286,111,88,registered,
+completers (B5),share of spring person-weeks flagged,unlock_duration_ep_0,Phone-unlock time,common,0.3745143745143745,0.3179285275622562,0.4294618823465757,110,482,registered,1287 person-weeks; compare with the no-change per-week floor
+completers (B5),share flagged (any spring week > 2 SD),unlock_num_ep_0,Number of unlocks,common,0.7090909090909091,0.6283185840707964,0.7946841931216928,110,78,registered,
+completers (B5),share flagged above (+2 SD),unlock_num_ep_0,Number of unlocks,common,0.13636363636363635,0.07756962864721485,0.2018348623853211,110,15,registered,
+completers (B5),share flagged below (-2 SD),unlock_num_ep_0,Number of unlocks,common,0.6090909090909091,0.5221142747210465,0.6991371681415928,110,67,registered,
+completers (B5),share flagged (any spring week > 2 SD),unlock_num_ep_0,Number of unlocks,own,0.7117117117117117,0.631578947368421,0.7981671495251891,111,79,registered,
+completers (B5),share of spring person-weeks flagged,unlock_num_ep_0,Number of unlocks,common,0.34965034965034963,0.2883360312235832,0.4151238995917517,110,450,registered,1287 person-weeks; compare with the no-change per-week floor
+completers (B5),share flagged (any spring week > 2 SD),act_still_ep_0,Sedentary time,common,0.8818181818181818,0.8181818181818182,0.9369369369369369,110,97,registered,
+completers (B5),share flagged above (+2 SD),act_still_ep_0,Sedentary time,common,0.8272727272727273,0.754333655239015,0.8938053097345132,110,91,registered,
+completers (B5),share flagged below (-2 SD),act_still_ep_0,Sedentary time,common,0.17272727272727273,0.10575657894736842,0.24776376146788961,110,19,registered,
+completers (B5),share flagged (any spring week > 2 SD),act_still_ep_0,Sedentary time,own,0.8828828828828829,0.8198198198198198,0.9375,111,98,registered,
+completers (B5),share of spring person-weeks flagged,act_still_ep_0,Sedentary time,common,0.5703185703185704,0.5066441335320973,0.6302950330728802,110,734,registered,1287 person-weeks; compare with the no-change per-week floor
+completers (B5),share flagged (any spring week > 2 SD),loc_dist_ep_0,Distance travelled,common,0.9885057471264368,0.9625,1.0,87,86,registered,
+completers (B5),share flagged above (+2 SD),loc_dist_ep_0,Distance travelled,common,0.27586206896551724,0.18473621420996816,0.37038077403245934,87,24,registered,
+completers (B5),share flagged below (-2 SD),loc_dist_ep_0,Distance travelled,common,0.9655172413793104,0.9222222222222223,1.0,87,84,registered,
+completers (B5),share flagged (any spring week > 2 SD),loc_dist_ep_0,Distance travelled,own,0.9886363636363636,0.9629629629629629,1.0,88,87,registered,
+completers (B5),share of spring person-weeks flagged,loc_dist_ep_0,Distance travelled,common,0.7567849686847599,0.6969663923862398,0.8098825262636586,87,725,registered,958 person-weeks; compare with the no-change per-week floor
+completers (B5),share flagged (any spring week > 2 SD),loc_visit_num_ep_0,Locations visited,common,0.9080459770114943,0.8426966292134831,0.9647058823529412,87,79,registered,
+completers (B5),share flagged above (+2 SD),loc_visit_num_ep_0,Locations visited,common,0.011494252873563218,0.0,0.037037037037037035,87,1,registered,
+completers (B5),share flagged below (-2 SD),loc_visit_num_ep_0,Locations visited,common,0.896551724137931,0.8297872340425532,0.9560439560439561,87,78,registered,
+completers (B5),share flagged (any spring week > 2 SD),loc_visit_num_ep_0,Locations visited,own,0.9090909090909091,0.8444444444444444,0.9651162790697675,88,80,registered,
+completers (B5),share of spring person-weeks flagged,loc_visit_num_ep_0,Locations visited,common,0.8283038501560874,0.7587866161010992,0.8942530971332815,87,796,registered,961 person-weeks; compare with the no-change per-week floor
+cohort 2017,share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),common,0.9452054794520548,0.8888888888888888,0.9868421052631579,73,69,registered,
+cohort 2017,share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,common,0.1917808219178082,0.10666666666666667,0.28169916937522566,73,14,registered,
+cohort 2017,share with a reliable fall (any spring RCI < -1.96),PHQ-4,PHQ-4,common,0.1643835616438356,0.0821917808219178,0.25,73,12,registered,descriptive companion to the rise
+cohort 2017,share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),"common, evaluable on all 3 place features",0.9807692307692307,0.94,1.0,52,51,registered,
+cohort 2017,share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),own,0.9459459459459459,0.8904109589041096,0.987012987012987,74,70,registered,
+cohort 2017,share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,own,0.2236842105263158,0.13233359133126935,0.32052469135802464,76,17,registered,
+cohort 2017,share flagged (any spring week > 2 SD),sleep_duration,Sleep duration,common,0.684931506849315,0.5753424657534246,0.7857142857142857,73,50,registered,
+cohort 2017,share flagged above (+2 SD),sleep_duration,Sleep duration,common,0.5205479452054794,0.410958904109589,0.6323529411764706,73,38,registered,
+cohort 2017,share flagged below (-2 SD),sleep_duration,Sleep duration,common,0.2328767123287671,0.13511496571198064,0.32877162941600574,73,17,registered,
+cohort 2017,share flagged (any spring week > 2 SD),sleep_duration,Sleep duration,own,0.6891891891891891,0.581081081081081,0.7887323943661971,74,51,registered,
+cohort 2017,share of spring person-weeks flagged,sleep_duration,Sleep duration,common,0.21052631578947367,0.16337619441523904,0.26297169811320753,73,180,registered,855 person-weeks; compare with the no-change per-week floor
+cohort 2017,share flagged (any spring week > 2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.7123287671232876,0.6060499359795135,0.8115942028985508,73,52,registered,
+cohort 2017,share flagged above (+2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.5342465753424658,0.4225352112676056,0.6406808035714283,73,39,registered,
+cohort 2017,share flagged below (-2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.3150684931506849,0.2112676056338028,0.42105263157894735,73,23,registered,
+cohort 2017,share flagged (any spring week > 2 SD),unlock_duration_ep_0,Phone-unlock time,own,0.7162162162162162,0.6124652777777778,0.8143233082706764,74,53,registered,
+cohort 2017,share of spring person-weeks flagged,unlock_duration_ep_0,Phone-unlock time,common,0.30058479532163745,0.23680678646068817,0.36737370212365505,73,257,registered,855 person-weeks; compare with the no-change per-week floor
+cohort 2017,share flagged (any spring week > 2 SD),unlock_num_ep_0,Number of unlocks,common,0.6438356164383562,0.5352112676056338,0.75,73,47,registered,
+cohort 2017,share flagged above (+2 SD),unlock_num_ep_0,Number of unlocks,common,0.1506849315068493,0.07140342052313883,0.23684210526315788,73,11,registered,
+cohort 2017,share flagged below (-2 SD),unlock_num_ep_0,Number of unlocks,common,0.5342465753424658,0.4225187059859155,0.6486486486486487,73,39,registered,
+cohort 2017,share flagged (any spring week > 2 SD),unlock_num_ep_0,Number of unlocks,own,0.6486486486486487,0.5416666666666666,0.7564102564102564,74,48,registered,
+cohort 2017,share of spring person-weeks flagged,unlock_num_ep_0,Number of unlocks,common,0.2818713450292398,0.21340279770444762,0.35467242906554924,73,241,registered,855 person-weeks; compare with the no-change per-week floor
+cohort 2017,share flagged (any spring week > 2 SD),act_still_ep_0,Sedentary time,common,0.863013698630137,0.782051282051282,0.9324324324324325,73,63,registered,
+cohort 2017,share flagged above (+2 SD),act_still_ep_0,Sedentary time,common,0.821917808219178,0.7333098591549295,0.9041095890410958,73,60,registered,
+cohort 2017,share flagged below (-2 SD),act_still_ep_0,Sedentary time,common,0.1232876712328767,0.057122736418511066,0.2025359219979473,73,9,registered,
+cohort 2017,share flagged (any spring week > 2 SD),act_still_ep_0,Sedentary time,own,0.8648648648648649,0.7856916817359855,0.9333552631578946,74,64,registered,
+cohort 2017,share of spring person-weeks flagged,act_still_ep_0,Sedentary time,common,0.5228070175438596,0.44368335081871424,0.6012124073999651,73,447,registered,855 person-weeks; compare with the no-change per-week floor
+cohort 2017,share flagged (any spring week > 2 SD),loc_dist_ep_0,Distance travelled,common,0.9807692307692307,0.94,1.0,52,51,registered,
+cohort 2017,share flagged above (+2 SD),loc_dist_ep_0,Distance travelled,common,0.23076923076923078,0.125,0.3541666666666667,52,12,registered,
+cohort 2017,share flagged below (-2 SD),loc_dist_ep_0,Distance travelled,common,0.9423076923076923,0.8703502415458937,1.0,52,49,registered,
+cohort 2017,share flagged (any spring week > 2 SD),loc_dist_ep_0,Distance travelled,own,0.9811320754716981,0.9411764705882353,1.0,53,52,registered,
+cohort 2017,share of spring person-weeks flagged,loc_dist_ep_0,Distance travelled,common,0.7447183098591549,0.6690095116151454,0.8142366811288305,52,423,registered,568 person-weeks; compare with the no-change per-week floor
+cohort 2017,share flagged (any spring week > 2 SD),loc_visit_num_ep_0,Locations visited,common,0.8846153846153846,0.7959183673469388,0.9615384615384616,52,46,registered,
+cohort 2017,share flagged above (+2 SD),loc_visit_num_ep_0,Locations visited,common,0.019230769230769232,0.0,0.06382978723404255,52,1,registered,
+cohort 2017,share flagged below (-2 SD),loc_visit_num_ep_0,Locations visited,common,0.8653846153846154,0.7692307692307693,0.9482758620689655,52,45,registered,
+cohort 2017,share flagged (any spring week > 2 SD),loc_visit_num_ep_0,Locations visited,own,0.8867924528301887,0.7966023226616447,0.9622641509433962,53,47,registered,
+cohort 2017,share of spring person-weeks flagged,loc_visit_num_ep_0,Locations visited,common,0.7666666666666667,0.6659579589216945,0.8555507928401186,52,437,registered,570 person-weeks; compare with the no-change per-week floor
+cohort 2018,share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),common,0.9864864864864865,0.9577464788732394,1.0,74,73,registered,
+cohort 2018,share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,common,0.2972972972972973,0.19444444444444445,0.40540540540540543,74,22,registered,
+cohort 2018,share with a reliable fall (any spring RCI < -1.96),PHQ-4,PHQ-4,common,0.0945945945945946,0.0384493670886076,0.16666666666666666,74,7,registered,descriptive companion to the rise
+cohort 2018,share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),"common, evaluable on all 3 place features",0.9838709677419355,0.9491525423728814,1.0,62,61,registered,
+cohort 2018,share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),own,0.974025974025974,0.9342105263157895,1.0,77,75,registered,
+cohort 2018,share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,own,0.3116883116883117,0.2125,0.4177215189873418,77,24,registered,
+cohort 2018,share flagged (any spring week > 2 SD),sleep_duration,Sleep duration,common,0.7702702702702703,0.6712283705839942,0.8648648648648649,74,57,registered,
+cohort 2018,share flagged above (+2 SD),sleep_duration,Sleep duration,common,0.5945945945945946,0.4794520547945205,0.704225352112676,74,44,registered,
+cohort 2018,share flagged below (-2 SD),sleep_duration,Sleep duration,common,0.25675675675675674,0.16437233325847742,0.3611111111111111,74,19,registered,
+cohort 2018,share flagged (any spring week > 2 SD),sleep_duration,Sleep duration,own,0.7662337662337663,0.6666666666666666,0.8589743589743589,77,59,registered,
+cohort 2018,share of spring person-weeks flagged,sleep_duration,Sleep duration,common,0.2281722933643772,0.1688295331872158,0.2854012841091492,74,196,registered,859 person-weeks; compare with the no-change per-week floor
+cohort 2018,share flagged (any spring week > 2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.8378378378378378,0.7499208860759494,0.9154929577464789,74,62,registered,
+cohort 2018,share flagged above (+2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.7567567567567568,0.6582278481012658,0.8493508484972396,74,56,registered,
+cohort 2018,share flagged below (-2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.28378378378378377,0.18571428571428572,0.391319036427732,74,21,registered,
+cohort 2018,share flagged (any spring week > 2 SD),unlock_duration_ep_0,Phone-unlock time,own,0.8311688311688312,0.7435897435897436,0.9090909090909091,77,64,registered,
+cohort 2018,share of spring person-weeks flagged,unlock_duration_ep_0,Phone-unlock time,common,0.4342258440046566,0.35908248706181034,0.5073006558844709,74,373,registered,859 person-weeks; compare with the no-change per-week floor
+cohort 2018,share flagged (any spring week > 2 SD),unlock_num_ep_0,Number of unlocks,common,0.8378378378378378,0.7462016838882511,0.9166666666666666,74,62,registered,
+cohort 2018,share flagged above (+2 SD),unlock_num_ep_0,Number of unlocks,common,0.1891891891891892,0.10144468904788113,0.2891645529486366,74,14,registered,
+cohort 2018,share flagged below (-2 SD),unlock_num_ep_0,Number of unlocks,common,0.7297297297297297,0.625,0.8285808270676692,74,54,registered,
+cohort 2018,share flagged (any spring week > 2 SD),unlock_num_ep_0,Number of unlocks,own,0.8311688311688312,0.7407407407407407,0.9090909090909091,77,64,registered,
+cohort 2018,share of spring person-weeks flagged,unlock_num_ep_0,Number of unlocks,common,0.42840512223515714,0.35380840849753153,0.506088159797995,74,368,registered,859 person-weeks; compare with the no-change per-week floor
+cohort 2018,share flagged (any spring week > 2 SD),act_still_ep_0,Sedentary time,common,0.9324324324324325,0.8695652173913043,0.9859154929577465,74,69,registered,
+cohort 2018,share flagged above (+2 SD),act_still_ep_0,Sedentary time,common,0.8378378378378378,0.7532467532467533,0.9178138333707613,74,62,registered,
+cohort 2018,share flagged below (-2 SD),act_still_ep_0,Sedentary time,common,0.24324324324324326,0.15490249187432284,0.34147113306576105,74,18,registered,
+cohort 2018,share flagged (any spring week > 2 SD),act_still_ep_0,Sedentary time,own,0.922077922077922,0.8571428571428571,0.974025974025974,77,71,registered,
+cohort 2018,share of spring person-weeks flagged,act_still_ep_0,Sedentary time,common,0.6332945285215367,0.5583437086866263,0.7032550819470941,74,544,registered,859 person-weeks; compare with the no-change per-week floor
+cohort 2018,share flagged (any spring week > 2 SD),loc_dist_ep_0,Distance travelled,common,0.967741935483871,0.9206190476190476,1.0,62,60,registered,
+cohort 2018,share flagged above (+2 SD),loc_dist_ep_0,Distance travelled,common,0.25806451612903225,0.15789473684210525,0.36764705882352944,62,16,registered,
+cohort 2018,share flagged below (-2 SD),loc_dist_ep_0,Distance travelled,common,0.9516129032258065,0.8928571428571429,1.0,62,59,registered,
+cohort 2018,share flagged (any spring week > 2 SD),loc_dist_ep_0,Distance travelled,own,0.9682539682539683,0.921875,1.0,63,61,registered,
+cohort 2018,share of spring person-weeks flagged,loc_dist_ep_0,Distance travelled,common,0.7664233576642335,0.6930878040910238,0.8324921203676056,62,525,registered,685 person-weeks; compare with the no-change per-week floor
+cohort 2018,share flagged (any spring week > 2 SD),loc_visit_num_ep_0,Locations visited,common,0.9354838709677419,0.8695473984319315,0.9850746268656716,62,58,registered,
+cohort 2018,share flagged above (+2 SD),loc_visit_num_ep_0,Locations visited,common,0.0,0.0,0.0,62,0,registered,
+cohort 2018,share flagged below (-2 SD),loc_visit_num_ep_0,Locations visited,common,0.9354838709677419,0.8695473984319315,0.9850746268656716,62,58,registered,
+cohort 2018,share flagged (any spring week > 2 SD),loc_visit_num_ep_0,Locations visited,own,0.9365079365079365,0.8714170506912442,0.9852941176470589,63,59,registered,
+cohort 2018,share of spring person-weeks flagged,loc_visit_num_ep_0,Locations visited,common,0.8862973760932945,0.8071898415398732,0.9509000632733408,62,608,registered,686 person-weeks; compare with the no-change per-week floor
+distance weekly median (B13),share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),common,0.9659863945578231,0.9319727891156463,0.9931506849315068,147,142,registered,
+distance weekly median (B13),share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,common,0.24489795918367346,0.17762341358715938,0.31756756756756754,147,36,registered,
+distance weekly median (B13),share with a reliable fall (any spring RCI < -1.96),PHQ-4,PHQ-4,common,0.1292517006802721,0.081067476872846,0.18543046357615894,147,19,registered,descriptive companion to the rise
+distance weekly median (B13),share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),"common, evaluable on all 3 place features",0.9824561403508771,0.9541284403669725,1.0,114,112,registered,
+distance weekly median (B13),share flagged on >= 1 place-and-movement feature,place (any of 3),place (any of 3),own,0.9602649006622517,0.9256756756756757,0.987012987012987,151,145,registered,
+distance weekly median (B13),share with a reliable rise (any spring RCI > 1.96),PHQ-4,PHQ-4,own,0.2679738562091503,0.1986743626961807,0.34437645426883834,153,41,registered,
+distance weekly median (B13),share flagged (any spring week > 2 SD),sleep_duration,Sleep duration,common,0.7278911564625851,0.6533265306122449,0.798733766233766,147,107,registered,
+distance weekly median (B13),share flagged above (+2 SD),sleep_duration,Sleep duration,common,0.5578231292517006,0.47914402173913045,0.635776640577965,147,82,registered,
+distance weekly median (B13),share flagged below (-2 SD),sleep_duration,Sleep duration,common,0.24489795918367346,0.17419354838709677,0.31690140845070425,147,36,registered,
+distance weekly median (B13),share flagged (any spring week > 2 SD),sleep_duration,Sleep duration,own,0.7284768211920529,0.6556235457311617,0.7987023196928857,151,110,registered,
+distance weekly median (B13),share of spring person-weeks flagged,sleep_duration,Sleep duration,common,0.2193698949824971,0.18185703073864878,0.25776193848496604,147,376,registered,1714 person-weeks; compare with the no-change per-week floor
+distance weekly median (B13),share flagged (any spring week > 2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.7755102040816326,0.706283422459893,0.8400069444444443,147,114,registered,
+distance weekly median (B13),share flagged above (+2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.6462585034013606,0.5664335664335665,0.7181255317137725,147,95,registered,
+distance weekly median (B13),share flagged below (-2 SD),unlock_duration_ep_0,Phone-unlock time,common,0.29931972789115646,0.22972972972972974,0.37579724703971273,147,44,registered,
+distance weekly median (B13),share flagged (any spring week > 2 SD),unlock_duration_ep_0,Phone-unlock time,own,0.7748344370860927,0.704679221123278,0.8389261744966443,151,117,registered,
+distance weekly median (B13),share of spring person-weeks flagged,unlock_duration_ep_0,Phone-unlock time,common,0.367561260210035,0.3187093237125071,0.41704925755185923,147,630,registered,1714 person-weeks; compare with the no-change per-week floor
+distance weekly median (B13),share flagged (any spring week > 2 SD),unlock_num_ep_0,Number of unlocks,common,0.7414965986394558,0.6711387318968562,0.8079538238229157,147,109,registered,
+distance weekly median (B13),share flagged above (+2 SD),unlock_num_ep_0,Number of unlocks,common,0.17006802721088435,0.11109307359307359,0.23240642485047264,147,25,registered,
+distance weekly median (B13),share flagged below (-2 SD),unlock_num_ep_0,Number of unlocks,common,0.6326530612244898,0.5533297872340426,0.7114093959731543,147,93,registered,
+distance weekly median (B13),share flagged (any spring week > 2 SD),unlock_num_ep_0,Number of unlocks,own,0.7417218543046358,0.6713262764632628,0.8092105263157895,151,112,registered,
+distance weekly median (B13),share of spring person-weeks flagged,unlock_num_ep_0,Number of unlocks,common,0.35530921820303385,0.3045589905384856,0.4090190100482146,147,609,registered,1714 person-weeks; compare with the no-change per-week floor
+distance weekly median (B13),share flagged (any spring week > 2 SD),act_still_ep_0,Sedentary time,common,0.8979591836734694,0.8461538461538461,0.9432657567242072,147,132,registered,
+distance weekly median (B13),share flagged above (+2 SD),act_still_ep_0,Sedentary time,common,0.8299319727891157,0.7650908014212396,0.8851351351351351,147,122,registered,
+distance weekly median (B13),share flagged below (-2 SD),act_still_ep_0,Sedentary time,common,0.1836734693877551,0.12318840579710146,0.24475881261595547,147,27,registered,
+distance weekly median (B13),share flagged (any spring week > 2 SD),act_still_ep_0,Sedentary time,own,0.8940397350993378,0.8420969353764157,0.9383561643835616,151,135,registered,
+distance weekly median (B13),share of spring person-weeks flagged,act_still_ep_0,Sedentary time,common,0.5781796966161027,0.5238088576225118,0.6316798692378788,147,991,registered,1714 person-weeks; compare with the no-change per-week floor
+distance weekly median (B13),share flagged (any spring week > 2 SD),loc_dist_ep_0,Distance travelled,common,0.956140350877193,0.9137931034482759,0.9911504424778761,114,109,registered,
+distance weekly median (B13),share flagged above (+2 SD),loc_dist_ep_0,Distance travelled,common,0.39473684210526316,0.3055555555555556,0.4833552631578946,114,45,registered,
+distance weekly median (B13),share flagged below (-2 SD),loc_dist_ep_0,Distance travelled,common,0.8859649122807017,0.8253869047619047,0.9421527336300063,114,101,registered,
+distance weekly median (B13),share flagged (any spring week > 2 SD),loc_dist_ep_0,Distance travelled,own,0.9568965517241379,0.9159663865546218,0.991304347826087,116,111,registered,
+distance weekly median (B13),share of spring person-weeks flagged,loc_dist_ep_0,Distance travelled,common,0.7142857142857143,0.6554420729351275,0.765750357848058,114,895,registered,1253 person-weeks; compare with the no-change per-week floor
+distance weekly median (B13),share flagged (any spring week > 2 SD),loc_visit_num_ep_0,Locations visited,common,0.9122807017543859,0.8571106821106821,0.9590163934426229,114,104,registered,
+distance weekly median (B13),share flagged above (+2 SD),loc_visit_num_ep_0,Locations visited,common,0.008771929824561403,0.0,0.027777777777777776,114,1,registered,
+distance weekly median (B13),share flagged below (-2 SD),loc_visit_num_ep_0,Locations visited,common,0.9035087719298246,0.8448275862068966,0.9541284403669725,114,103,registered,
+distance weekly median (B13),share flagged (any spring week > 2 SD),loc_visit_num_ep_0,Locations visited,own,0.9137931034482759,0.8584070796460177,0.959349593495935,116,106,registered,
+distance weekly median (B13),share of spring person-weeks flagged,loc_visit_num_ep_0,Locations visited,common,0.8320063694267515,0.7702462449471974,0.8871142739231646,114,1045,registered,1256 person-weeks; compare with the no-change per-week floor

@@ -1,0 +1,217 @@
+feature,feature_label,level,calendar_state,estimate_type,variable,share,lo,hi,n_people,n_person_weeks,n_person_terms,n_boot,status
+sleep_duration,sleep duration,person,before_B14,descriptive,feature,0.4024464695105723,0.3286645834200442,0.4809320542942272,178,22952,2409,2000,registered
+sleep_duration,sleep duration,person,before_B14,descriptive,PHQ-4 total,0.49151687048380066,0.41704716625538435,0.5539214947118547,178,22952,2409,2000,registered
+sleep_duration,sleep duration,person,before_B14,moment_corrected,feature,0.3775079910150456,0.3004126322957086,0.46151071627129864,178,22952,2409,2000,registered
+sleep_duration,sleep duration,person,before_B14,moment_corrected,PHQ-4 total,0.47348976984980146,0.3969200928412485,0.5381459807077763,178,22952,2409,2000,registered
+sleep_duration,sleep duration,term,before_B14,descriptive,feature,0.3041305063520873,0.21983652107215323,0.3813480691262323,178,22952,2409,2000,registered
+sleep_duration,sleep duration,term,before_B14,descriptive,PHQ-4 total,0.22589685841838644,0.20057628159835683,0.2575001501416249,178,22952,2409,2000,registered
+sleep_duration,sleep duration,term,before_B14,moment_corrected,feature,0.29545364990834355,0.20025821852168654,0.3824120404401243,178,22952,2409,2000,registered
+sleep_duration,sleep duration,term,before_B14,moment_corrected,PHQ-4 total,0.2117197271715706,0.18702357442812537,0.24312409720692474,178,22952,2409,2000,registered
+sleep_duration,sleep duration,week,before_B14,descriptive,feature,0.29342302413734067,0.22985847747555238,0.3801496015858735,178,22952,2409,2000,registered
+sleep_duration,sleep duration,week,before_B14,descriptive,PHQ-4 total,0.2825862710978128,0.23761564912587682,0.3350747356429762,178,22952,2409,2000,registered
+sleep_duration,sleep duration,week,before_B14,moment_corrected,feature,0.3270383590766107,0.2561168212682623,0.4236953147925592,178,22952,2409,2000,registered
+sleep_duration,sleep duration,week,before_B14,moment_corrected,PHQ-4 total,0.31479050297862793,0.2644492661471279,0.373277177451592,178,22952,2409,2000,registered
+sleep_duration,sleep duration,person,after_B14,descriptive,feature,0.41156992931535474,0.33467183954453816,0.49297804350384905,178,22878,2401,2000,registered
+sleep_duration,sleep duration,person,after_B14,descriptive,PHQ-4 total,0.5121137932925184,0.43741401073312036,0.5742065369652062,178,22878,2401,2000,registered
+sleep_duration,sleep duration,person,after_B14,moment_corrected,feature,0.3862520872672854,0.30593199238250607,0.47353020942639706,178,22878,2401,2000,registered
+sleep_duration,sleep duration,person,after_B14,moment_corrected,PHQ-4 total,0.49551638206499093,0.4179410709176003,0.5596144447797221,178,22878,2401,2000,registered
+sleep_duration,sleep duration,term,after_B14,descriptive,feature,0.3082233727899614,0.22225009761404887,0.38881521485083304,178,22878,2401,2000,registered
+sleep_duration,sleep duration,term,after_B14,descriptive,PHQ-4 total,0.20935489968570592,0.18649194503700184,0.23805249978292908,178,22878,2401,2000,registered
+sleep_duration,sleep duration,term,after_B14,moment_corrected,feature,0.301460384503398,0.20473207274376276,0.39280536290229906,178,22878,2401,2000,registered
+sleep_duration,sleep duration,term,after_B14,moment_corrected,PHQ-4 total,0.19425196743394998,0.17158083677758781,0.22258940474155256,178,22878,2401,2000,registered
+sleep_duration,sleep duration,week,after_B14,descriptive,feature,0.28020669789468394,0.2183152719058442,0.3667026449576381,178,22878,2401,2000,registered
+sleep_duration,sleep duration,week,after_B14,descriptive,PHQ-4 total,0.2785313070217756,0.23379014231253437,0.3310842859137963,178,22878,2401,2000,registered
+sleep_duration,sleep duration,week,after_B14,moment_corrected,feature,0.3122875282293166,0.24341138048928362,0.40885216455752665,178,22878,2401,2000,registered
+sleep_duration,sleep duration,week,after_B14,moment_corrected,PHQ-4 total,0.3102316505010591,0.26026475970265533,0.3689830369919005,178,22878,2401,2000,registered
+sleep_duration,sleep duration,person,before_B14_matched,descriptive,feature,0.4043032011585162,0.3301876360448709,0.4828334642900512,178,22878,2401,2000,registered
+sleep_duration,sleep duration,person,before_B14_matched,descriptive,PHQ-4 total,0.4920904394822361,0.41757426809241127,0.5548233146362678,178,22878,2401,2000,registered
+sleep_duration,sleep duration,person,before_B14_matched,moment_corrected,feature,0.37932641941763107,0.3014843453532658,0.46315302936312003,178,22878,2401,2000,registered
+sleep_duration,sleep duration,person,before_B14_matched,moment_corrected,PHQ-4 total,0.47405516837898615,0.39733136256008944,0.5386153933121919,178,22878,2401,2000,registered
+sleep_duration,sleep duration,term,before_B14_matched,descriptive,feature,0.3043338854398403,0.219910787217082,0.3816123067094641,178,22878,2401,2000,registered
+sleep_duration,sleep duration,term,before_B14_matched,descriptive,PHQ-4 total,0.2257855657123964,0.20064112366095554,0.2570838977493,178,22878,2401,2000,registered
+sleep_duration,sleep duration,term,before_B14_matched,moment_corrected,feature,0.2959383643153998,0.20047177569009456,0.38337833097545315,178,22878,2401,2000,registered
+sleep_duration,sleep duration,term,before_B14_matched,moment_corrected,PHQ-4 total,0.21167358178582074,0.18680122386808926,0.24313035784046227,178,22878,2401,2000,registered
+sleep_duration,sleep duration,week,before_B14_matched,descriptive,feature,0.2913629134016436,0.22880508767405278,0.37746280755797007,178,22878,2401,2000,registered
+sleep_duration,sleep duration,week,before_B14_matched,descriptive,PHQ-4 total,0.2821239948053677,0.23705491700415096,0.3347904755925197,178,22878,2401,2000,registered
+sleep_duration,sleep duration,week,before_B14_matched,moment_corrected,feature,0.3247352162669691,0.2547239860753422,0.42093880243454385,178,22878,2401,2000,registered
+sleep_duration,sleep duration,week,before_B14_matched,moment_corrected,PHQ-4 total,0.31427124983519306,0.2637965986551005,0.3729760694038147,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,person,before_B14,descriptive,feature,0.5359815735701589,0.43041390991766887,0.6175873523587309,178,22952,2409,2000,registered
+unlock_duration_ep_0,phone-unlock time,person,before_B14,descriptive,PHQ-4 total,0.49151687048380066,0.4133309597915311,0.5599984240253242,178,22952,2409,2000,registered
+unlock_duration_ep_0,phone-unlock time,person,before_B14,moment_corrected,feature,0.5154565364394036,0.40551795232314375,0.6013652862976295,178,22952,2409,2000,registered
+unlock_duration_ep_0,phone-unlock time,person,before_B14,moment_corrected,PHQ-4 total,0.47348976984980146,0.39289988289600586,0.5442391892917408,178,22952,2409,2000,registered
+unlock_duration_ep_0,phone-unlock time,term,before_B14,descriptive,feature,0.2536917499170333,0.20369766281573343,0.31934797004179316,178,22952,2409,2000,registered
+unlock_duration_ep_0,phone-unlock time,term,before_B14,descriptive,PHQ-4 total,0.22589685841838644,0.19883109285836204,0.2593902317056309,178,22952,2409,2000,registered
+unlock_duration_ep_0,phone-unlock time,term,before_B14,moment_corrected,feature,0.25031008079467093,0.19907057848544651,0.31795378316099315,178,22952,2409,2000,registered
+unlock_duration_ep_0,phone-unlock time,term,before_B14,moment_corrected,PHQ-4 total,0.2117197271715706,0.18630709416278765,0.24377850972013435,178,22952,2409,2000,registered
+unlock_duration_ep_0,phone-unlock time,week,before_B14,descriptive,feature,0.210326676512808,0.17430381060739394,0.25819560688024024,178,22952,2409,2000,registered
+unlock_duration_ep_0,phone-unlock time,week,before_B14,descriptive,PHQ-4 total,0.2825862710978128,0.23663842045902833,0.3373861802187736,178,22952,2409,2000,registered
+unlock_duration_ep_0,phone-unlock time,week,before_B14,moment_corrected,feature,0.23423338276592534,0.19404817235494182,0.28788095546760134,178,22952,2409,2000,registered
+unlock_duration_ep_0,phone-unlock time,week,before_B14,moment_corrected,PHQ-4 total,0.31479050297862793,0.2628743795062455,0.3760033278735517,178,22952,2409,2000,registered
+unlock_duration_ep_0,phone-unlock time,person,after_B14,descriptive,feature,0.5600654806196352,0.4572168158004921,0.6376902907475537,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,person,after_B14,descriptive,PHQ-4 total,0.5121137932925184,0.4341788930449125,0.579028633580411,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,person,after_B14,moment_corrected,feature,0.541563689964876,0.4334422051612136,0.6236833957646332,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,person,after_B14,moment_corrected,PHQ-4 total,0.49551638206499093,0.4152692853894778,0.5647131455351446,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,term,after_B14,descriptive,feature,0.23026246583277238,0.1843150441378872,0.2906179174025651,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,term,after_B14,descriptive,PHQ-4 total,0.20935489968570592,0.18455616045334688,0.23960667929909016,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,term,after_B14,moment_corrected,feature,0.2249683007047517,0.17761747052404095,0.2873776516110535,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,term,after_B14,moment_corrected,PHQ-4 total,0.19425196743394998,0.17106318645936047,0.22297613154833248,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,week,after_B14,descriptive,feature,0.2096720535475926,0.17316665388559324,0.2577683768834799,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,week,after_B14,descriptive,PHQ-4 total,0.2785313070217756,0.2320431239776179,0.33269512957054,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,week,after_B14,moment_corrected,feature,0.23346800933037223,0.19305760343521425,0.28746080339287416,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,week,after_B14,moment_corrected,PHQ-4 total,0.3102316505010591,0.25852478360616776,0.3711007163258815,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,person,before_B14_matched,descriptive,feature,0.53676408802059,0.4307487959993822,0.6186299540632326,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,person,before_B14_matched,descriptive,PHQ-4 total,0.4920904394822361,0.4138922313669769,0.5605691040037639,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,person,before_B14_matched,moment_corrected,feature,0.5162348504634771,0.4058555540573762,0.6018856354899338,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,person,before_B14_matched,moment_corrected,PHQ-4 total,0.47405516837898615,0.3934153711219874,0.5450011224613711,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,term,before_B14_matched,descriptive,feature,0.2535382727424479,0.2035844052865223,0.3190474448563819,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,term,before_B14_matched,descriptive,PHQ-4 total,0.2257855657123964,0.198807424878732,0.2592767858279221,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,term,before_B14_matched,moment_corrected,feature,0.25023576391854735,0.19912575675173416,0.31775070617075984,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,term,before_B14_matched,moment_corrected,PHQ-4 total,0.21167358178582074,0.186463259340151,0.24388347940882177,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,week,before_B14_matched,descriptive,feature,0.20969763923696216,0.1735949180774803,0.2576595126925388,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,week,before_B14_matched,descriptive,PHQ-4 total,0.2821239948053677,0.23603086889952996,0.33719044125239633,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,week,before_B14_matched,moment_corrected,feature,0.23352938561797562,0.19352941038675261,0.2874236374210832,178,22878,2401,2000,registered
+unlock_duration_ep_0,phone-unlock time,week,before_B14_matched,moment_corrected,PHQ-4 total,0.31427124983519306,0.26246875648106555,0.3758692486685826,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,person,before_B14,descriptive,feature,0.5685191750834028,0.49575438749613804,0.6229806728177113,178,22952,2409,2000,registered
+unlock_num_ep_0,number of unlocks,person,before_B14,descriptive,PHQ-4 total,0.49151687048380066,0.4137876600634598,0.5573653311820969,178,22952,2409,2000,registered
+unlock_num_ep_0,number of unlocks,person,before_B14,moment_corrected,feature,0.5448103811655438,0.4676508562204327,0.6027654701128321,178,22952,2409,2000,registered
+unlock_num_ep_0,number of unlocks,person,before_B14,moment_corrected,PHQ-4 total,0.47348976984980146,0.3925340800554968,0.5415729569827672,178,22952,2409,2000,registered
+unlock_num_ep_0,number of unlocks,term,before_B14,descriptive,feature,0.28921113943331395,0.24779077651134132,0.34223013229344723,178,22952,2409,2000,registered
+unlock_num_ep_0,number of unlocks,term,before_B14,descriptive,PHQ-4 total,0.22589685841838644,0.19893398805412543,0.2567126375372136,178,22952,2409,2000,registered
+unlock_num_ep_0,number of unlocks,term,before_B14,moment_corrected,feature,0.296779843027449,0.2523519069512933,0.3527554557615695,178,22952,2409,2000,registered
+unlock_num_ep_0,number of unlocks,term,before_B14,moment_corrected,PHQ-4 total,0.2117197271715706,0.18522643616518014,0.24127710472367994,178,22952,2409,2000,registered
+unlock_num_ep_0,number of unlocks,week,before_B14,descriptive,feature,0.1422696854832832,0.12239069675050991,0.16788737642363238,178,22952,2409,2000,registered
+unlock_num_ep_0,number of unlocks,week,before_B14,descriptive,PHQ-4 total,0.2825862710978128,0.23747014891844573,0.33581659311380274,178,22952,2409,2000,registered
+unlock_num_ep_0,number of unlocks,week,before_B14,moment_corrected,feature,0.15840977580700724,0.1362934593608237,0.18727647189701405,178,22952,2409,2000,registered
+unlock_num_ep_0,number of unlocks,week,before_B14,moment_corrected,PHQ-4 total,0.31479050297862793,0.2645391569038315,0.37402427316660125,178,22952,2409,2000,registered
+unlock_num_ep_0,number of unlocks,person,after_B14,descriptive,feature,0.6187962911590361,0.5521513334417242,0.6699798085685887,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,person,after_B14,descriptive,PHQ-4 total,0.5121137932925184,0.4342257404747986,0.576411827587175,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,person,after_B14,moment_corrected,feature,0.5990559823179057,0.5276765032677035,0.6535330114187635,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,person,after_B14,moment_corrected,PHQ-4 total,0.49551638206499093,0.4146423489714978,0.5621098200851622,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,term,after_B14,descriptive,feature,0.2430811865936996,0.20399671491939791,0.2959451404716421,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,term,after_B14,descriptive,PHQ-4 total,0.20935489968570592,0.18486175491783594,0.23757803618500417,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,term,after_B14,moment_corrected,feature,0.24720013151419712,0.20540670105251171,0.3020155672266614,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,term,after_B14,moment_corrected,PHQ-4 total,0.19425196743394998,0.170811533303642,0.22103365523821142,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,week,after_B14,descriptive,feature,0.13812252224726412,0.11939896518707632,0.1631069378775742,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,week,after_B14,descriptive,PHQ-4 total,0.2785313070217756,0.23316238136425885,0.33207865346448584,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,week,after_B14,moment_corrected,feature,0.15374388616789725,0.13282468096141792,0.18158233983962266,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,week,after_B14,moment_corrected,PHQ-4 total,0.3102316505010591,0.25955678919031294,0.37018625054642235,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,person,before_B14_matched,descriptive,feature,0.5683517600394226,0.496327817098739,0.6230517631746774,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,person,before_B14_matched,descriptive,PHQ-4 total,0.4920904394822361,0.41441468706451523,0.5579160864043565,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,person,before_B14_matched,moment_corrected,feature,0.544585991485856,0.46785965681742914,0.6025650325041964,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,person,before_B14_matched,moment_corrected,PHQ-4 total,0.47405516837898615,0.39317789201578435,0.5419563303124962,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,term,before_B14_matched,descriptive,feature,0.2896716505489451,0.24820427159254113,0.3427426042982754,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,term,before_B14_matched,descriptive,PHQ-4 total,0.2257855657123964,0.1987489170919995,0.25659357826620816,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,term,before_B14_matched,moment_corrected,feature,0.29733200365693147,0.25263984267994094,0.3530679762463522,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,term,before_B14_matched,moment_corrected,PHQ-4 total,0.21167358178582074,0.1850523281684816,0.24116052699461174,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,week,before_B14_matched,descriptive,feature,0.1419765894116324,0.12225473696459478,0.1674384076555894,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,week,before_B14_matched,descriptive,PHQ-4 total,0.2821239948053677,0.23687731963282552,0.33544803621261976,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,week,before_B14_matched,moment_corrected,feature,0.15808200485721252,0.13620840227593933,0.186412131832108,178,22878,2401,2000,registered
+unlock_num_ep_0,number of unlocks,week,before_B14_matched,moment_corrected,PHQ-4 total,0.31427124983519306,0.264226010747707,0.3735649697968604,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,person,before_B14,descriptive,feature,0.3566365138568832,0.3057407602075596,0.4016678249059415,178,22952,2409,2000,registered
+act_still_ep_0,sedentary time,person,before_B14,descriptive,PHQ-4 total,0.49151687048380066,0.41372244111854267,0.555195363120883,178,22952,2409,2000,registered
+act_still_ep_0,sedentary time,person,before_B14,moment_corrected,feature,0.3284798280324553,0.2753159516398711,0.3756393550176053,178,22952,2409,2000,registered
+act_still_ep_0,sedentary time,person,before_B14,moment_corrected,PHQ-4 total,0.47348976984980146,0.39363095719438856,0.5385175877953979,178,22952,2409,2000,registered
+act_still_ep_0,sedentary time,term,before_B14,descriptive,feature,0.340110623391841,0.3073994087760656,0.3740289040140115,178,22952,2409,2000,registered
+act_still_ep_0,sedentary time,term,before_B14,descriptive,PHQ-4 total,0.22589685841838644,0.20068367160167475,0.2571321981258941,178,22952,2409,2000,registered
+act_still_ep_0,sedentary time,term,before_B14,moment_corrected,feature,0.33343218014149656,0.2978466876935105,0.3702450492938194,178,22952,2409,2000,registered
+act_still_ep_0,sedentary time,term,before_B14,moment_corrected,PHQ-4 total,0.2117197271715706,0.1867337892835391,0.2415595327217375,178,22952,2409,2000,registered
+act_still_ep_0,sedentary time,week,before_B14,descriptive,feature,0.3032528627512754,0.27339437903601577,0.33914185371275385,178,22952,2409,2000,registered
+act_still_ep_0,sedentary time,week,before_B14,descriptive,PHQ-4 total,0.2825862710978128,0.2361356199282746,0.33706974860113387,178,22952,2409,2000,registered
+act_still_ep_0,sedentary time,week,before_B14,moment_corrected,feature,0.3380879918260481,0.30470323845990716,0.3779207006364384,178,22952,2409,2000,registered
+act_still_ep_0,sedentary time,week,before_B14,moment_corrected,PHQ-4 total,0.31479050297862793,0.2630896273766883,0.3754849713549317,178,22952,2409,2000,registered
+act_still_ep_0,sedentary time,person,after_B14,descriptive,feature,0.41571285656527,0.3629431726521882,0.46218368347369454,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,person,after_B14,descriptive,PHQ-4 total,0.5121137932925184,0.43371503931150135,0.5749522174463887,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,person,after_B14,moment_corrected,feature,0.39344245005771206,0.33797250671280266,0.44287356440486064,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,person,after_B14,moment_corrected,PHQ-4 total,0.49551638206499093,0.41599378535414333,0.5602334876620036,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,term,after_B14,descriptive,feature,0.2737986034594533,0.23540186026643614,0.31380178194198044,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,term,after_B14,descriptive,PHQ-4 total,0.20935489968570592,0.18532507792294603,0.23844803795936823,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,term,after_B14,moment_corrected,feature,0.26053010573042595,0.21825824878687125,0.30402520793120236,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,term,after_B14,moment_corrected,PHQ-4 total,0.19425196743394998,0.17146663671120924,0.22198900462404486,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,week,after_B14,descriptive,feature,0.3104885399752766,0.2759864301685182,0.3513812965813702,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,week,after_B14,descriptive,PHQ-4 total,0.2785313070217756,0.23229510229252134,0.3336680674062881,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,week,after_B14,moment_corrected,feature,0.34602744421186193,0.30778394823673666,0.39159491515676137,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,week,after_B14,moment_corrected,PHQ-4 total,0.3102316505010591,0.2584580272411484,0.37157019324833385,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,person,before_B14_matched,descriptive,feature,0.35663942261540305,0.305817048711522,0.4015909469491551,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,person,before_B14_matched,descriptive,PHQ-4 total,0.4920904394822361,0.41421616010062584,0.5558222202088688,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,person,before_B14_matched,moment_corrected,feature,0.328436151291675,0.2753798594607515,0.3753549374893979,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,person,before_B14_matched,moment_corrected,PHQ-4 total,0.47405516837898615,0.3941555678174673,0.5391330534593423,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,term,before_B14_matched,descriptive,feature,0.3403777393976118,0.30738432701413443,0.3742347226528839,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,term,before_B14_matched,descriptive,PHQ-4 total,0.2257855657123964,0.2006439178035723,0.25696028640298785,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,term,before_B14_matched,moment_corrected,feature,0.33378046504679654,0.29748024588968663,0.3707107273344879,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,term,before_B14_matched,moment_corrected,PHQ-4 total,0.21167358178582074,0.18673786803865877,0.2411554243692263,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,week,before_B14_matched,descriptive,feature,0.30298283798698483,0.2732649377257437,0.3386929075780703,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,week,before_B14_matched,descriptive,PHQ-4 total,0.2821239948053677,0.23572674407616948,0.3366688146642857,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,week,before_B14_matched,moment_corrected,feature,0.33778338366152844,0.304423289432971,0.377783470230083,178,22878,2401,2000,registered
+act_still_ep_0,sedentary time,week,before_B14_matched,moment_corrected,PHQ-4 total,0.31427124983519306,0.2625151057804931,0.37512220325769424,178,22878,2401,2000,registered
+loc_dist_ep_0,distance travelled,person,before_B14,descriptive,feature,0.22025423543350203,0.1761922510937183,0.2605194238547447,177,18946,2025,2000,registered
+loc_dist_ep_0,distance travelled,person,before_B14,descriptive,PHQ-4 total,0.48962867614118405,0.4182354522786081,0.5497105975256101,177,18946,2025,2000,registered
+loc_dist_ep_0,distance travelled,person,before_B14,moment_corrected,feature,0.17626138474631722,0.13066803565899696,0.21788718125250825,177,18946,2025,2000,registered
+loc_dist_ep_0,distance travelled,person,before_B14,moment_corrected,PHQ-4 total,0.46725829368383665,0.39361855897556874,0.5297274447087799,177,18946,2025,2000,registered
+loc_dist_ep_0,distance travelled,term,before_B14,descriptive,feature,0.428120691748186,0.40109523239032063,0.4569014791483037,177,18946,2025,2000,registered
+loc_dist_ep_0,distance travelled,term,before_B14,descriptive,PHQ-4 total,0.22922285541757442,0.20396451035499452,0.2603319160114033,177,18946,2025,2000,registered
+loc_dist_ep_0,distance travelled,term,before_B14,moment_corrected,feature,0.43058723600630205,0.39878662186458824,0.46348490983029017,177,18946,2025,2000,registered
+loc_dist_ep_0,distance travelled,term,before_B14,moment_corrected,PHQ-4 total,0.2189470618737322,0.19227887719507836,0.25116448709694666,177,18946,2025,2000,registered
+loc_dist_ep_0,distance travelled,week,before_B14,descriptive,feature,0.3516250728183118,0.3132461471977226,0.39330360615942245,177,18946,2025,2000,registered
+loc_dist_ep_0,distance travelled,week,before_B14,descriptive,PHQ-4 total,0.2811484684412415,0.23630445046482773,0.33239308490564123,177,18946,2025,2000,registered
+loc_dist_ep_0,distance travelled,week,before_B14,moment_corrected,feature,0.3931513792473807,0.3507359259950591,0.4402496085238885,177,18946,2025,2000,registered
+loc_dist_ep_0,distance travelled,week,before_B14,moment_corrected,PHQ-4 total,0.31379464444243127,0.2635583427153119,0.37202332026951174,177,18946,2025,2000,registered
+loc_dist_ep_0,distance travelled,person,after_B14,descriptive,feature,0.28731551966686236,0.23764952396239755,0.33157695004311677,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,person,after_B14,descriptive,PHQ-4 total,0.5090127221970979,0.43783828455417323,0.5681434863356782,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,person,after_B14,moment_corrected,feature,0.2568647770582602,0.20591654692792852,0.3026024252239445,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,person,after_B14,moment_corrected,PHQ-4 total,0.4883627277391682,0.4145948874146201,0.549423649917699,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,term,after_B14,descriptive,feature,0.3035795837700209,0.2794114807514924,0.33011282994288027,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,term,after_B14,descriptive,PHQ-4 total,0.21301731856236758,0.1889742012987504,0.24200300707088107,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,term,after_B14,moment_corrected,feature,0.2858333521717468,0.25753768008378736,0.31728322238738466,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,term,after_B14,moment_corrected,PHQ-4 total,0.20137067221624824,0.1772320275461814,0.23076024218287022,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,week,after_B14,descriptive,feature,0.4091048965631166,0.3639922734456042,0.4562010301567915,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,week,after_B14,descriptive,PHQ-4 total,0.27796995924053414,0.23296070800012406,0.33013725561680796,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,week,after_B14,moment_corrected,feature,0.4573018707699929,0.4067943046390709,0.51099235976618,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,week,after_B14,moment_corrected,PHQ-4 total,0.31026660004458356,0.25972200268461004,0.36881054859285556,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,person,before_B14_matched,descriptive,feature,0.2209830793436462,0.17698312438861388,0.26109324924677346,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,person,before_B14_matched,descriptive,PHQ-4 total,0.4901287237224683,0.4188752882061736,0.5501657721776275,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,person,before_B14_matched,moment_corrected,feature,0.17703264004494215,0.13145733608647567,0.21853405402760018,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,person,before_B14_matched,moment_corrected,PHQ-4 total,0.46776740283534035,0.39433889043639536,0.5303541079880139,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,term,before_B14_matched,descriptive,feature,0.4278095935604016,0.40063803874703313,0.4566472531109729,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,term,before_B14_matched,descriptive,PHQ-4 total,0.22914953009310293,0.20388694451454978,0.26024616058438016,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,term,before_B14_matched,moment_corrected,feature,0.4302103364105436,0.39828813935960594,0.4630798705269247,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,term,before_B14_matched,moment_corrected,PHQ-4 total,0.21885553124046989,0.19226112118007016,0.2506658978062944,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,week,before_B14_matched,descriptive,feature,0.35120732709595204,0.31284245815852235,0.39283683759202404,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,week,before_B14_matched,descriptive,PHQ-4 total,0.2807217461844288,0.23581448224862256,0.33201042864626096,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,week,before_B14_matched,moment_corrected,feature,0.3927570235445142,0.3502193344115907,0.439595320661441,177,18888,2022,2000,registered
+loc_dist_ep_0,distance travelled,week,before_B14_matched,moment_corrected,PHQ-4 total,0.3133770659241898,0.26316071029547755,0.3714901903127343,177,18888,2022,2000,registered
+loc_visit_num_ep_0,locations visited,person,before_B14,descriptive,feature,0.1389662581661137,0.11458115578218042,0.16484255870611664,178,19005,2056,2000,registered
+loc_visit_num_ep_0,locations visited,person,before_B14,descriptive,PHQ-4 total,0.49016603429847133,0.418453025575137,0.5515225269483204,178,19005,2056,2000,registered
+loc_visit_num_ep_0,locations visited,person,before_B14,moment_corrected,feature,0.0807452249055261,0.05352233667313655,0.10831313542742016,178,19005,2056,2000,registered
+loc_visit_num_ep_0,locations visited,person,before_B14,moment_corrected,PHQ-4 total,0.46795740281841425,0.39351396998621835,0.5317344964237405,178,19005,2056,2000,registered
+loc_visit_num_ep_0,locations visited,term,before_B14,descriptive,feature,0.5607906816096367,0.533947392399679,0.5878896582612461,178,19005,2056,2000,registered
+loc_visit_num_ep_0,locations visited,term,before_B14,descriptive,PHQ-4 total,0.22897681206403492,0.20275250148969998,0.26059273466198013,178,19005,2056,2000,registered
+loc_visit_num_ep_0,locations visited,term,before_B14,moment_corrected,feature,0.5828821458847109,0.5529526586081127,0.6130310262064045,178,19005,2056,2000,registered
+loc_visit_num_ep_0,locations visited,term,before_B14,moment_corrected,PHQ-4 total,0.21811550115958586,0.1911141447400853,0.24996540325226277,178,19005,2056,2000,registered
+loc_visit_num_ep_0,locations visited,week,before_B14,descriptive,feature,0.30024306022424946,0.28584123993140154,0.3158456902821452,178,19005,2056,2000,registered
+loc_visit_num_ep_0,locations visited,week,before_B14,descriptive,PHQ-4 total,0.280857153637494,0.2344901080431061,0.33400185425951423,178,19005,2056,2000,registered
+loc_visit_num_ep_0,locations visited,week,before_B14,moment_corrected,feature,0.3363726292097629,0.3202057937340492,0.35389488511654144,178,19005,2056,2000,registered
+loc_visit_num_ep_0,locations visited,week,before_B14,moment_corrected,PHQ-4 total,0.313927096022,0.26193522573439076,0.3730659625594242,178,19005,2056,2000,registered
+loc_visit_num_ep_0,locations visited,person,after_B14,descriptive,feature,0.21641662576143628,0.17818073142145657,0.2525775816437681,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,person,after_B14,descriptive,PHQ-4 total,0.5094167993024119,0.43685821241691103,0.5710188444636505,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,person,after_B14,moment_corrected,feature,0.17769465216434546,0.13617190249184705,0.21670809612105765,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,person,after_B14,moment_corrected,PHQ-4 total,0.4888990084307733,0.41366099473205536,0.5530925712244165,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,term,after_B14,descriptive,feature,0.3811323833388427,0.3448467348142562,0.4267143541576337,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,term,after_B14,descriptive,PHQ-4 total,0.21296909398898647,0.18859847455597412,0.2411290901099859,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,term,after_B14,moment_corrected,feature,0.37157168123350554,0.3294894246725789,0.4231672543678816,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,term,after_B14,moment_corrected,PHQ-4 total,0.20077759727653183,0.17607768221265999,0.2286226651477938,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,week,after_B14,descriptive,feature,0.402450990899721,0.3706653205842523,0.43568723854672775,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,week,after_B14,descriptive,PHQ-4 total,0.27761410670860154,0.2308040274009499,0.33165331765012945,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,week,after_B14,moment_corrected,feature,0.45073366660214903,0.4151932904657978,0.48803019496864336,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,week,after_B14,moment_corrected,PHQ-4 total,0.31032339429269484,0.2581189924390321,0.371046317367412,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,person,before_B14_matched,descriptive,feature,0.13924299393080697,0.11472421378293839,0.16501829488649747,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,person,before_B14_matched,descriptive,PHQ-4 total,0.49066613511866486,0.41920457530111055,0.552120591693339,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,person,before_B14_matched,moment_corrected,feature,0.08101705307902896,0.05376786217901871,0.10846640773358224,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,person,before_B14_matched,moment_corrected,PHQ-4 total,0.4684669023446245,0.3942928886836987,0.5322324422216438,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,term,before_B14_matched,descriptive,feature,0.5609683058171314,0.53387332657726,0.5880314423999498,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,term,before_B14_matched,descriptive,PHQ-4 total,0.2289025469891665,0.20270369592421417,0.26049621757108454,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,term,before_B14_matched,moment_corrected,feature,0.5830548233196137,0.5530893365927478,0.6134792985788826,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,term,before_B14_matched,moment_corrected,PHQ-4 total,0.21802195357254847,0.19092524533743382,0.24973770063742243,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,week,before_B14_matched,descriptive,feature,0.29978870025206145,0.28547893224059684,0.31535097530153694,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,week,before_B14_matched,descriptive,PHQ-4 total,0.2804313178921687,0.23400919302816248,0.33354430763402276,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,week,before_B14_matched,moment_corrected,feature,0.33592812360135726,0.31987073110943,0.3535544187026612,178,18947,2053,2000,registered
+loc_visit_num_ep_0,locations visited,week,before_B14_matched,moment_corrected,PHQ-4 total,0.313511144082827,0.26180702733626404,0.3727276649113589,178,18947,2053,2000,registered

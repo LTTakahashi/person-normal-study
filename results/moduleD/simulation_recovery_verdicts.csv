@@ -1,0 +1,16 @@
+world,verdict,share,n_rep
+"plan world, weak calendar",held,0.55,40
+"plan world, weak calendar",failed,0.0,40
+"plan world, weak calendar",undetermined,0.45,40
+"plan world, strong calendar",held,0.0,40
+"plan world, strong calendar",failed,0.0,40
+"plan world, strong calendar",undetermined,1.0,40
+"week-level link, no calendar",held,0.0,40
+"week-level link, no calendar",failed,1.0,40
+"week-level link, no calendar",undetermined,0.0,40
+"personal term link, no calendar",held,0.0,40
+"personal term link, no calendar",failed,0.0,40
+"personal term link, no calendar",undetermined,1.0,40
+null world,held,0.025,40
+null world,failed,0.1,40
+null world,undetermined,0.875,40

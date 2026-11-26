@@ -1,0 +1,4 @@
+model,loglik,k,bic,n_people,n_obs,converged,at_bound,lr,reference,p
+full (stable+slow+fast+error),-42675.60982898914,6,85382.31035928003,178,23143,True,,,,
+no slow part (stable+fast+error),-42795.13884985681,4,85611.00483391479,178,23143,True,,239.05804173534852,"chi-square(2), conservative",1.2280210460019007e-52
+no stable part (slow+fast+error),-42677.4362874509,5,85380.78149265326,178,23143,True,,3.6529169235291192,50:50 chi-square(0)/chi-square(1),0.027985552466481788
