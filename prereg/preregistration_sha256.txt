@@ -1,0 +1,5 @@
+File: prereg/preregistration.md
+SHA-256: 787410d6b4eede94a97257cc15fbe4d348668f9edefcac9b67a34ed719e8c5bd
+Bytes: 24061
+Hashed: 2026-11-22 18:32:34 UTC
+Code manifest SHA-256: 60ee62788357d4186453d9410330fbf0084a51fd4e19988700f1bd94b1a34935
