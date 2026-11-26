@@ -1,0 +1,28 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pinned dependencies and the package
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -e . --no-deps
+      - name: Run the test suite (simulated data only)
+        env:
+          MPLBACKEND: Agg
+        run: python -m pytest tests
+      - name: GLOBEM dry run (simulated data)
+        run: python -m pnstudy.globem --simulate --out /tmp/globem_dry --n-boot 50 --no-fit
+      - name: Check protocol, registered code manifest and module freezes
+        run: python scripts/verify_registration.py
