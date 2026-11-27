@@ -1,0 +1,12 @@
+group,n_people,status
+students with a PHQ-4 answer,218.0,POST HOC (not registered; not in Amendment 2)
+in Feng's file,120.0,POST HOC (not registered; not in Amendment 2)
+in Feng's file but not in the answer table,0.0,POST HOC (not registered; not in Amendment 2)
+"in the Gala sample (definition b, >= 160 records)",121.0,POST HOC (not registered; not in Amendment 2)
+in both benchmark samples,120.0,POST HOC (not registered; not in Amendment 2)
+in Feng's file only,0.0,POST HOC (not registered; not in Amendment 2)
+in the Gala sample only,,POST HOC (not registered; not in Amendment 2)
+in neither,97.0,POST HOC (not registered; not in Amendment 2)
+registered main set (>= 52 answered weeks),178.0,POST HOC (not registered; not in Amendment 2)
+main set and in Feng's file,120.0,POST HOC (not registered; not in Amendment 2)
+main set but not in Feng's file,58.0,POST HOC (not registered; not in Amendment 2)
