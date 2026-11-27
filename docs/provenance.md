@@ -96,13 +96,20 @@ No reproduced number differs from a saved number.
 
 ## 5. Records written during the analysis
 
-The documents under `docs/module*/` and `docs/benchmarks/` are the analysis records, kept as written at the time. The analysis was done with an AI-assisted scientific computing environment. One coordinating session handled data checks, registration and synthesis, and separate sessions each built and ran one module or benchmark. Some records use that working vocabulary:
+The documents under `docs/module*/` and `docs/benchmarks/` are the analysis records, kept as written at the time.
+
+**Use of AI.** The work was split as follows.
+
+- **The author** set the research question and the study plan, wrote and posted the pre-registration and its amendments on OSF, made or approved every analysis decision and every operational choice the registration left open, and reviewed the results before publication.
+- **An AI-assisted scientific computing environment** wrote the analysis code (the `pnstudy` package, the module and benchmark runners, and the tests), ran the analyses, and drafted the analysis records and this repository's documentation. One coordinating session handled data checks, registration support and synthesis. Separate sessions each built and ran one module or benchmark.
+
+The author is responsible for all content. Some records use the working vocabulary of that environment:
 
 - **"the lead"** is the coordinating session.
 - **"artifact store"** and **"workspace"** are the analysis software's local file store, on the analyst's machine.
 - **"safety screen"** is the command filter of that environment (see [moduleE/deviations.md](moduleE/deviations.md), item 1).
 
-Every analysis decision, and every operational choice the registration left open, is recorded in those documents and was approved by the author.
+Every analysis decision, and every operational choice the registration left open, is recorded in those documents.
 
 ## 6. Participant data
 
