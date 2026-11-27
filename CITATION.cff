@@ -10,8 +10,8 @@ authors:
 repository-code: "https://github.com/LTTakahashi/person-normal-study"
 url: "https://osf.io/r346m"
 license: MIT
-version: 1.0.0
-date-released: 2026-11-26
+version: 1.1.0
+date-released: 2026-11-27
 keywords:
   - mobile sensing
   - personal baseline
@@ -26,6 +26,8 @@ abstract: >-
   benchmarks, the shelf life of the PHQ-4 and of six sensing features, the
   scale at which the sensor-symptom link lives, the meaning of deviations
   after context changes, and how many questionnaires sensing can save.
+  An exploratory amendment (osf.io/rf97d) tests what sensing adds beyond
+  identity, the calendar and the person's own answer history.
 references:
   - type: article
     title: "Capturing the College Experience: A Four-Year Mobile Sensing Study of Mental Health, Resilience and Behavior of College Students during the Pandemic"

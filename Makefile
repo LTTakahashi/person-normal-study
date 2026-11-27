@@ -10,7 +10,7 @@ ARCHIVE ?= archive.zip
 DERIVED ?= data/derived
 OUT     ?= results
 
-.PHONY: install test globem-dry verify-protocol check-archive check-data simulations data module-a module-a-gala module-b module-c module-d module-e module-f reproduce
+.PHONY: exploratory-expiry exploratory-crossover exploratory-ladder exploratory-feng posthoc posthoc-coverage install test globem-dry verify-protocol check-archive check-data simulations data module-a module-a-gala module-b module-c module-d module-e module-f reproduce
 
 install:
 	$(PYTHON) -m pip install -r requirements.txt
@@ -57,5 +57,31 @@ module-e:
 
 module-f:
 	$(PYTHON) -m pnstudy.module_f --data $(DERIVED) --out $(OUT)/moduleF
+
+# --- Amendment 2 (exploratory; OSF rf97d). Each analysis was run once on the real data. ---
+XOUT      ?= results/exploratory
+FENG_DATA ?= healthcare_data.csv
+FENG_CODE ?= ../Study_MentalHealth_Forecasting
+FENG_WORK ?= ../n7_private_work
+
+exploratory-expiry:
+	$(PYTHON) -m pnstudy.explore_expiry --derived $(DERIVED) --out $(XOUT)
+
+exploratory-crossover:
+	$(PYTHON) -m pnstudy.explore_crossover --derived $(DERIVED) --out $(XOUT)
+
+exploratory-ladder:
+	$(PYTHON) -m pnstudy.explore_ladder --derived $(DERIVED) --out $(XOUT)
+
+# needs scikit-learn 1.6.1 and PyTorch; the work folder holds participant-level copies: keep it outside the repository
+exploratory-feng:
+	$(PYTHON) scripts/feng/run_n7.py --data $(FENG_DATA) --code $(FENG_CODE) --calendar $(DERIVED)/calendar_terms.csv --work $(FENG_WORK) --out $(XOUT)/N7_feng
+
+posthoc:
+	$(PYTHON) scripts/posthoc/n6_followup.py --derived $(DERIVED) --out results/posthoc/N6_followup
+
+# needs the Feng data file
+posthoc-coverage:
+	$(PYTHON) scripts/posthoc/benchmark_coverage.py --derived $(DERIVED) --feng $(FENG_DATA) --out results/posthoc/benchmark_coverage
 
 reproduce: data check-data module-a module-a-gala module-b module-c module-d module-e module-f

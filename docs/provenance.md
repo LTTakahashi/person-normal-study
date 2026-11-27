@@ -107,3 +107,35 @@ Every analysis decision, and every operational choice the registration left open
 ## 6. Participant data
 
 No participant-level data is in this repository or its history. This was checked before publication: every file and every commit was scanned for participant IDs from the dataset, per-person rows and table cells below 10 people. Module C writes blank statistics for the 232 rows where fewer than 10 people contribute.
+
+## 7. Amendment 2: exploratory analyses (27 Nov 2026)
+
+Amendment 2 ([osf.io/rf97d](https://osf.io/rf97d)) was written after every registered result had been read. Its seven analyses are exploratory by its own text, and none changes a registered verdict.
+
+| Time (UTC) | Event | Record |
+|---|---|---|
+| 2026-11-27 00:31 | Amendment 2 written; SHA-256 `2431c8cd…` | [prereg/amendment_02_exploratory.md](../prereg/amendment_02_exploratory.md) |
+| 2026-11-27 00:54:32 | Amendment 2 public on OSF; the registered file matches the hash | OSF, [prereg/README.md](../prereg/README.md) |
+| 2026-11-27 about 01:05 | The data file distributed with Feng et al. checked against the paper, counts only (section 3 of [exploratory/feng/methods.md](exploratory/feng/methods.md)) | no score computed |
+| 2026-11-27 01:39:04 | N4 and N5 code frozen (`explore_expiry.py` `81082340…`) | [exploratory/expiry/methods.md](exploratory/expiry/methods.md) |
+| 2026-11-27 01:46:17 | N6 code frozen (`explore_crossover.py` `66e2c3ac…`) | [exploratory/crossover/methods.md](exploratory/crossover/methods.md) |
+| 2026-11-27 04:23:04 | N7 code frozen (`explore_feng.py` `5b3bd95b…`, `run_n7.py` `4f755064…`, `run_released.py` `31f86322…`) | [exploratory/feng/methods.md](exploratory/feng/methods.md) |
+| 2026-11-27 04:24:35 | N7 real run started: the released code on the three versions of the file, 13 configurations | `run_info.csv` in [results/exploratory/N7_feng](../results/exploratory/N7_feng/) |
+| 2026-11-27 04:25:38 to 04:25:55 | N4 and N5: one real run | [results/exploratory/N4_expiry/run_info.csv](../results/exploratory/N4_expiry/run_info.csv) |
+| 2026-11-27 04:30:07 to 04:30:31 | N6: one real run | [results/exploratory/N6_crossover/run_info.csv](../results/exploratory/N6_crossover/run_info.csv) |
+| 2026-11-27 04:40:07 | Post hoc follow-up of N6 (not registered): one run | [results/posthoc/N6_followup](../results/posthoc/N6_followup/followup.md) |
+| 2026-11-27 04:50:11 | N1 to N3 code frozen (`explore_ladder.py` `fdd8fa9c…`) | [exploratory/ladder/methods.md](exploratory/ladder/methods.md) |
+| 2026-11-27 04:52:22 | Post hoc description of who is in the benchmark samples (not registered): one run | [results/posthoc/benchmark_coverage](../results/posthoc/benchmark_coverage/coverage.md) |
+| 2026-11-27 05:22:16 to 05:24:05 | N1 to N3: one real run | [results/exploratory/N1_dates/run_info.csv](../results/exploratory/N1_dates/run_info.csv) |
+| 2026-11-27 05:54:57 | N7: the last of the 13 configurations finished | `run_info.csv` in [results/exploratory/N7_feng](../results/exploratory/N7_feng/run_info.csv) |
+| 2026-11-27 05:54:58 to 05:56:54 | N7: the one analysis run | [results/exploratory/N7_feng/q7_verdict.md](../results/exploratory/N7_feng/q7_verdict.md) |
+| 2026-11-27 06:12 | Clean export of the repository: 324 tests pass on simulated data; `scripts/verify_registration.py` reports 0 failures | [scripts/verify_registration.py](../scripts/verify_registration.py) |
+
+**How the code was built.** Each of N1 to N6 was built by a separate session that worked on simulated data only and never had access to the participant tables. The coordinating session ran each frozen module once on the real tables. N7 and the two post hoc scripts were written by the coordinating session, tested on simulated data, and then run once. `python scripts/verify_registration.py` checks every exploratory module against its freeze hash.
+
+**Deviations declared by the builders** are in each analysis's `deviations.md`. Two bear on the reading of results:
+
+- N3's registered quantity compares a fitted classifier with a cut EWM level. In simulations with no sensor signal it returned "counts against" in 1 of 5 worlds. A contrast that differs only in the six features is reported beside it.
+- N6's match "within one week of term" does not remove a calendar effect confined to a single week of term. A sensitivity run with exact matching is reported beside it.
+
+**Participant data.** The released Feng code, the copies of its data file and the per-sample predictions stayed in a private work folder outside the repository. Every committed output of Amendment 2 was scanned for participant IDs, for 8-character prefixes of IDs and for cells resting on fewer than 10 people before it was committed.

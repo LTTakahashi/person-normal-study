@@ -125,15 +125,22 @@ On the plan's five reporting rules:
 ## Limits
 
 1. **One college.** Two cohorts at one selective college; results are claimed for this cohort only.
-2. **Approximate benchmark samples.** Both rebuilt samples meet their registered match rules but are approximate in shape (Feng: 213 of 215 users).
+2. **Approximate benchmark samples.** Both rebuilt samples meet their registered match rules but are approximate in shape (Feng: 213 of 215 users). After the registered runs, the data file distributed with Feng et al. turned out to hold 120 users, not the 215 printed, with the printed sample count and class shares; all 120 are in the Gala sample ([results/posthoc/benchmark_coverage](posthoc/benchmark_coverage/coverage.md), post hoc). The rebuilt sample of 213 is therefore broader than the file the published scores came from. N7 (exploratory, Amendment 2) reruns the comparison on that file with the released code; past answers lead there by 0.088 [0.054, 0.128] ([results/exploratory](exploratory/README.md#n7-the-released-feng-code-on-its-own-data-file)).
 3. **Floor effects.** Variance shares are observed-score shares; with a floored score the error share reads about 0.04 too high (simulation).
 4. **Calendar removal not applied in Modules E and F.** Their registered text does not invoke it; calendar-removed versions are reported there as exploratory.
 5. **Not done.** The GLOBEM replication (Module G) has not been run. The code for it is packaged with this report and tested on simulated data only.
+6. **Three-year gaps contain the pandemic** (added by Amendment 2). The study runs from September 2017 to mid 2022, so every three-year gap contains the March 2020 closure. The registered run restricted to weeks before the closure has no three-year pairs. In that run the retest is 0.551 at one term and 0.461 at one year. The fall of the PHQ-4 retest beyond one year cannot be separated from the pandemic with this dataset.
+
+## Exploratory analyses after the registered results (Amendment 2)
+
+Seven analyses were registered on 27 Nov 2026 as Amendment 2 ([osf.io/rf97d](https://osf.io/rf97d)), after every result above had been read. They ask what the six features add beyond the person's identity, the calendar and the person's own answers. They are exploratory and change none of the verdicts above. Their report is [exploratory/README.md](exploratory/README.md).
+
+In brief: the PHQ-4 baseline outlasts the study, while place baselines expire within 6 to 11 weeks (N4). Past answers come within 0.04 in r of a second answer from the same week (N5). The features decode who the person is and where the calendar stands, and dates in their place do as well (N1, N2). On the samples whose class changes, every predictor is right less than 40% of the time (N3). Within a person, an unusual week of phone-estimated sleep goes with a sharp PHQ-4 rise in the same week, odds ratio 1.54 [1.20, 1.96] (N6). Rerun on the authors' own file, the released Feng code reproduces its paper, and past answers beat its best model by 0.088 [0.054, 0.128] on the same samples (N7).
 
 ## Process record
 
 - **Run order.** Every module was tested on simulated data, frozen, and run once on the real data after its registration. The one exception is Module E, which ran twice with identical code and seed; the first run's outputs were deleted unread.
 - **Change log.** Every operational choice the registration left open, and every departure, is in each module's `methods.md` and `deviations.md` and in the decision log.
 - **Participant-data handling.** On two occasions during the analysis (ten files in Phase 1, four in Phase 3), the analysis software automatically copied participant-level working files into its local artifact store. The store stays on the analyst's machine. All copies were deleted, and no participant data left the machine. A final scan of all 197 stored files found none. This repository contains no participant-level data ([data statement](../data/README.md)).
-- **Tests.** The full suite (226 tests, simulated data only) passes; run it with `make test`.
+- **Tests.** The full suite (324 tests, simulated data only) passes; run it with `make test`.
 - **Supporting documents.** [Stage 0 checks](../docs/stage0/stage0_verification.md) · [benchmark specifications](../docs/benchmarks/benchmark_specs.md) · [analysis library](../docs/methods/methods_code.md).

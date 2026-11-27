@@ -70,3 +70,16 @@ Rows resting on fewer than 10 people are dropped. The writer refuses any table w
 
 - **Tested on simulated data only:** 10 tests pass, and a full dry run takes 4 s. It has never been run on GLOBEM data.
 - **Not pre-registered.** The plan names GLOBEM as the replication, but the predictions registered at osf.io/r346m are about the College Experience Study. A GLOBEM run should get its own short registration, or an amendment, before the real run, stating which predictions it tests.
+
+## Targets from Amendment 2 for a GLOBEM registration
+
+The exploratory results of Amendment 2 ([results/exploratory](../../results/exploratory/README.md)) give predictions that GLOBEM can test. GLOBEM's studies run about ten weeks a year, so only short-gap versions are testable. The code above does not compute these yet. A GLOBEM registration should state them before any GLOBEM score is seen.
+
+| Prediction from the College Experience Study | Value there | Testable in GLOBEM? |
+|---|---|---|
+| With a 1-week baseline, the place features (locations visited, distance) expire within six weeks, and the PHQ-4 baseline does not expire within the study (N4) | locations 4 weeks [3, 5]; distance 5 [3, 6]; PHQ-4 > 156 [25, > 156] | Yes, within each 10-week study |
+| Replacing the sensing features with date fields changes the accuracy of a model that also has the past answers by less than +0.02 (N1) | −0.008 [−0.020, +0.003] | Yes |
+| On weeks whose class differs from the last answer, a model with features beats the same model without them by less than +0.03 (N3, the contrast isolating the features) | +0.001 [−0.012, +0.014] | Yes |
+| Past answers come within 0.10 in r of a second answer in the same week (N5) | 0.038 [0.011, 0.067] | Only if two answers fall in one week |
+| Within a person, sensor alarms are not more common in weeks of a sharp PHQ-4 rise, except concurrent sleep disruption (N6) | sleep, same week, odds ratio 1.54 [1.20, 1.96] | Only for returning participants, who supply matched weeks in other years; probably too few events |
+| The benchmark sample is the high-compliance part of the cohort (post hoc) | Feng's 120 users are 120 of Gala's 121 | Yes: compare who meets each published sample rule |

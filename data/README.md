@@ -54,3 +54,12 @@ The runners for Modules B and E refuse to run if the tables do not match these h
 |---|---|---|
 | `derived/calendar_terms.csv` | Dartmouth term dates 2017–2022 and the March 2020 and September 2021 events | Dartmouth Registrar pages and five-year calendars, one URL per row |
 | `derived/os_releases.csv` | iOS and Android major release dates, September 2017 to June 2022 | Release pages, one URL per row; five Android dates rely on a secondary source, as marked in the file |
+
+## Benchmark file used by analysis N7 (not committed)
+
+Analysis N7 of Amendment 2 runs the code released with Feng et al. (2026) on the processed data file those authors link from their code's README (`healcare_data.zip`, holding `healthcare_data.csv`). That file is derived from the same College Experience Study data. It has one row per participant, evaluation day and day, so it is participant-level.
+
+- It is not in this repository and is not redistributed. Obtain it from the link in the released code's README, under the dataset's terms.
+- SHA-256 of the archive used: `9c2fa84d6d90dcfeb0826c4a9b001f83a407473547826dc79972f3badad19ab5`; of `healthcare_data.csv`: `8b1a314adbfa882a2ec66e55c60bbc9fa753d6a5f956d11ba4c61587a55f0093`.
+- Only aggregate results of N7 are committed (`results/exploratory/N7_feng/`). The copies of the file with constant features or date fields, and the per-sample predictions, stay in a private work folder outside the repository.
+- The released code itself carries no licence and is not copied here. N7 uses it unmodified at commit `6d66e959c24ba9925c2c111c4afa2d44b150ac36` (see `docs/exploratory/feng/methods.md`).
