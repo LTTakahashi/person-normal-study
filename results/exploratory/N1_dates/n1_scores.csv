@@ -1,0 +1,13 @@
+analysis,cutset,variant,inputs,metric,estimate,lo,hi,n_people,n_samples,n_boot,model_chosen,val_accuracy_lr,val_accuracy_gbt,suppressed_lt10_people
+N1,primary_0-2,a,six feature deviations + EWM level (as registered),accuracy,0.715089,0.681085,0.749383,213,5156,2000,lr,0.719732,0.718475,False
+N1,primary_0-2,a,six feature deviations + EWM level (as registered),macro_f1,0.563894,0.494824,0.608396,213,5156,2000,lr,0.719732,0.718475,False
+N1,primary_0-2,b,date fields + EWM level,accuracy,0.723235,0.689578,0.75698,213,5156,2000,gbt,0.723921,0.72434,False
+N1,primary_0-2,b,date fields + EWM level,macro_f1,0.591229,0.521182,0.638989,213,5156,2000,gbt,0.723921,0.72434,False
+N1,primary_0-2,c,EWM level alone,accuracy,0.717998,0.684024,0.75242,213,5156,2000,lr,0.728111,0.723083,False
+N1,primary_0-2,c,EWM level alone,macro_f1,0.564123,0.496737,0.610301,213,5156,2000,lr,0.728111,0.723083,False
+N1,alt_0-3,a,six feature deviations + EWM level (as registered),accuracy,0.758728,0.72353,0.791539,213,5156,2000,lr,0.770004,0.756179,False
+N1,alt_0-3,a,six feature deviations + EWM level (as registered),macro_f1,0.550119,0.449041,0.607845,213,5156,2000,lr,0.770004,0.756179,False
+N1,alt_0-3,b,date fields + EWM level,accuracy,0.765904,0.732394,0.797773,213,5156,2000,lr,0.762882,0.761207,False
+N1,alt_0-3,b,date fields + EWM level,macro_f1,0.58025,0.477717,0.633788,213,5156,2000,lr,0.762882,0.761207,False
+N1,alt_0-3,c,EWM level alone,accuracy,0.763382,0.729692,0.795272,213,5156,2000,lr,0.764977,0.764977,False
+N1,alt_0-3,c,EWM level alone,macro_f1,0.577722,0.474393,0.637042,213,5156,2000,lr,0.764977,0.764977,False

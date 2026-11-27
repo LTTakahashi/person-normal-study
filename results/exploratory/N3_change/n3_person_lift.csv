@@ -1,0 +1,29 @@
+analysis,task,cutset,predictor,quantity,estimate,lo,hi,n_people,n_samples,n_boot,suppressed_lt10_people
+N3,feng,primary_0-2,always_normal,mean per-person lift over id_only,-0.0876535,-0.124697,-0.0540834,213,5156,2000,False
+N3,feng,primary_0-2,last,mean per-person lift over id_only,0.070649,0.0408734,0.102145,213,5156,2000,False
+N3,feng,primary_0-2,ewm,mean per-person lift over id_only,0.0825336,0.0513309,0.11612,213,5156,2000,False
+N3,feng,primary_0-2,sensing,mean per-person lift over id_only,0.0793737,0.0497585,0.110366,213,5156,2000,False
+N3,feng,primary_0-2,always_normal,share of people with positive lift,0.0469484,0.0187793,0.0751174,213,5156,2000,False
+N3,feng,primary_0-2,last,share of people with positive lift,0.370892,0.309859,0.43662,213,5156,2000,False
+N3,feng,primary_0-2,ewm,share of people with positive lift,0.347418,0.286385,0.413146,213,5156,2000,False
+N3,feng,primary_0-2,sensing,share of people with positive lift,0.347418,0.286385,0.413146,213,5156,2000,False
+N3,feng,alt_0-3,always_normal,mean per-person lift over id_only,-0.0731607,-0.104635,-0.0458216,213,5156,2000,False
+N3,feng,alt_0-3,last,mean per-person lift over id_only,0.0300744,0.00327002,0.057811,213,5156,2000,False
+N3,feng,alt_0-3,ewm,mean per-person lift over id_only,0.0435095,0.0169618,0.0728582,213,5156,2000,False
+N3,feng,alt_0-3,sensing,mean per-person lift over id_only,0.035722,0.0093365,0.0633853,213,5156,2000,False
+N3,feng,alt_0-3,always_normal,share of people with positive lift,0.0375587,0.0140845,0.0657277,213,5156,2000,False
+N3,feng,alt_0-3,last,share of people with positive lift,0.276995,0.215962,0.338028,213,5156,2000,False
+N3,feng,alt_0-3,ewm,share of people with positive lift,0.239437,0.187793,0.300469,213,5156,2000,False
+N3,feng,alt_0-3,sensing,share of people with positive lift,0.239437,0.183099,0.295775,213,5156,2000,False
+N3,gala,primary_0-2,always_normal,mean per-person lift over id_only,-0.0821576,-0.115784,-0.0520116,121,26392,2000,False
+N3,gala,primary_0-2,last,mean per-person lift over id_only,0.0710446,0.0537686,0.0895184,121,26392,2000,False
+N3,gala,primary_0-2,ewm,mean per-person lift over id_only,0.0766191,0.0601343,0.0942934,121,26392,2000,False
+N3,gala,primary_0-2,always_normal,share of people with positive lift,0.22314,0.14876,0.297521,121,26392,2000,False
+N3,gala,primary_0-2,last,share of people with positive lift,0.644628,0.553719,0.727273,121,26392,2000,False
+N3,gala,primary_0-2,ewm,share of people with positive lift,0.694215,0.61157,0.77686,121,26392,2000,False
+N3,gala,alt_0-3,always_normal,mean per-person lift over id_only,-0.051475,-0.0800489,-0.0282591,121,26392,2000,False
+N3,gala,alt_0-3,last,mean per-person lift over id_only,0.0551731,0.0388647,0.0723093,121,26392,2000,False
+N3,gala,alt_0-3,ewm,mean per-person lift over id_only,0.0603382,0.0445391,0.0768263,121,26392,2000,False
+N3,gala,alt_0-3,always_normal,share of people with positive lift,0.14876,0.0909091,0.214876,121,26392,2000,False
+N3,gala,alt_0-3,last,share of people with positive lift,0.553719,0.46281,0.636364,121,26392,2000,False
+N3,gala,alt_0-3,ewm,share of people with positive lift,0.561983,0.471074,0.644628,121,26392,2000,False

@@ -1,0 +1,65 @@
+series,label,calendar,baseline_weeks,min_valid_weeks,expiry_age,expiry_lo,expiry_hi,expiry_age_code,expiry_lo_code,expiry_hi_code,share_draws_beyond,last_gap_evaluated,n_people,n_people_min_over_gaps,blank,blank_reason,n_people_set,n_boot
+phq4,PHQ-4 total (Module B main set),removed_B14,1,1,beyond 156,25,beyond 156,157,25,157,0.429,156,178,145,False,,178,2000
+phq4,PHQ-4 total (Module B main set),removed_B14,4,2,beyond 156,85,beyond 156,157,85,157,0.91,156,178,144,False,,178,2000
+phq4,PHQ-4 total (Module B main set),removed_B14,8,4,beyond 156,beyond 156,beyond 156,157,157,157,0.9835,156,178,143,False,,178,2000
+phq4,PHQ-4 total (Module B main set),removed_B14,13,7,beyond 156,beyond 156,beyond 156,157,157,157,0.991,156,178,141,False,,178,2000
+sleep_duration,Sleep duration,removed_B14,1,1,8,5,17,8,5,17,0,156,166,138,False,,166,2000
+sleep_duration,Sleep duration,removed_B14,4,2,15,8,52,15,8,52,0.0005,156,166,136,False,,166,2000
+sleep_duration,Sleep duration,removed_B14,8,4,30,9,120,30,9,120,0.0135,156,166,135,False,,166,2000
+sleep_duration,Sleep duration,removed_B14,13,7,37,10,beyond 156,37,10,157,0.0585,156,166,134,False,,166,2000
+unlock_duration_ep_0,Phone-unlock time,removed_B14,1,1,142,31,beyond 156,142,31,157,0.2905,156,166,138,False,,166,2000
+unlock_duration_ep_0,Phone-unlock time,removed_B14,4,2,beyond 156,100,beyond 156,157,100,157,0.757,156,166,136,False,,166,2000
+unlock_duration_ep_0,Phone-unlock time,removed_B14,8,4,beyond 156,134,beyond 156,157,134,157,0.85,156,166,135,False,,166,2000
+unlock_duration_ep_0,Phone-unlock time,removed_B14,13,7,beyond 156,140,beyond 156,157,140,157,0.898,156,166,134,False,,166,2000
+unlock_num_ep_0,Number of unlocks,removed_B14,1,1,52,34,79,52,34,79,0.0005,156,166,138,False,,166,2000
+unlock_num_ep_0,Number of unlocks,removed_B14,4,2,75,42,129,75,42,129,0.013,156,166,136,False,,166,2000
+unlock_num_ep_0,Number of unlocks,removed_B14,8,4,89,52,beyond 156,89,52,157,0.0765,156,166,135,False,,166,2000
+unlock_num_ep_0,Number of unlocks,removed_B14,13,7,123,57,beyond 156,123,57,157,0.175,156,166,134,False,,166,2000
+act_still_ep_0,Sedentary time,removed_B14,1,1,14,8,19,14,8,19,0,156,166,138,False,,166,2000
+act_still_ep_0,Sedentary time,removed_B14,4,2,36,25,55,36,25,55,0.0045,156,166,136,False,,166,2000
+act_still_ep_0,Sedentary time,removed_B14,8,4,43,32,beyond 156,43,32,157,0.0285,156,166,135,False,,166,2000
+act_still_ep_0,Sedentary time,removed_B14,13,7,53,35,beyond 156,53,35,157,0.0825,156,166,134,False,,166,2000
+loc_dist_ep_0,Distance travelled,removed_B14,1,1,5,3,6,5,3,6,0,156,165,89,False,,166,2000
+loc_dist_ep_0,Distance travelled,removed_B14,4,2,11,7,21,11,7,21,0,156,165,88,False,,166,2000
+loc_dist_ep_0,Distance travelled,removed_B14,8,4,35,11,39,35,11,39,0,156,165,87,False,,166,2000
+loc_dist_ep_0,Distance travelled,removed_B14,13,7,38,31,beyond 156,38,31,157,0.1005,156,165,85,False,,166,2000
+loc_visit_num_ep_0,Locations visited,removed_B14,1,1,4,3,5,4,3,5,0,156,166,99,False,,166,2000
+loc_visit_num_ep_0,Locations visited,removed_B14,4,2,6,5,8,6,5,8,0,156,165,98,False,,166,2000
+loc_visit_num_ep_0,Locations visited,removed_B14,8,4,7,6,10,7,6,10,0,156,165,97,False,,166,2000
+loc_visit_num_ep_0,Locations visited,removed_B14,13,7,9,6,14,9,6,14,0,156,165,94,False,,166,2000
+phq4_moduleC_set,"PHQ-4 total (Module C main set, within platform; beside)",removed_B14,1,1,beyond 156,19,beyond 156,157,19,157,0.44,156,166,133,False,,166,2000
+phq4_moduleC_set,"PHQ-4 total (Module C main set, within platform; beside)",removed_B14,4,2,beyond 156,84,beyond 156,157,84,157,0.897,156,166,132,False,,166,2000
+phq4_moduleC_set,"PHQ-4 total (Module C main set, within platform; beside)",removed_B14,8,4,beyond 156,152,beyond 156,157,152,157,0.9725,156,166,131,False,,166,2000
+phq4_moduleC_set,"PHQ-4 total (Module C main set, within platform; beside)",removed_B14,13,7,beyond 156,beyond 156,beyond 156,157,157,157,0.9785,156,166,129,False,,166,2000
+phq4,PHQ-4 total (Module B main set),kept,1,1,86,18,beyond 156,86,18,157,0.292,156,178,145,False,,178,2000
+phq4,PHQ-4 total (Module B main set),kept,4,2,beyond 156,78,beyond 156,157,78,157,0.834,156,178,144,False,,178,2000
+phq4,PHQ-4 total (Module B main set),kept,8,4,beyond 156,147,beyond 156,157,147,157,0.9705,156,178,143,False,,178,2000
+phq4,PHQ-4 total (Module B main set),kept,13,7,beyond 156,beyond 156,beyond 156,157,157,157,0.987,156,178,141,False,,178,2000
+sleep_duration,Sleep duration,kept,1,1,7,4,14,7,4,14,0,156,166,138,False,,166,2000
+sleep_duration,Sleep duration,kept,4,2,13,8,40,13,8,40,0.0005,156,166,136,False,,166,2000
+sleep_duration,Sleep duration,kept,8,4,27,8,103,27,8,103,0.005,156,166,135,False,,166,2000
+sleep_duration,Sleep duration,kept,13,7,36,9,beyond 156,36,9,157,0.0415,156,166,134,False,,166,2000
+unlock_duration_ep_0,Phone-unlock time,kept,1,1,74,21,142,74,21,142,0.021,156,166,138,False,,166,2000
+unlock_duration_ep_0,Phone-unlock time,kept,4,2,134,58,beyond 156,134,58,157,0.214,156,166,136,False,,166,2000
+unlock_duration_ep_0,Phone-unlock time,kept,8,4,139,84,beyond 156,139,84,157,0.382,156,166,135,False,,166,2000
+unlock_duration_ep_0,Phone-unlock time,kept,13,7,151,98,beyond 156,151,98,157,0.4575,156,166,134,False,,166,2000
+unlock_num_ep_0,Number of unlocks,kept,1,1,36,29,43,36,29,43,0,156,166,138,False,,166,2000
+unlock_num_ep_0,Number of unlocks,kept,4,2,41,33,53,41,33,53,0,156,166,136,False,,166,2000
+unlock_num_ep_0,Number of unlocks,kept,8,4,43,35,57,43,35,57,0,156,166,135,False,,166,2000
+unlock_num_ep_0,Number of unlocks,kept,13,7,46,35,62,46,35,62,0,156,166,134,False,,166,2000
+act_still_ep_0,Sedentary time,kept,1,1,13,8,18,13,8,18,0,156,166,138,False,,166,2000
+act_still_ep_0,Sedentary time,kept,4,2,29,24,32,29,24,32,0,156,166,136,False,,166,2000
+act_still_ep_0,Sedentary time,kept,8,4,31,27,37,31,27,37,0,156,166,135,False,,166,2000
+act_still_ep_0,Sedentary time,kept,13,7,33,28,39,33,28,39,0,156,166,134,False,,166,2000
+loc_dist_ep_0,Distance travelled,kept,1,1,6,5,7,6,5,7,0,156,165,89,False,,166,2000
+loc_dist_ep_0,Distance travelled,kept,4,2,9,7,14,9,7,14,0,156,165,88,False,,166,2000
+loc_dist_ep_0,Distance travelled,kept,8,4,13,8,26,13,8,26,0,156,165,87,False,,166,2000
+loc_dist_ep_0,Distance travelled,kept,13,7,25,12,30,25,12,30,0,156,165,85,False,,166,2000
+loc_visit_num_ep_0,Locations visited,kept,1,1,7,6,7,7,6,7,0,156,166,100,False,,166,2000
+loc_visit_num_ep_0,Locations visited,kept,4,2,15,7,17,15,7,17,0,156,165,99,False,,166,2000
+loc_visit_num_ep_0,Locations visited,kept,8,4,23,15,26,23,15,26,0,156,165,97,False,,166,2000
+loc_visit_num_ep_0,Locations visited,kept,13,7,25,22,28,25,22,28,0,156,165,94,False,,166,2000
+phq4_moduleC_set,"PHQ-4 total (Module C main set, within platform; beside)",kept,1,1,114,17,beyond 156,114,17,157,0.3005,156,166,133,False,,166,2000
+phq4_moduleC_set,"PHQ-4 total (Module C main set, within platform; beside)",kept,4,2,beyond 156,68,beyond 156,157,68,157,0.815,156,166,132,False,,166,2000
+phq4_moduleC_set,"PHQ-4 total (Module C main set, within platform; beside)",kept,8,4,beyond 156,131,beyond 156,157,131,157,0.9595,156,166,131,False,,166,2000
+phq4_moduleC_set,"PHQ-4 total (Module C main set, within platform; beside)",kept,13,7,beyond 156,beyond 156,beyond 156,157,157,157,0.9775,156,166,129,False,,166,2000

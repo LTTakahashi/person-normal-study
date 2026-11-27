@@ -1,0 +1,28 @@
+key,value
+analysis,"N6 case-crossover (Amendment 2, https://osf.io/rf97d), exploratory"
+mode,real tables
+start_utc,2026-11-27T04:30:07Z
+end_utc,2026-11-27T04:30:31Z
+module_sha256,66e2c3ac2f49b36fff2c1e4210d0d262787936284f14eef50451da78acb4fc86
+n_boot,2000
+seed,20261122
+sha256 person_week.parquet,a3f959e6801084da742f463d82119bf423eeba448bb6596f25eb3ec383f7103b
+sha256 person_day.parquet,56311df8a21a26deb51d4f7142bd05a385a583dc0f57b6cb76a274ddebcdc62a
+sha256 phq4_answers.parquet,de3900409b579154ce1691cf136ceee032b2907affa8ecbc6ecd5a3c201092a6
+sha256 calendar_terms.csv,3016bcf8df0dfb768c2b9fd9907d54f4294eff9184a6b5f0859b2b13f7a9f39b
+inputs match the registered hashes,True
+B16 SD,2.530478
+B16 r (one week),0.7758127774047915
+reliable rise: more than this many points,3.3211
+people in the analysis set,178
+calendar check: rows,29497
+calendar check: term_differs_from_calendar,0
+calendar check: phase_differs_from_calendar,0
+calendar check: week_of_term_differs_from_calendar,0
+calendar check: rows_without_position,0
+first-answer check: answered_weeks_person_week,24405
+first-answer check: answered_weeks_answers_table,24405
+first-answer check: weeks_in_one_table_only,0
+first-answer check: first_answer_differs,0
+versions,"python 3.11.17, numpy 2.4.6, pandas 2.3.3, statsmodels 0.15.0"
+peak_rss_mb,274

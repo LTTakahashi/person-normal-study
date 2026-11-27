@@ -1,0 +1,7 @@
+N4 sets: {'n4_people_b4_pool': 218, 'n4_people_moduleB_main': 178, 'n4_people_moduleC_main': 166, 'n4_people_moduleC_ios': 149, 'n4_people_moduleC_android': 17}
+N4 calendar removed_B14 done
+N4 calendar kept done
+N5 fit: {'n5_people_set': 178, 'n5_ewm_lambda': 0.4, 'n5_fit_rows': 13636, 'n5_scored_rows': 9330, 'n5_scored_rows_with_pair': 2696, 'n5_same_week_pairs_all': 8092, 'n5_pairs_first_answer_differs_from_week_table': 0, 'n5_ss_fit_rows': 13814, 'n5_ss_fit_people': 178, 'n5_ss_converged': True, 'n5_ss_at_bound': 'var_u', 'n5_ss_loglik': -25643.605498951518, 'n5_ss_var_u': 6.505901357459172e-06, 'n5_ss_var_a': 3.7564224290002115, 'n5_ss_var_s': 1.7333411706422592, 'n5_ss_var_e': 0.9843539538518019, 'n5_ss_phi_a': 0.9937472261803999, 'n5_ss_phi_s': 0.7064411122448505, 'n5_r_fitting_part_ewm': 0.7821235760332097, 'n5_r_fitting_part_statespace': 0.7926582326008017, 'n5_better_on_fitting_part': 'statespace_one_step', 'n5_people_scored': 178, 'n5_people_with_scored_pair': 177}
+written: N4_expiry/slope_by_gap.csv, N4_expiry/expiry_ages.csv, N5_headroom/predictors.csv, N5_headroom/differences.csv, N4_expiry/n4_verdict.md, N5_headroom/n5_verdict.md, run_info.csv, N4_expiry/run_info.csv, N5_headroom/run_info.csv
+N4 verdict: supports the reading | both place-feature upper bounds are below 26 weeks and the PHQ-4 lower bound is above 26 weeks
+N5 verdict: supports the reading | the upper bound is below 0.10

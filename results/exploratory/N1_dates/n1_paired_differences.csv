@@ -1,0 +1,9 @@
+analysis,cutset,contrast,metric,estimate,lo,hi,se,n_people,n_samples,n_boot,in_rule,suppressed_lt10_people
+N1,primary_0-2,(a) minus (b),accuracy,-0.00814585,-0.0204322,0.00285348,0.00589058,213,5156,2000,True,False
+N1,primary_0-2,(a) minus (b),macro_f1,-0.0273352,-0.0532584,0.00189486,0.0136884,213,5156,2000,False,False
+N1,primary_0-2,(a) minus (c),accuracy,-0.00290923,-0.00896063,0.00312294,0.00316519,213,5156,2000,True,False
+N1,primary_0-2,(a) minus (c),macro_f1,-0.000229909,-0.0194923,0.0199305,0.0100651,213,5156,2000,False,False
+N1,alt_0-3,(a) minus (b),accuracy,-0.00717611,-0.0152968,0.000194227,0.00395442,213,5156,2000,False,False
+N1,alt_0-3,(a) minus (b),macro_f1,-0.0301314,-0.0547177,-0.00705614,0.0117413,213,5156,2000,False,False
+N1,alt_0-3,(a) minus (c),accuracy,-0.00465477,-0.0103867,0.000587547,0.0027897,213,5156,2000,False,False
+N1,alt_0-3,(a) minus (c),macro_f1,-0.0276032,-0.0503597,-0.00351046,0.0119275,213,5156,2000,False,False

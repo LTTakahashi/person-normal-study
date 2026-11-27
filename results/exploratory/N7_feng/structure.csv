@@ -1,0 +1,17 @@
+quantity,file,paper,matches_paper
+users,120.0,215.0,NO
+samples,24778.0,24778.0,yes
+feature columns,35.0,35.0,yes
+"samples per user, minimum",61.0,61.0,yes
+"samples per user, maximum",432.0,432.0,yes
+"lowest-class share, all samples",0.6246266849624666,0.6246,yes
+test samples,5171.0,5171.0,yes
+"test samples, class 0",2856.0,2856.0,yes
+"test samples, class 1",1639.0,1639.0,yes
+"test samples, class 2",438.0,438.0,yes
+"test samples, class 3",238.0,238.0,yes
+train samples,17038.0,,
+validation samples,2569.0,,
+users whose split is in time order,120.0,,
+"days per sample, minimum",14.0,14.0,yes
+"days per sample, maximum",14.0,14.0,yes

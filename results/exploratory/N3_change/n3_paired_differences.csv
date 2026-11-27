@@ -1,0 +1,25 @@
+analysis,task,cutset,part,contrast,estimate,lo,hi,se,n_people,n_samples,n_boot,in_rule,suppressed_lt10_people
+N3,feng,primary_0-2,all,sensing minus ewm,-0.00252133,-0.0158824,0.0107202,0.00698234,213,5156,2000,False,False
+N3,feng,primary_0-2,all,"BESIDE: model (a) minus model (c), same model class",-0.00290923,-0.00896063,0.00312294,0.00316519,213,5156,2000,False,False
+N3,feng,primary_0-2,all,"BESIDE: model (a) minus model (b), same model class",-0.00814585,-0.0204322,0.00285348,0.00589058,213,5156,2000,False,False
+N3,feng,primary_0-2,change,sensing minus ewm,0.0398954,0.0165651,0.0628804,0.0119012,179,1529,2000,True,False
+N3,feng,primary_0-2,change,"BESIDE: model (a) minus model (c), same model class",0.00130804,-0.0116643,0.014395,0.0065472,179,1529,2000,False,False
+N3,feng,primary_0-2,change,"BESIDE: model (a) minus model (b), same model class",0.0117724,-0.00913376,0.0327261,0.0108302,179,1529,2000,False,False
+N3,feng,primary_0-2,stay,sensing minus ewm,-0.0204025,-0.0366733,-0.00579992,0.00788726,212,3627,2000,False,False
+N3,feng,primary_0-2,stay,"BESIDE: model (a) minus model (c), same model class",-0.00468707,-0.0121477,0.00240399,0.00364978,212,3627,2000,False,False
+N3,feng,primary_0-2,stay,"BESIDE: model (a) minus model (b), same model class",-0.0165426,-0.031334,-0.0026013,0.00730697,212,3627,2000,False,False
+N3,feng,alt_0-3,all,sensing minus ewm,-0.00659426,-0.0188465,0.00399479,0.00583295,213,5156,2000,False,False
+N3,feng,alt_0-3,all,"BESIDE: model (a) minus model (c), same model class",-0.00465477,-0.0103867,0.000587547,0.0027897,213,5156,2000,False,False
+N3,feng,alt_0-3,all,"BESIDE: model (a) minus model (b), same model class",-0.00717611,-0.0152968,0.000194227,0.00395442,213,5156,2000,False,False
+N3,feng,alt_0-3,change,sensing minus ewm,0.0438125,0.0236659,0.0627844,0.00998956,159,1301,2000,False,False
+N3,feng,alt_0-3,change,"BESIDE: model (a) minus model (c), same model class",0.00538048,-0.00684976,0.0171582,0.00619276,159,1301,2000,False,False
+N3,feng,alt_0-3,change,"BESIDE: model (a) minus model (b), same model class",-0.00230592,-0.0195643,0.0144535,0.00857505,159,1301,2000,False,False
+N3,feng,alt_0-3,stay,sensing minus ewm,-0.0236057,-0.0380119,-0.0113124,0.00686656,213,3855,2000,False,False
+N3,feng,alt_0-3,stay,"BESIDE: model (a) minus model (c), same model class",-0.0080415,-0.0154049,-0.00157055,0.00357115,213,3855,2000,False,False
+N3,feng,alt_0-3,stay,"BESIDE: model (a) minus model (b), same model class",-0.00881971,-0.0200735,0.00102867,0.005289,213,3855,2000,False,False
+N3,gala,primary_0-2,all,ewm minus last,0.00647924,0.00169053,0.010933,0.00235975,121,26392,2000,False,False
+N3,gala,primary_0-2,change,ewm minus last,0.24655,0.236543,0.256928,0.00518444,118,6015,2000,False,False
+N3,gala,primary_0-2,stay,ewm minus last,-0.0643863,-0.0757221,-0.0543091,0.00550177,121,20377,2000,False,False
+N3,gala,alt_0-3,all,ewm minus last,0.00587299,0.00116797,0.0106736,0.0023563,121,26392,2000,False,False
+N3,gala,alt_0-3,change,ewm minus last,0.270799,0.258118,0.283334,0.00627664,109,4808,2000,False,False
+N3,gala,alt_0-3,stay,ewm minus last,-0.0531412,-0.0635207,-0.0436174,0.00515808,121,21584,2000,False,False

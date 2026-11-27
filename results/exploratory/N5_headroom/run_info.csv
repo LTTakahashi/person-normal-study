@@ -1,0 +1,49 @@
+key,value
+data,real tables (registered build)
+amendment,https://osf.io/rf97d (SHA-256 2431c8cdba107d944c6afbced142364ca625d6637f1bbe4bc7cc6924ca6c589f)
+started_utc,2026-11-27T04:25:38Z
+finished_utc,2026-11-27T04:25:55Z
+seconds,16.9
+peak_memory_mb,336.6
+module_sha256,81082340cf635944e90acdd2fe7df02cd3c055b08bbd29e7ad3ddefdae0b5c80
+n_boot,2000
+seed,20261122
+registered_hash_check,passed
+sha256_person_week.parquet,a3f959e6801084da742f463d82119bf423eeba448bb6596f25eb3ec383f7103b
+sha256_person_day.parquet,56311df8a21a26deb51d4f7142bd05a385a583dc0f57b6cb76a274ddebcdc62a
+sha256_phq4_answers.parquet,de3900409b579154ce1691cf136ceee032b2907affa8ecbc6ecd5a3c201092a6
+sha256_calendar_terms.csv,3016bcf8df0dfb768c2b9fd9907d54f4294eff9184a6b5f0859b2b13f7a9f39b
+python,3.11.17
+numpy,2.4.6
+pandas,2.3.3
+n4_people_b4_pool,218
+n4_people_moduleB_main,178
+n4_people_moduleC_main,166
+n4_people_moduleC_ios,149
+n4_people_moduleC_android,17
+n5_people_set,178
+n5_ewm_lambda,0.4
+n5_fit_rows,13636
+n5_scored_rows,9330
+n5_scored_rows_with_pair,2696
+n5_same_week_pairs_all,8092
+n5_pairs_first_answer_differs_from_week_table,0
+n5_ss_fit_rows,13814
+n5_ss_fit_people,178
+n5_ss_converged,True
+n5_ss_at_bound,var_u
+n5_ss_loglik,-25643.605498951518
+n5_ss_var_u,6.505901357459172e-06
+n5_ss_var_a,3.7564224290002115
+n5_ss_var_s,1.7333411706422592
+n5_ss_var_e,0.9843539538518019
+n5_ss_phi_a,0.9937472261803999
+n5_ss_phi_s,0.7064411122448505
+n5_r_fitting_part_ewm,0.7821235760332097
+n5_r_fitting_part_statespace,0.7926582326008017
+n5_better_on_fitting_part,statespace_one_step
+n5_people_scored,178
+n5_people_with_scored_pair,177
+n4_verdict,supports the reading
+n4_verdict_calendar_kept_beside,supports the reading
+n5_verdict,supports the reading

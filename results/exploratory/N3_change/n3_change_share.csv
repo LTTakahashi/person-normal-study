@@ -1,0 +1,5 @@
+analysis,task,cutset,quantity,estimate,lo,hi,n_people,n_samples,n_change,n_undefined,n_boot,suppressed_lt10_people
+N3,feng,primary_0-2,share of change samples,0.296548,0.263537,0.327892,213,5156,1529,0,2000,False
+N3,feng,alt_0-3,share of change samples,0.252327,0.220459,0.286802,213,5156,1301,0,2000,False
+N3,gala,primary_0-2,share of change samples,0.22791,0.201656,0.253984,121,26392,6015,0,2000,False
+N3,gala,alt_0-3,share of change samples,0.182176,0.156478,0.207118,121,26392,4808,0,2000,False

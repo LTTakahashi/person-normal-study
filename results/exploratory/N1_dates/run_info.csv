@@ -1,0 +1,40 @@
+key,value
+mode,real
+amendment,"Amendment 2, https://osf.io/rf97d, registered 2026-11-27T00:54:32Z"
+amendment_sha256,2431c8cdba107d944c6afbced142364ca625d6637f1bbe4bc7cc6924ca6c589f
+start_utc,2026-11-27T05:22:16Z
+end_utc,2026-11-27T05:24:05Z
+elapsed_seconds,108.7
+peak_memory_mb,341.8
+module,pnstudy.explore_ladder
+module_sha256,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+n_boot,2000
+seed,20261122
+input_sha256 person_week.parquet,a3f959e6801084da742f463d82119bf423eeba448bb6596f25eb3ec383f7103b
+input_sha256 person_day.parquet,56311df8a21a26deb51d4f7142bd05a385a583dc0f57b6cb76a274ddebcdc62a
+input_sha256 phq4_answers.parquet,de3900409b579154ce1691cf136ceee032b2907affa8ecbc6ecd5a3c201092a6
+input_sha256 calendar_terms.csv,3016bcf8df0dfb768c2b9fd9907d54f4294eff9184a6b5f0859b2b13f7a9f39b
+inputs_match_registered_hashes,yes
+calendar_matches_recipe_hash,yes
+calendar_weeks_checked,252
+calendar_weeks_differ,0
+feng_people,213
+feng_samples,24824
+gala_definition,b
+gala_people,121
+gala_records,26876
+gala_min_records,160
+n2_people,165
+n2_weeks,21210
+feng_test_predictions_filled_primary,id_only=0; last=0; ewm=0
+n1_date_columns_used_primary,week_of_term days_break phase_in_term phase_exam phase_break period_remote
+n1_variant_a_accuracy_primary,0.7151
+n1_variant_a_reproduces_registered_0.7151,yes
+verdict_N1,supports the reading
+verdict_N2,supports the reading
+verdict_N3,counts against the reading
+python,3.11.17
+numpy,2.4.6
+pandas,2.3.3
+scikit_learn,1.9.1
+threads_env,2

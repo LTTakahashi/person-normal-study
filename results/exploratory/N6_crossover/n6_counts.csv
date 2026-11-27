@@ -1,0 +1,12 @@
+quantity,estimate,lo,hi,n_people,numerator,denominator,status,note
+event weeks per person in the analysis set,4.14045,3.47177,4.81475,178,737,178,EXPLORATORY,"numerator = event weeks, before the control rule"
+"event weeks with a control, per person in the analysis set",4.13483,3.47177,4.80337,178,736,178,EXPLORATORY,numerator = events kept; gate: >= 100 events
+share of people with an event that has a control,0.775281,0.719101,0.837079,178,138,178,EXPLORATORY,numerator = people with a kept event; gate: >= 30 people
+share of event weeks dropped for having no control,0.00135685,0,0.00417984,138,1,737,EXPLORATORY,numerator = events dropped
+share of evaluable answered weeks that are event weeks,0.0337965,0.0281663,0.0393427,178,737,21807,EXPLORATORY,evaluable = previous answered week at most two weeks earlier
+control weeks per kept event,3.96603,3.94481,3.98382,138,2919,736,EXPLORATORY,
+kept events per person with a kept event,5.33333,4.58955,6.10225,138,736,138,EXPLORATORY,
+share of kept events in in-term weeks,0.741848,0.713498,0.767791,138,546,736,EXPLORATORY,
+share of kept events in exam weeks,0.0964674,0.0777931,0.116279,138,71,736,EXPLORATORY,
+share of kept events in break weeks,0.161685,0.139502,0.182726,138,119,736,EXPLORATORY,break weeks are matched on the position within the break
+share of kept events with four controls,0.978261,0.965907,0.989219,138,720,736,EXPLORATORY,

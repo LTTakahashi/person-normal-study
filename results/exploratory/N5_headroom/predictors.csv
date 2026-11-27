@@ -1,0 +1,6 @@
+predictor,weeks,r,r_lo,r_hi,r2,r2_lo,r2_hi,skill_r2,skill_r2_lo,skill_r2_hi,n_weeks,n_people,n_people_set,better_on_fitting_part,blank,blank_reason
+ewm_level,all_scored_weeks,0.81149,0.761287,0.852011,0.658517,0.579558,0.725924,0.652019,0.568638,0.721966,9330,178,178,False,False,
+ewm_level,scored_weeks_with_pair,0.832044,0.772144,0.873135,0.692298,0.596207,0.762364,0.686667,0.58418,0.759179,2696,177,178,False,False,
+statespace_one_step,all_scored_weeks,0.818767,0.769601,0.857842,0.670379,0.592286,0.735893,0.669892,0.59161,0.735399,9330,178,178,True,False,
+statespace_one_step,scored_weeks_with_pair,0.838356,0.779779,0.877312,0.70284,0.608055,0.769676,0.702464,0.606885,0.768741,2696,177,178,True,False,
+same_week_second_answer,scored_weeks_with_pair,0.856516,0.810744,0.89138,0.733619,0.657306,0.794558,0.711033,0.617476,0.782918,2696,177,178,False,False,

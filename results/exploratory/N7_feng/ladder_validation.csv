@@ -1,0 +1,7 @@
+predictor,val_accuracy,val_macro_f1,eligible
+last,0.7186,0.6060,True
+ewm,0.7396,0.6142,True
+loo_prev,0.3978,0.2122,True
+loo_target,0.3955,0.2111,False
+id_only,0.6586,0.4466,True
+always_normal,0.5629,0.1801,False

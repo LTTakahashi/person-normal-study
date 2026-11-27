@@ -1,0 +1,8 @@
+key,value
+started (UTC),2026-11-27 05:54:58.668043+00:00
+n_boot,2000
+seed,20261122
+explore_feng.py sha256,5b3bd95b4a66c7cf2cdbc754dce4e8a2a249e1ea991ed0bd1f544c9581d5bb63
+input file sha256,8b1a314adbfa882a2ec66e55c60bbc9fa753d6a5f956d11ba4c61587a55f0093
+prediction sets,"constant/noid/seed42, constant/id/seed42, dates/noid/seed42, dates/id/seed42, original/noid/seed42, original/id/seed42, original/id/seed43, original/id/seed44, original/id/seed45, original/id/seed46"
+finished (UTC),2026-11-27 05:56:54.971355+00:00
