@@ -3,7 +3,8 @@
 1. The registered protocol files match the hashes registered on OSF.
 2. The code manifest in section 9 of the registration hashes to the value printed there, and every file it lists still
    matches.
-3. Each module that ran on the real data matches the hash it was frozen at before its run. module_b.py is the one
+3. Each module that ran on the real data, registered or exploratory (Amendment 2), matches the hash it was frozen
+   at before its run. module_b.py is the one
    exception: a change to two output labels was made after its run (docs/provenance.md, section 3). The frozen run
    version is in the git history.
 
@@ -18,11 +19,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-PROTOCOL = {  # OSF r346m (2026-11-22 21:32:14 UTC) and 92kws (2026-11-26 18:31:45 UTC)
+PROTOCOL = {  # OSF r346m (2026-11-22 21:32:14 UTC), 92kws (2026-11-26 18:31:45 UTC), rf97d (2026-11-27 00:54:32 UTC)
     "prereg/preregistration.md": "787410d6b4eede94a97257cc15fbe4d348668f9edefcac9b67a34ed719e8c5bd",
     "prereg/amendment_01_gala.md": "1004f21f1b776bb6c8fc8c0f9e39ec6e3f70cfa87ab61cfed247c4c32b19651e",
     "prereg/open_definitions_for_signoff.md": "e3eed6139b59ce4c188119852daf86a7219e1550b2daa42804208149feb1fddc",
     "prereg/amendments.md": "91b267af84a441662819193fcf4d181f0d7ae10976a8a734a5835eb4f9c2fd7d",
+    "prereg/amendment_02_exploratory.md": "2431c8cdba107d944c6afbced142364ca625d6637f1bbe4bc7cc6924ca6c589f",   # OSF rf97d
 }
 MANIFEST_SHA = "60ee62788357d4186453d9410330fbf0084a51fd4e19988700f1bd94b1a34935"
 
@@ -36,6 +38,14 @@ FREEZES = {  # file: (hash at the real run, where the freeze is recorded)
     "src/pnstudy/module_d.py": ("2154f7a903d7cdc79b422d693d5d70f61265ed6d6c8e61582dee68132e68c4c6", "results/moduleD/run_info.csv"),
     "src/pnstudy/module_e.py": ("2ef8de876754e0e26e25f9a52c971a7336b3635323091aff92ae01a87fb0e720", "results/moduleE/q5_verdict.md"),
     "src/pnstudy/module_f.py": ("0d8ede6e0538f6a395f1b37dc7ad7c30b6229cdd00e4e5ead7fc5f03cdcb7485", "results/moduleF/q6_verdict.md"),
+}
+EXPLORATORY_FREEZES = {  # Amendment 2 (OSF rf97d): frozen before the single real run of each analysis
+    "src/pnstudy/explore_expiry.py": ("81082340cf635944e90acdd2fe7df02cd3c055b08bbd29e7ad3ddefdae0b5c80", "docs/exploratory/expiry/methods.md"),
+    "src/pnstudy/explore_crossover.py": ("66e2c3ac2f49b36fff2c1e4210d0d262787936284f14eef50451da78acb4fc86", "docs/exploratory/crossover/methods.md"),
+    "src/pnstudy/explore_ladder.py": ("fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c", "docs/exploratory/ladder/methods.md"),
+    "src/pnstudy/explore_feng.py": ("5b3bd95b4a66c7cf2cdbc754dce4e8a2a249e1ea991ed0bd1f544c9581d5bb63", "docs/exploratory/feng/methods.md"),
+    "scripts/feng/run_n7.py": ("4f755064a365e8bb3ae556f9366ded249886cbf40ebf5756bfd58c128b9b0034", "docs/exploratory/feng/methods.md"),
+    "scripts/feng/run_released.py": ("31f863220b8d0a06a68b7413abe6f368b91721a9042adf905879fb12b289c4ce", "docs/exploratory/feng/methods.md"),
 }
 MODULE_B = ("src/pnstudy/module_b.py",
             "972bfad24eaa6a4bdebf0e0a3057e1726e8f427840debb96e52fbbbc18c9bd7b",   # frozen, ran on the real data
@@ -68,6 +78,9 @@ def main() -> int:
     for rel, (h, where) in FREEZES.items():
         recorded = h[:8] in (ROOT / where).read_text(encoding="utf-8")
         check(sha(ROOT / rel) == h and recorded, f"freeze    {rel} (recorded in {where})")
+    for rel, (h, where) in EXPLORATORY_FREEZES.items():
+        recorded = h[:8] in (ROOT / where).read_text(encoding="utf-8")
+        check(sha(ROOT / rel) == h and recorded, f"freeze    {rel} (exploratory; recorded in {where})")
     rel, frozen, current = MODULE_B
     check(frozen[:8] in (ROOT / "docs/moduleB/methods.md").read_text(encoding="utf-8"),
           f"freeze    {rel} run version {frozen[:8]} (recorded in docs/moduleB/methods.md)")

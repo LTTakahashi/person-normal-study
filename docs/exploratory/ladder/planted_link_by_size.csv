@@ -1,0 +1,41 @@
+world,n_people_simulated,n_weeks_simulated,seed,n_fitting_samples,models_kept,quantity,estimate,lo,hi,n_people,n_samples,n1_rule,suppressed_lt10_people,module_sha256
+planted link,20,150,1,1203,lll,"accuracy, all test samples, (a) minus (b)",0.00307692,-0.0807917,0.0800035,20,325,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,1,1203,lll,"accuracy, all test samples, (a) minus (c)",-0.0153846,-0.117539,0.0748363,20,325,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,1,1203,lll,"accuracy, change samples, (a) minus (c)",0.114286,-0.052097,0.241782,17,105,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,1,1203,lll,"accuracy, stay samples, (a) minus (c)",-0.0772727,-0.18185,0.02,20,220,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,2,1250,llg,"accuracy, all test samples, (a) minus (b)",0.128743,0.0694788,0.198738,20,334,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,2,1250,llg,"accuracy, all test samples, (a) minus (c)",0.161677,0.0773942,0.252057,20,334,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,2,1250,llg,"accuracy, change samples, (a) minus (c)",0.241071,0.129303,0.354171,17,112,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,2,1250,llg,"accuracy, stay samples, (a) minus (c)",0.121622,0.0313516,0.242601,20,222,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,3,1193,gll,"accuracy, all test samples, (a) minus (b)",0.031348,-0.0261598,0.095242,20,319,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,3,1193,gll,"accuracy, all test samples, (a) minus (c)",0.0407524,-0.0119825,0.0900959,20,319,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,3,1193,gll,"accuracy, change samples, (a) minus (c)",0.186916,0.0392062,0.330189,16,107,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,3,1193,gll,"accuracy, stay samples, (a) minus (c)",-0.0330189,-0.0853218,0.0179654,20,212,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,4,1190,lll,"accuracy, all test samples, (a) minus (b)",0.072327,-0.0325591,0.177805,20,318,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,4,1190,lll,"accuracy, all test samples, (a) minus (c)",0.0628931,-0.0395173,0.170072,20,318,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,4,1190,lll,"accuracy, change samples, (a) minus (c)",0.174603,0.0370302,0.306677,17,126,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,4,1190,lll,"accuracy, stay samples, (a) minus (c)",-0.0104167,-0.109292,0.0982683,20,192,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,5,1153,lll,"accuracy, all test samples, (a) minus (b)",0.0744337,-0.00612054,0.153846,20,309,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,5,1153,lll,"accuracy, all test samples, (a) minus (c)",0.0711974,-0.0127419,0.158108,20,309,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,5,1153,lll,"accuracy, change samples, (a) minus (c)",0.100775,-0.0548135,0.269231,19,129,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,150,5,1153,lll,"accuracy, stay samples, (a) minus (c)",0.05,-0.0408253,0.148159,20,180,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,235,1,2026,llg,"accuracy, all test samples, (a) minus (b)",0.101887,0.0415893,0.166359,20,530,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,235,1,2026,llg,"accuracy, all test samples, (a) minus (c)",0.115094,0.0611887,0.172819,20,530,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,235,1,2026,llg,"accuracy, change samples, (a) minus (c)",0.153846,0.0571392,0.245821,20,208,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,235,1,2026,llg,"accuracy, stay samples, (a) minus (c)",0.0900621,0.0329305,0.161819,20,322,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,235,2,2022,lll,"accuracy, all test samples, (a) minus (b)",0.0938086,0.0248021,0.158675,20,533,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,235,2,2022,lll,"accuracy, all test samples, (a) minus (c)",0.0919325,0.0266147,0.151024,20,533,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,235,2,2022,lll,"accuracy, change samples, (a) minus (c)",0.204678,0.136358,0.272727,20,171,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,235,2,2022,lll,"accuracy, stay samples, (a) minus (c)",0.038674,-0.0412371,0.126222,20,362,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,235,3,2000,lll,"accuracy, all test samples, (a) minus (b)",0.0592734,-0.0267712,0.139217,20,523,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,235,3,2000,lll,"accuracy, all test samples, (a) minus (c)",0.0325048,-0.0498155,0.108624,20,523,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,235,3,2000,lll,"accuracy, change samples, (a) minus (c)",0.170455,0.0700853,0.278235,18,176,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,20,235,3,2000,lll,"accuracy, stay samples, (a) minus (c)",-0.037464,-0.133931,0.0486379,20,347,not settled,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,40,235,1,3957,lll,"accuracy, all test samples, (a) minus (b)",0.0626204,0.0164522,0.108221,40,1038,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,40,235,1,3957,lll,"accuracy, all test samples, (a) minus (c)",0.0635838,0.0187733,0.106349,40,1038,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,40,235,1,3957,lll,"accuracy, change samples, (a) minus (c)",0.131429,0.0645134,0.193733,38,350,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,40,235,1,3957,lll,"accuracy, stay samples, (a) minus (c)",0.0290698,-0.0147262,0.0767891,40,688,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,60,235,1,6004,lll,"accuracy, all test samples, (a) minus (b)",0.0999359,0.0622982,0.133333,60,1561,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,60,235,1,6004,lll,"accuracy, all test samples, (a) minus (c)",0.102498,0.0637788,0.136544,60,1561,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,60,235,1,6004,lll,"accuracy, change samples, (a) minus (c)",0.192371,0.144553,0.240189,56,603,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
+planted link,60,235,1,6004,lll,"accuracy, stay samples, (a) minus (c)",0.045929,0.000893676,0.0922736,60,958,counts against the reading,False,fdd8fa9cfdbb734ac262eb640687a6785d8d60005098795f27fd6e95f4186c1c
