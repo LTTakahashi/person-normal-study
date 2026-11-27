@@ -9,6 +9,7 @@ These files are the study's protocol. Each is **byte-identical** to the copy reg
 | [`open_definitions_for_signoff.md`](open_definitions_for_signoff.md) | Operational definitions A1–A5 and B1–B21, signed off before registration | osf.io/r346m | `e3eed6139b59ce4c188119852daf86a7219e1550b2daa42804208149feb1fddc` |
 | [`amendment_01_gala.md`](amendment_01_gala.md) | Amendment 1: the Gala et al. (2026) task in Q1, written 22 Nov before any Gala sample existed | [osf.io/92kws](https://osf.io/92kws), 2026-11-26 18:31 UTC | `1004f21f1b776bb6c8fc8c0f9e39ec6e3f70cfa87ab61cfed247c4c32b19651e` |
 | [`amendments.md`](amendments.md) | Decision log: operational choices fixed before each real-data run | osf.io/92kws | `91b267af84a441662819193fcf4d181f0d7ae10976a8a734a5835eb4f9c2fd7d` |
+| [`amendment_02_exploratory.md`](amendment_02_exploratory.md) | Amendment 2: seven exploratory analyses (N1–N7) of what sensing adds beyond identity, calendar and answer history. Written after all registered results were read; it changes no registered verdict | [osf.io/rf97d](https://osf.io/rf97d), 2026-11-27 00:54 UTC | `2431c8cdba107d944c6afbced142364ca625d6637f1bbe4bc7cc6924ca6c589f` |
 
 To check a file, run `sha256sum prereg/*.md prereg/*.txt` and compare with the table and with the files on OSF.
 
